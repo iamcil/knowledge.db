@@ -43,7 +43,7 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
         id: 'parallel-amdahl',
         title: 'SIMD, Multicore, and Amdahl’s Law',
         paragraphs: [
-          'When Dennard power scaling ended around 2005–2006, single-thread frequency stalled and architectures shifted toward multicore parallelism, wide SIMD vector lanes, and domain accelerators (GPUs executing SIMT warps, TPUs). Weak hardware memory models reorder loads and stores out of sight unless constrained by explicit fences/barriers. Amdahl’s law limits total speedup strictly by the serial fraction s remaining unparallelized: Speedup ≤ 1 / (s + (1 − s)/N)—so even a 5% serial bottleneck caps maximum theoretical gain at 20× regardless of core count.'
+          'When Dennard power scaling ended around 2005–2006, single-thread frequency stalled and architectures shifted toward multicore parallelism, wide SIMD vector lanes, and domain accelerators (GPUs executing SIMT warps, TPUs). Weak hardware memory models reorder loads and stores out of sight unless constrained by explicit fences/barriers. Amdahl’s law limits total speedup strictly by the serial fraction s remaining unparallelized: $$\\text{Speedup} \\le \\frac{1}{s + (1 - s)/N}$$—so even a 5% serial bottleneck caps maximum theoretical gain at 20× regardless of core count.'
         ],
         keyPoints: [
           { term: 'Superscalar Out-of-Order (OoO) Execution', detail: 'Modern cores fetch and decode multiple instructions per cycle, eliminate false dependencies via register renaming, execute independent ops out of order as operands arrive, and retire results strictly in program order via a Reorder Buffer (ROB).' },
@@ -319,7 +319,7 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
         id: 'queueing-tail',
         title: 'Queueing Theory and Tail-Latency Amplification',
         paragraphs: [
-          'Little’s Law relates average concurrency L, arrival rate λ, and latency W: L = λ · W. Near full utilization (ρ → 100%), queueing delay explodes nonlinearly proportional to ρ / (1 − ρ)—explaining why servers at 95% CPU feel dramatically slower than at 60%. Worse, in fan-out services contacting 100 shards per request, even a 1% slow shard (p99) stalls 1 − 0.99¹⁰⁰ ≈ 63% of overall user requests (tail-at-scale amplification).'
+          'Little’s Law relates average concurrency L, arrival rate $\\lambda$, and latency $W$: $L = \\lambda W$. Near full utilization ($\\rho \\to 100\\%$), queueing delay explodes nonlinearly proportional to $\\rho / (1 - \\rho)$—explaining why servers at 95% CPU feel dramatically slower than at 60%. Worse, in fan-out services contacting 100 shards per request, even a 1% slow shard (p99) stalls $1 - 0.99^{100} \\approx 63\\%$ of overall user requests (tail-at-scale amplification).'
         ]
       },
       {
@@ -350,7 +350,7 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
       }
     ],
     thinkers: [
-      { name: 'John Little', years: '1928–2024', contribution: 'Proved Little’s Law (L = λW), linking arrival rate, concurrency, and queueing latency.' },
+      { name: 'John Little', years: '1928–2024', contribution: 'Proved Little’s Law ($L = \\lambda W$), linking arrival rate, concurrency, and queueing latency.' },
       { name: 'David Karger', years: '1967–', contribution: 'Co-invented consistent hashing, underpinning CDNs and partitioned key-value stores.' },
       { name: 'Jeffrey Dean & Luiz André Barroso', years: '1968– / 1964–2023', contribution: 'Articulated tail-at-scale latency amplification and warehouse-scale computing.' }
     ],

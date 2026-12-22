@@ -86,7 +86,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         summary: 'High-fanout page-aligned search tree anchoring relational database indexes and filesystems.',
         relatedChapter: '16',
         fields: [
-          { label: 'Complexity', value: 'O(log_B n) disk reads — billions of rows sit inside depth 3–4' },
+          { label: 'Complexity', value: '$O(\\log_B n)$ disk reads — billions of rows sit inside depth 3–4' },
           { label: 'Mechanism', value: 'Internal nodes hold keys only; values live inside doubly linked sequential leaves.' },
           { label: 'Primary Use', value: 'PostgreSQL/InnoDB indexes, APFS/NTFS directories, range scans.' },
         ],
@@ -122,7 +122,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         summary: 'Tracks partitioned equivalence classes supporting near-constant amortized merge and query.',
         relatedChapter: '09',
         fields: [
-          { label: 'Complexity', value: 'O(α(n)) inverse Ackermann amortized (< 5 for all practical n)' },
+          { label: 'Complexity', value: '$O(\\alpha(n))$ inverse Ackermann amortized (< 5 for all practical n)' },
           { label: 'Mechanism', value: 'Path compression flattens parent trees during finds; union by rank limits height.' },
           { label: 'Primary Use', value: 'Kruskal MST cycle checks, dynamic connectivity, percolation models.' },
         ],
@@ -158,7 +158,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         summary: 'Estimates cardinality (distinct count) across billions of items inside a few kilobytes.',
         relatedChapter: '07',
         fields: [
-          { label: 'Complexity', value: 'O(1) update · ~1.04/√m relative error using m registers' },
+          { label: 'Complexity', value: 'O(1) update · $\\approx 1.04/\\sqrt{m}$ relative error using m registers' },
           { label: 'Mechanism', value: 'Tracks maximum leading-zero run across hashed buckets and takes harmonic mean.' },
           { label: 'Primary Use', value: 'Unique visitor counting, distributed analytics merges (associative).' },
         ],
@@ -312,7 +312,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         fields: [
           { label: 'Complexity', value: 'Avg O(n log n) · Worst O(n²) without randomization/introsort guard' },
           { label: 'Mechanism', value: 'Partitions items around pivot sequentially in-place; 3-way handles duplicates.' },
-          { label: 'Note', value: 'Introsort falls back to Heapsort if recursion exceeds 2·log₂(n).' },
+          { label: 'Note', value: 'Introsort falls back to Heapsort if recursion exceeds $2 \\log_2(n)$.' },
         ],
       },
       {
@@ -587,7 +587,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         relatedChapter: '01',
         fields: [
           { label: 'Mechanism', value: 'LZ77 replaces repeated substrings with (distance, length) pairs; Huffman assigns shorter bits to common symbols.' },
-          { label: 'Bound', value: 'Cannot compress arbitrary data below Shannon entropy H(X) (pigeonhole limit).' },
+          { label: 'Bound', value: 'Cannot compress arbitrary data below Shannon entropy $H(X)$ (pigeonhole limit).' },
           { label: 'Primary Use', value: 'DEFLATE (gzip/PNG/ZIP), Zstandard (LZ77 + FSE/ANS), HTTP payload transfer.' },
         ],
       },

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { HistoricalEvent, SchoolOfThought } from '../../data/types';
+import { MathText } from '../MathText';
 
 interface HistoryViewProps {
   timeline: HistoricalEvent[];
@@ -63,12 +64,16 @@ export function HistoryView({ timeline, schools }: HistoryViewProps) {
               <div className="lg:col-span-6 space-y-2">
                 <h2 className="font-sans tracking-tight text-2xl text-[#EFEFEF] font-medium">{ev.title}</h2>
                 <p className="text-xs text-[#858585]">{ev.figure}</p>
-                <p className="text-sm text-[#B5B5B5] leading-relaxed pt-1">{ev.significance}</p>
+                <p className="text-sm text-[#B5B5B5] leading-relaxed pt-1">
+                  <MathText text={ev.significance} />
+                </p>
               </div>
 
               <div className="lg:col-span-4 lg:pl-6 lg:border-l border-[#1C1C1C] space-y-1">
                 <p className="text-xs font-sans text-[#7A7A7A]">Shift</p>
-                <p className="text-sm text-[#CFCFCF] leading-relaxed">{ev.paradigmShift}</p>
+                <p className="text-sm text-[#CFCFCF] leading-relaxed">
+                  <MathText text={ev.paradigmShift} />
+                </p>
               </div>
             </div>
           ))}
@@ -87,13 +92,15 @@ export function HistoryView({ timeline, schools }: HistoryViewProps) {
                     {school.era}
                   </span>
                 </div>
-                <p className="text-sm text-[#C8C8C8] leading-relaxed">{school.corePremise}</p>
+                <p className="text-sm text-[#C8C8C8] leading-relaxed">
+                  <MathText text={school.corePremise} />
+                </p>
               </div>
 
               <dl className="space-y-2.5 pt-4 border-t border-[#1C1C1C] text-xs leading-relaxed">
                 <div className="flex gap-3">
                   <dt className="text-[#7A7A7A] w-16 shrink-0 font-sans">Method</dt>
-                  <dd className="text-[#A5A5A5]">{school.method}</dd>
+                  <dd className="text-[#A5A5A5]"><MathText text={school.method} /></dd>
                 </div>
                 <div className="flex gap-3">
                   <dt className="text-[#7A7A7A] w-16 shrink-0 font-sans">Figures</dt>
@@ -101,7 +108,7 @@ export function HistoryView({ timeline, schools }: HistoryViewProps) {
                 </div>
                 <div className="flex gap-3">
                   <dt className="text-[#7A7A7A] w-16 shrink-0 font-sans">Legacy</dt>
-                  <dd className="text-[#A5A5A5]">{school.legacy}</dd>
+                  <dd className="text-[#A5A5A5]"><MathText text={school.legacy} /></dd>
                 </div>
               </dl>
             </div>

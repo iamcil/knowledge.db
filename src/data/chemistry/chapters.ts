@@ -1,0 +1,14 @@
+import type { Chapter } from '../types';
+import { CHEMISTRY_CHAPTERS_PART_1 } from './chaptersPart1';
+import { CHEMISTRY_CHAPTERS_PART_2 } from './chaptersPart2';
+
+export const CHEMISTRY_PARTS: string[] = [
+  'Foundations & Bonding',
+  'Physical Chemistry',
+  'Organic & Analytical',
+];
+
+export const CHEMISTRY_CHAPTERS: Chapter[] = [
+  ...CHEMISTRY_CHAPTERS_PART_1,
+  ...CHEMISTRY_CHAPTERS_PART_2,
+];

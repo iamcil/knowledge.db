@@ -1,6 +1,9 @@
 import fs from 'fs';
+import katex from 'katex';
 import { DISCIPLINES } from '../src/data/knowledgeMap.ts';
 import { MODULE_MANIFESTS } from '../src/data/modules/index.ts';
+import { PLANNED_CHAPTER_TITLES } from '../src/data/plannedChapters.ts';
+import { hasUnclosedDisplayMath, parseMathSegments } from '../src/lib/math.ts';
 
 const errors: string[] = [];
 
@@ -45,6 +48,26 @@ for (const d of DISCIPLINES) {
 const registrySource = fs.readFileSync('src/data/modules/index.ts', 'utf8');
 if (/^import\s+.*from\s+['"]\.\/(?!index)/m.test(registrySource)) {
   errors.push('src/data/modules/index.ts must not statically import discipline modules.');
+}
+
+// 2b. Validate planned chapter outlines match unbuilt mapped disciplines
+for (const [id, titles] of Object.entries(PLANNED_CHAPTER_TITLES)) {
+  if (!discById.has(id)) {
+    errors.push(`PLANNED_CHAPTER_TITLES references unknown discipline "${id}"`);
+  } else if (MODULE_MANIFESTS[id]) {
+    errors.push(`PLANNED_CHAPTER_TITLES should be removed for completed module "${id}"`);
+  }
+  const seen = new Set<string>();
+  for (const t of titles) {
+    if (!t.trim()) errors.push(`Empty planned chapter title in "${id}"`);
+    if (seen.has(t)) errors.push(`Duplicate planned chapter title "${t}" in "${id}"`);
+    seen.add(t);
+  }
+}
+for (const d of DISCIPLINES) {
+  if (!MODULE_MANIFESTS[d.id] && (!d.plannedChapters || d.plannedChapters.length === 0)) {
+    errors.push(`Unbuilt discipline "${d.id}" is missing plannedChapters outline`);
+  }
 }
 
 // 3. Validate each registered manifest against its lazily loaded module
@@ -132,6 +155,67 @@ async function main() {
       if (!chapterNums.has(q.chapterNumber)) {
         errors.push(`[${key}] Quiz "${q.id}" references missing chapter "${q.chapterNumber}"`);
       }
+    }
+    const checkMath = (context: string, text: string) => {
+      if (!text || !text.includes('$')) return;
+      if (hasUnclosedDisplayMath(text)) {
+        errors.push(`[${key}] Unclosed $$ delimiter in ${context}`);
+        return;
+      }
+      for (const seg of parseMathSegments(text)) {
+        if (seg.type === 'text') continue;
+        try {
+          katex.renderToString(seg.value, {
+            displayMode: seg.type === 'display',
+            throwOnError: true,
+            strict: false,
+            trust: false,
+          });
+        } catch (err) {
+          const msg = err instanceof Error ? err.message : String(err);
+          errors.push(`[${key}] Invalid LaTeX in ${context}: "${seg.value}" -> ${msg}`);
+        }
+      }
+    };
+
+    for (const ch of mod.chapters) {
+      checkMath(`chapter/${ch.id}/subtitle`, ch.subtitle);
+      for (const sec of ch.sections) {
+        sec.paragraphs.forEach((p, idx) => checkMath(`chapter/${ch.id}/${sec.id}/p${idx}`, p));
+        if (sec.principle) checkMath(`chapter/${ch.id}/${sec.id}/principle`, sec.principle.statement);
+        sec.keyPoints?.forEach((kp, idx) => {
+          checkMath(`chapter/${ch.id}/${sec.id}/kp${idx}.term`, kp.term);
+          checkMath(`chapter/${ch.id}/${sec.id}/kp${idx}.detail`, kp.detail);
+        });
+        sec.comparison?.rows.forEach((row, rIdx) => {
+          row.forEach((cell, cIdx) => checkMath(`chapter/${ch.id}/${sec.id}/row${rIdx}.c${cIdx}`, cell));
+        });
+      }
+      ch.takeaways.forEach((t, idx) => checkMath(`chapter/${ch.id}/takeaway${idx}`, t));
+      ch.thinkers.forEach((t) => checkMath(`chapter/${ch.id}/thinker/${t.name}`, t.contribution));
+    }
+    for (const cat of mod.catalogs) {
+      for (const entry of cat.entries) {
+        checkMath(`catalog/${cat.id}/${entry.id}/summary`, entry.summary);
+        entry.fields.forEach((f, idx) => checkMath(`catalog/${cat.id}/${entry.id}/f${idx}`, f.value));
+      }
+    }
+    for (const ev of mod.timeline) {
+      checkMath(`timeline/${ev.year}-${ev.title}/significance`, ev.significance);
+      checkMath(`timeline/${ev.year}-${ev.title}/shift`, ev.paradigmShift);
+    }
+    for (const sc of mod.schools) {
+      checkMath(`school/${sc.id}/corePremise`, sc.corePremise);
+      checkMath(`school/${sc.id}/method`, sc.method);
+      checkMath(`school/${sc.id}/legacy`, sc.legacy);
+    }
+    for (const g of mod.glossary) {
+      checkMath(`glossary/${g.term}`, g.definition);
+    }
+    for (const q of mod.quiz) {
+      checkMath(`quiz/${q.id}/prompt`, q.prompt);
+      q.options.forEach((opt, idx) => checkMath(`quiz/${q.id}/opt${idx}`, opt));
+      checkMath(`quiz/${q.id}/explanation`, q.explanation);
     }
   }
 

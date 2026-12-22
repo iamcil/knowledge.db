@@ -75,22 +75,22 @@ export const CS_CHAPTERS_PART_2: Chapter[] = [
         id: 'binary-divide',
         title: 'Binary Search and Divide-and-Conquer',
         paragraphs: [
-          'Any monotonic search space halves every step under binary search, yielding O(log n) lookup—one billion sorted items require at most 30 comparisons. Divide-and-conquer solves recurrences of the form T(n) = aT(n/b) + f(n), summarized cleanly by the Master theorem comparing work done at the leaves versus merging at the root—powering mergesort, Strassen matrix multiplication, and the Fast Fourier Transform (FFT, dropping polynomial multiplication and spectral analysis from O(n²) to O(n log n)).'
+          'Any monotonic search space halves every step under binary search, yielding $O(\\log n)$ lookup—one billion sorted items require at most 30 comparisons. Divide-and-conquer solves recurrences of the form $T(n) = aT(n/b) + f(n)$, summarized cleanly by the Master theorem comparing work done at the leaves versus merging at the root—powering mergesort, Strassen matrix multiplication, and the Fast Fourier Transform (FFT, dropping polynomial multiplication and spectral analysis from $O(n^2)$ to $O(n \\log n)$).'
         ]
       },
       {
         id: 'sorting-bound',
         title: 'Comparison Sorts and the Ω(n log n) Barrier',
         paragraphs: [
-          'Any algorithm distinguishing all n! possible permutations solely via pairwise comparisons traces a binary decision tree of height at least log₂(n!) = Ω(n log n) (Stirling’s approximation). Mergesort guarantees O(n log n) worst-case and stability using O(n) buffer; Heapsort runs in-place O(n log n) with weaker cache locality; Quicksort averages blazing O(n log n) in-place with randomized pivots (hybridized into Introsort/Timsort in standard libraries).'
+          'Any algorithm distinguishing all n! possible permutations solely via pairwise comparisons traces a binary decision tree of height at least $\\log_2(n!) = \\Omega(n \\log n)$ (Stirling’s approximation). Mergesort guarantees O(n log n) worst-case and stability using O(n) buffer; Heapsort runs in-place O(n log n) with weaker cache locality; Quicksort averages blazing O(n log n) in-place with randomized pivots (hybridized into Introsort/Timsort in standard libraries).'
         ],
         comparison: {
           heading: 'Sorting Algorithms Compared',
           columns: ['Algorithm', 'Time (Avg / Worst)', 'Stability & Memory'],
           rows: [
-            ['Insertion Sort', 'O(n²) / O(n²); O(n) nearly sorted', 'Stable · O(1) extra (fast for tiny slices)'],
+            ['Insertion Sort', '$O(n^2)$ / $O(n^2)$; $O(n)$ nearly sorted', 'Stable · O(1) extra (fast for tiny slices)'],
             ['Mergesort / Timsort', 'O(n log n) / O(n log n)', 'Stable · O(n) buffer (exploits existing runs)'],
-            ['Quicksort (random pivot)', 'O(n log n) / O(n²)', 'Unstable · O(log n) stack; great cache speed'],
+            ['Quicksort (random pivot)', '$O(n \\log n)$ / $O(n^2)$', 'Unstable · O(log n) stack; great cache speed'],
             ['Heapsort', 'O(n log n) / O(n log n)', 'Unstable · O(1) extra memory'],
             ['Counting / LSD Radix Sort', 'O(n + k) / O(d · (n + b))', 'Stable · bypasses comparisons using integer digits/range'],
           ],
@@ -111,7 +111,7 @@ export const CS_CHAPTERS_PART_2: Chapter[] = [
     ],
     coreTerms: ['Binary Search', 'Master Theorem', 'Decision-Tree Bound', 'Stability', 'Radix Sort', 'Amortized O(1)'],
     takeaways: [
-      'No comparison-based sort can beat Ω(n log n) comparisons in the worst case.',
+      'No comparison-based sort can beat $\\Omega(n \\log n)$ comparisons in the worst case.',
       'Real-world library sorts hybridize algorithms—pairing Timsort/Introsort with insertion sort on small runs.',
       'Step through the interactive Sorting Stepper model to compare swaps directly.'
     ]

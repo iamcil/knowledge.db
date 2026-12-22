@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { DISCIPLINES, getDisciplineById } from '../data/knowledgeMap';
 import { getAllManifests, getLoadedModules, hasModule } from '../data/modules';
 import type { ModuleSection } from '../data/types';
+import { MathText } from './MathText';
 
 interface SearchResult {
   id: string;
@@ -75,6 +76,19 @@ export function SearchModal({
           meta: d.name,
           searchText: `${sub.name} ${d.name}`,
           disciplineId: d.id,
+        });
+      }
+      if (!hasModule(d.id) && d.plannedChapters) {
+        d.plannedChapters.forEach((title, idx) => {
+          const num = String(idx + 1).padStart(2, '0');
+          items.push({
+            id: `plan-${d.id}-${num}`,
+            kind: `${d.name} · Planned Ch. ${num}`,
+            title,
+            meta: 'Mapped',
+            searchText: `${title} ${d.name} planned chapter`,
+            disciplineId: d.id,
+          });
         });
       }
     }
@@ -270,7 +284,9 @@ export function SearchModal({
                   <div className="text-[11px] text-[#858585] font-sans tabular-nums">
                     {item.kind} · {item.meta}
                   </div>
-                  <div className="text-sm font-medium text-[#EFEFEF] truncate">{item.title}</div>
+                  <div className="text-sm font-medium text-[#EFEFEF] truncate">
+                    <MathText text={item.title} />
+                  </div>
                 </div>
                 <ArrowRight
                   className="w-4 h-4 text-[#7A7A7A] group-hover:text-[#EFEFEF] shrink-0 transition-colors"

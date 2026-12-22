@@ -31,6 +31,7 @@ export interface DisciplineNode {
   downstreamIds: string[];
   canonicalConcepts: string[];
   stackTier: number;
+  plannedChapters?: string[];
 }
 
 export interface Pillar {

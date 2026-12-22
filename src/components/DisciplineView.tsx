@@ -74,6 +74,28 @@ export function DisciplineView({
               ))}
             </ul>
           </section>
+
+          {discipline.plannedChapters && discipline.plannedChapters.length > 0 && (
+            <section className="space-y-4">
+              <div className="flex items-baseline justify-between border-b border-[#1E1E1E] pb-3">
+                <h2 className="text-lg font-semibold text-[#EFEFEF]">Planned Chapters</h2>
+                <span className="text-xs text-[#7A7A7A] tabular-nums">
+                  {discipline.plannedChapters.length}
+                </span>
+              </div>
+
+              <ol className="divide-y divide-[#1A1A1A] border-b border-[#1E1E1E]">
+                {discipline.plannedChapters.map((title, idx) => (
+                  <li key={title} className="py-3.5 flex items-baseline gap-4">
+                    <span className="text-xs text-[#7A7A7A] tabular-nums shrink-0 w-6">
+                      {String(idx + 1).padStart(2, '0')}
+                    </span>
+                    <span className="text-sm text-[#CFCFCF]">{title}</span>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )}
         </div>
 
         <aside className="lg:col-span-4 lg:pl-8 lg:border-l border-[#1A1A1A] space-y-8 lg:sticky lg:top-20">

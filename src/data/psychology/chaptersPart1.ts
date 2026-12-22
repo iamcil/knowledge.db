@@ -56,7 +56,7 @@ export const CHAPTERS_PART_1: Chapter[] = [
           { term: 'Falsifiability', detail: 'A theory must specify outcomes that would prove it wrong; unfalsifiable accounts explain everything and therefore predict nothing.' },
           { term: 'Internal vs. External Validity', detail: 'Internal validity measures whether a study proves causation inside its design; external validity assesses whether findings generalize beyond the sample.' },
           { term: 'Bias Controls & Threats', detail: 'Double-blind procedures prevent experimenter expectancy effects and demand characteristics; attrition and selection bias distort samples when dropouts differ systematically from completers.' },
-          { term: 'Questionable Research Practices', detail: 'p-hacking (flexible re-analysis until p < 0.05), HARKing (presenting post-hoc patterns as prior predictions), and the file-drawer problem (burying null results) inflate false positives.' },
+          { term: 'Questionable Research Practices', detail: 'p-hacking (flexible re-analysis until $p < 0.05$), HARKing (presenting post-hoc patterns as prior predictions), and the file-drawer problem (burying null results) inflate false positives.' },
         ]
       },
       {
@@ -175,7 +175,7 @@ export const CHAPTERS_PART_1: Chapter[] = [
         ],
         keyPoints: [
           { term: 'Absolute Threshold', detail: 'The smallest stimulus intensity detectable 50% of the time under controlled conditions.' },
-          { term: 'Weber’s Law & Stevens’ Power Law', detail: 'Weber’s law holds that just-noticeable differences scale as a constant proportion of stimulus intensity; Stevens’ power law generalizes perceived magnitude across modalities via a power exponent (e.g., pain accelerates steeply, brightness compresses).' },
+          { term: 'Weber’s Law & Stevens’ Power Law', detail: 'Weber’s law holds that just-noticeable differences scale as a constant proportion of stimulus intensity ($\\Delta I / I = k$); Stevens’ power law generalizes perceived magnitude across modalities via a power exponent ($\\psi = k I^a$) (e.g., pain accelerates steeply, brightness compresses).' },
           { term: 'Signal Detection Theory', detail: 'Distinguishes sensory sensitivity from decision bias—separating whether you detected a signal from how eager you are to report one.' },
           { term: 'Color Vision: Two Complementary Stages', detail: 'At the retina, Young–Helmholtz trichromatic theory explains color via three cone classes tuned to short, medium, and long wavelengths (concentrated in the high-acuity fovea; the optic nerve exit creates a blind spot). Beyond the retina, Hering’s opponent-process theory explains ganglion/thalamic red–green, blue–yellow, and black–white contrast channels—accounting for complementary negative afterimages.' },
           { term: 'Auditory Pitch Coding', detail: 'Place theory maps high frequencies to the stiff base of the basilar membrane inside the cochlea; frequency and volley theories encode lower pitches via coordinated neural firing rates matched to wave cycles. Damage to cochlear hair cells drives sensorineural hearing loss and often central tinnitus.' },

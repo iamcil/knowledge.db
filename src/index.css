@@ -106,3 +106,44 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+.katex {
+  color: inherit;
+  font-size: 1.02em;
+}
+
+.katex-inline-wrap {
+  display: inline;
+  vertical-align: baseline;
+}
+
+.katex-block-wrap {
+  display: block;
+  margin: 0.9rem 0;
+  padding: 0.85rem 1rem;
+  border-top: 1px solid #1E1E1E;
+  border-bottom: 1px solid #1E1E1E;
+  background-color: #0B0B0B;
+  overflow-x: auto;
+  overflow-y: hidden;
+  color: #EFEFEF;
+}
+
+.katex-block-wrap > .katex-display,
+.katex-standalone > .katex-display {
+  margin: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.15rem 0;
+}
+
+.katex-display > .katex {
+  font-size: 1.06em;
+  color: #EFEFEF;
+}
+
+.katex-error {
+  color: #EFEFEF !important;
+  border-bottom: 1px dashed #7A7A7A;
+}
+

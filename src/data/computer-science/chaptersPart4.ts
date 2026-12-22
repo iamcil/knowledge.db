@@ -194,7 +194,7 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
           rows: [
             ['CNN (Convolutional)', 'Local receptive fields & translation equivariance', 'Spatial images, audio spectrograms, medical scans'],
             ['RNN / State-Space', 'Recurrent hidden state stepping sequentially', 'Streaming signals, low-memory long sequences'],
-            ['Transformer', 'Content-based self-attention over all pairs O(n²)', 'Language, code, multimodal tokens, protein folding'],
+            ['Transformer', 'Content-based self-attention over all pairs $O(n^2)$', 'Language, code, multimodal tokens, protein folding'],
             ['VAE / GAN / Diffusion', 'Latent priors, adversarial games, or iterative denoising', 'High-fidelity image, audio, video & molecule generation'],
           ],
         }
@@ -203,7 +203,7 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
         id: 'transformers-alignment',
         title: 'Transformers, Scaling Laws, and Post-Training',
         paragraphs: [
-          'The Transformer replaced sequential recurrence with parallel scaled dot-product attention: Softmax(QKᵀ / √dₖ)V—dynamically routing information between any two tokens regardless of distance (accelerated in practice by IO-aware FlashAttention, KV-caching during decoding, and sparse Mixture-of-Experts routing). Across large language models, compute-optimal scaling laws (Chinchilla) balance parameter count against training tokens roughly proportionally. Post-training shapes raw next-token predictors into assistants via supervised fine-tuning (SFT) and preference optimization (RLHF / DPO).'
+          'The Transformer replaced sequential recurrence with parallel scaled dot-product attention: $$\\mathrm{Softmax}\\!\\left(\\frac{QK^\\top}{\\sqrt{d_k}}\\right)V$$ dynamically routing information between any two tokens regardless of distance (accelerated in practice by IO-aware FlashAttention, KV-caching during decoding, and sparse Mixture-of-Experts routing). Across large language models, compute-optimal scaling laws (Chinchilla) balance parameter count against training tokens roughly proportionally. Post-training shapes raw next-token predictors into assistants via supervised fine-tuning (SFT) and preference optimization (RLHF / DPO).'
         ]
       },
       {
@@ -303,7 +303,7 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
         id: 'interaction-laws',
         title: 'Cognitive & Motor Laws of Interface Design',
         paragraphs: [
-          'Effective software fits human bandwidth rather than forcing users to memorize hidden machine state. Fitts’s law models pointing movement time quantitatively as MT = a + b · log₂(2D/W)—closer, wider targets (and infinitely tall screen edges) dramatically cut effort. Hick’s law notes choice reaction time rises logarithmically with equally likely options. Don Norman framed friction through two gaps: the Gulf of Execution (figuring out what action triggers intent) and the Gulf of Evaluation (verifying what state actually changed).'
+          'Effective software fits human bandwidth rather than forcing users to memorize hidden machine state. Fitts’s law models pointing movement time quantitatively as $$\\mathrm{MT} = a + b \\log_2\\!\\left(\\frac{2D}{W}\\right)$$ closer, wider targets (and infinitely tall screen edges) dramatically cut effort. Hick’s law notes choice reaction time rises logarithmically with equally likely options. Don Norman framed friction through two gaps: the Gulf of Execution (figuring out what action triggers intent) and the Gulf of Evaluation (verifying what state actually changed).'
         ]
       },
       {

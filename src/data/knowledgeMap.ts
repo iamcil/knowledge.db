@@ -1,4 +1,5 @@
 import type { DisciplineNode, Pillar, PillarId } from './types';
+import { PLANNED_CHAPTER_TITLES } from './plannedChapters';
 
 export type { DisciplineNode, Pillar, PillarId } from './types';
 
@@ -591,6 +592,7 @@ for (const d of RAW_DISCIPLINES) {
 export const DISCIPLINES: DisciplineNode[] = RAW_DISCIPLINES.map((d) => ({
   ...d,
   downstreamIds: downstreamMap.get(d.id) ?? [],
+  plannedChapters: PLANNED_CHAPTER_TITLES[d.id],
 }));
 
 export const STACK_TIER_LABELS: Record<number, string> = {

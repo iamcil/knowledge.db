@@ -17,10 +17,11 @@ Keep every rule short enough to actually follow.
 ## 3. Content
 - **Mechanism over trivia**: Explain how and why something works, not just lists of facts.
 - **Honest accuracy**: Verify dates, equations, and units. Never invent quotes or stats. Note major limits or open debates.
+- **Standardized LaTeX**: Use KaTeX via `<MathText>` / `<MathBlock>` (bundled offline, `trust: false`). Delimit inline math with `$...$` and display equations with `$$...$$`; escape literal currency as `\$`.
 - **Core + native fit**: Every subject gets `chapters`, `glossary`, and `quiz`. Add `models`, `catalogs`, `timeline`, or `schools` only when they genuinely fit the field.
 - **No filler**: Cut intro fluff. Every sentence should teach, compare, or clarify.
 
 ## 4. Done Check
 1. `npm run lint` passes.
-2. `npm run validate` passes.
+2. `npm run validate` passes (includes KaTeX syntax validation across all modules).
 3. `npm run build` passes and outputs a separate JS chunk for each module.

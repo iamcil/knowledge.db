@@ -48,7 +48,7 @@ export const CHAPTERS_PART_3: Chapter[] = [
         id: 'inference-power',
         title: 'Statistical Power, Regression, and Meta-Analysis',
         paragraphs: [
-          'Raw psychological scores gain meaning through distributions: standard deviation measures spread around the mean, skew marks asymmetry, and z-scores/percentiles place individuals against population norms on the normal curve. Hypothesis testing balances two opposing errors—Type I (α, false positive claiming an absent effect) and Type II (β, false negative missing a real effect). Statistical power (1 − β) determines sensitivity; underpowered studies miss real phenomena and paradoxically exaggerate effect estimates among the few trials that clear p < 0.05 (the winner’s curse).',
+          'Raw psychological scores gain meaning through distributions: standard deviation measures spread around the mean, skew marks asymmetry, and z-scores/percentiles place individuals against population norms on the normal curve. Hypothesis testing balances two opposing errors—Type I ($\\alpha$, false positive claiming an absent effect) and Type II ($\\beta$, false negative missing a real effect). Statistical power ($1 - \\beta$) determines sensitivity; underpowered studies miss real phenomena and paradoxically exaggerate effect estimates among the few trials that clear $p < 0.05$ (the winner’s curse).',
           'Standard parametric and categorical tests match variable structure: t-tests compare two means, ANOVA compares three or more, and chi-square evaluates categorical frequencies. Causal modeling further distinguishes mediation (the mechanism through which X drives Y) from moderation (a variable changing the strength or direction of the X→Y link). At the top of the evidentiary pyramid, meta-analyses pool independent studies while auditing publication bias via funnel plots and p-curve diagnostics.'
         ],
         principle: {
@@ -84,7 +84,7 @@ export const CHAPTERS_PART_3: Chapter[] = [
         id: 'heritability',
         title: 'Understanding Heritability Without Fatalism',
         paragraphs: [
-          'Behavioral genetics investigates how genetic differences correlate with behavioral differences within a specific population and environment. A trait’s heritability (h²) expresses the proportion of observed variance across people attributable to genetic variation—never the percentage of an individual’s trait "caused by genes."',
+          'Behavioral genetics investigates how genetic differences correlate with behavioral differences within a specific population and environment. A trait’s heritability ($h^2$) expresses the proportion of observed variance across people attributable to genetic variation—never the percentage of an individual’s trait "caused by genes."',
           'Virtually every complex psychological trait—from intelligence and temperament to depression vulnerability—is massively polygenic, shaped by thousands of small-effect genetic variants interacting with nutrition, family stability, stress, and education. Twin and adoption designs disentangle three distinct sources of variation: additive genetics, shared environment (same household), and non-shared environment (unique experiences).'
         ],
         keyPoints: [

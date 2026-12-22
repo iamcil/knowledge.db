@@ -1,6 +1,7 @@
 import { ArrowRight, ChevronDown, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import type { Chapter, ReferenceCatalog } from '../../data/types';
+import { MathText } from '../MathText';
 
 interface IndexViewProps {
   catalogs: ReferenceCatalog[];
@@ -141,9 +142,11 @@ export function IndexView({ catalogs, chapters, disclaimer, onOpenChapter }: Ind
                     </div>
                     <div className="lg:col-span-8 space-y-1">
                       <h2 className="font-sans tracking-tight text-xl text-[#EFEFEF] font-medium">
-                        {entry.name}
+                        <MathText text={entry.name} />
                       </h2>
-                      <p className="text-sm text-[#9A9A9A] leading-relaxed">{entry.summary}</p>
+                      <p className="text-sm text-[#9A9A9A] leading-relaxed">
+                        <MathText text={entry.summary} />
+                      </p>
                     </div>
                     <div className="lg:col-span-1 flex lg:justify-end">
                       <ChevronDown
@@ -171,7 +174,7 @@ export function IndexView({ catalogs, chapters, disclaimer, onOpenChapter }: Ind
                                     : 'text-[#B5B5B5]'
                               }
                             >
-                              {field.value}
+                              <MathText text={field.value} />
                             </p>
                           </div>
                         ))}
@@ -213,16 +216,20 @@ export function IndexView({ catalogs, chapters, disclaimer, onOpenChapter }: Ind
                   <div className="space-y-3">
                     <div className="text-xs font-sans tabular-nums text-[#858585]">{entry.group}</div>
                     <h2 className="font-sans tracking-tight text-2xl text-[#EFEFEF] font-medium">
-                      {entry.name}
+                      <MathText text={entry.name} />
                     </h2>
-                    <p className="text-sm text-[#C8C8C8] leading-relaxed">{entry.summary}</p>
+                    <p className="text-sm text-[#C8C8C8] leading-relaxed">
+                      <MathText text={entry.summary} />
+                    </p>
                   </div>
 
                   <dl className="space-y-3 pt-4 border-t border-[#1C1C1C] text-xs leading-relaxed">
                     {entry.fields.map((field, idx) => (
                       <div key={field.label}>
                         <dt className="font-sans text-[#7A7A7A] mb-0.5">{field.label}</dt>
-                        <dd className={idx === 0 ? 'text-[#EFEFEF]' : 'text-[#9A9A9A]'}>{field.value}</dd>
+                        <dd className={idx === 0 ? 'text-[#EFEFEF]' : 'text-[#9A9A9A]'}>
+                          <MathText text={field.value} />
+                        </dd>
                       </div>
                     ))}
                     {relatedCh && (

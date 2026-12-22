@@ -51,7 +51,7 @@ export const CS_CHAPTERS_PART_1: Chapter[] = [
         ],
         principle: {
           label: 'Channel Capacity Limit',
-          statement: 'For a bandlimited channel with additive white Gaussian noise, the Shannon–Hartley theorem proves arbitrarily reliable communication is possible below capacity C = B log₂(1 + SNR), and impossible above it regardless of clever coding.',
+          statement: 'For a bandlimited channel with additive white Gaussian noise, the Shannon–Hartley theorem proves arbitrarily reliable communication is possible below capacity $$C = B \\log_2(1 + \\mathrm{SNR})$$ and impossible above it regardless of clever coding.',
         }
       }
     ],
@@ -322,7 +322,7 @@ export const CS_CHAPTERS_PART_1: Chapter[] = [
         id: 'qubits-interference',
         title: 'Qubits, Unitary Gates, and Interference',
         paragraphs: [
-          'A classical bit sits cleanly at 0 or 1. A qubit resides in a normalized complex vector |ψ⟩ = α|0⟩ + β|1⟩ where |α|² + |β|² = 1. Measurement collapses this state probabilistically according to Born’s rule—yielding 0 with probability |α|² and 1 with probability |β|². Crucially, quantum computing does not achieve speedups merely by "trying all answers in parallel": extracting any answer collapses the register to a single sample.',
+          'A classical bit sits cleanly at 0 or 1. A qubit resides in a normalized complex vector $|\\psi\\rangle = \\alpha|0\\rangle + \\beta|1\\rangle$ where $|\\alpha|^2 + |\\beta|^2 = 1$. Measurement collapses this state probabilistically according to Born’s rule—yielding 0 with probability $|\\alpha|^2$ and $1$ with probability $|\\beta|^2$. Crucially, quantum computing does not achieve speedups merely by "trying all answers in parallel": extracting any answer collapses the register to a single sample.',
           'Real quantum advantage comes from interference. Complex probability amplitudes can cancel wrong paths destructively while reinforcing correct paths constructively before final measurement. All closed quantum operations must be reversible unitary matrices, preserving total probability norm.'
         ]
       },
@@ -337,7 +337,7 @@ export const CS_CHAPTERS_PART_1: Chapter[] = [
           columns: ['Algorithm', 'Speedup vs. Classical', 'Core Impact'],
           rows: [
             ['Shor’s Algorithm (1994)', 'Exponential (period finding via QFT)', 'Breaks RSA, Diffie–Hellman, and elliptic-curve crypto'],
-            ['Grover’s Algorithm (1996)', 'Quadratic O(√N) vs. O(N)', 'Unstructured search; halves symmetric key strength'],
+            ['Grover’s Algorithm (1996)', 'Quadratic $O(\\sqrt{N})$ vs. $O(N)$', 'Unstructured search; halves symmetric key strength'],
             ['Quantum Simulation', 'Exponential for local Hamiltonians', 'Modeling molecular chemistry & material catalysts'],
           ],
         },

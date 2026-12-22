@@ -1,5 +1,6 @@
 import { ArrowLeft, ArrowRight, Bookmark, Check } from 'lucide-react';
 import type { Chapter, RegisteredModel } from '../../data/types';
+import { MathText } from '../MathText';
 
 interface ChapterViewProps {
   chapters: Chapter[];
@@ -61,7 +62,9 @@ export function ChapterView({
           {chapter.title}
         </h1>
 
-        <p className="text-lg text-[#B0B0B0] leading-relaxed">{chapter.subtitle}</p>
+        <p className="text-lg text-[#B0B0B0] leading-relaxed">
+          <MathText text={chapter.subtitle} />
+        </p>
 
         <div className="flex flex-wrap items-center gap-3 pt-2">
           <button
@@ -98,7 +101,7 @@ export function ChapterView({
           {chapter.sections.map((section, sIdx) => (
             <section key={section.id} id={section.id} className="space-y-6 scroll-mt-24">
               <h2 className="font-sans tracking-tight text-2xl sm:text-3xl text-[#EFEFEF] font-medium">
-                {section.title}
+                <MathText text={section.title} />
               </h2>
 
               <div className="space-y-5 max-w-[68ch]">
@@ -111,7 +114,7 @@ export function ChapterView({
                         : ''
                     }`}
                   >
-                    {para}
+                    <MathText text={para} />
                   </p>
                 ))}
               </div>
@@ -120,7 +123,7 @@ export function ChapterView({
                 <blockquote className="my-8 py-7 border-y border-[#242424] max-w-[66ch]">
                   <p className="text-xs font-sans tabular-nums text-[#858585] mb-3">{section.principle.label}</p>
                   <p className="font-sans tracking-tight italic text-xl sm:text-2xl text-[#EFEFEF] leading-relaxed">
-                    {section.principle.statement}
+                    <MathText text={section.principle.statement} />
                   </p>
                 </blockquote>
               )}
@@ -129,8 +132,12 @@ export function ChapterView({
                 <dl className="divide-y divide-[#1E1E1E] border-y border-[#1E1E1E] max-w-[68ch]">
                   {section.keyPoints.map((kp) => (
                     <div key={kp.term} className="py-4 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6">
-                      <dt className="sm:col-span-4 text-sm font-medium text-[#EFEFEF]">{kp.term}</dt>
-                      <dd className="sm:col-span-8 text-sm text-[#A8A8A8] leading-relaxed">{kp.detail}</dd>
+                      <dt className="sm:col-span-4 text-sm font-medium text-[#EFEFEF]">
+                        <MathText text={kp.term} />
+                      </dt>
+                      <dd className="sm:col-span-8 text-sm text-[#A8A8A8] leading-relaxed">
+                        <MathText text={kp.detail} />
+                      </dd>
                     </div>
                   ))}
                 </dl>
@@ -153,13 +160,13 @@ export function ChapterView({
                       {section.comparison.rows.map((row, rIdx) => (
                         <tr key={rIdx}>
                           <td className="py-3.5 pr-5 text-sm font-medium text-[#EFEFEF] align-top">
-                            {row[0]}
+                            <MathText text={row[0]} />
                           </td>
                           <td className="py-3.5 pr-5 text-sm text-[#B5B5B5] align-top leading-relaxed">
-                            {row[1]}
+                            <MathText text={row[1]} />
                           </td>
                           <td className="py-3.5 text-sm text-[#9A9A9A] align-top leading-relaxed">
-                            {row[2]}
+                            <MathText text={row[2]} />
                           </td>
                         </tr>
                       ))}
@@ -200,7 +207,7 @@ export function ChapterView({
                     <span className="font-sans tabular-nums text-xs text-[#7A7A7A] pt-0.5 shrink-0">
                       {String(idx + 1).padStart(2, '0')}.
                     </span>
-                    <span>{point}</span>
+                    <span><MathText text={point} /></span>
                   </li>
                 ))}
               </ol>
@@ -259,7 +266,7 @@ export function ChapterView({
                     href={`#${section.id}`}
                     className="text-[#9A9A9A] hover:text-[#EFEFEF] transition-colors leading-snug block"
                   >
-                    {section.title}
+                    <MathText text={section.title} />
                   </a>
                 </li>
               ))}
@@ -278,7 +285,9 @@ export function ChapterView({
                         ({t.years})
                       </span>
                     </div>
-                    <p className="text-xs text-[#9A9A9A] leading-relaxed">{t.contribution}</p>
+                    <p className="text-xs text-[#9A9A9A] leading-relaxed">
+                      <MathText text={t.contribution} />
+                    </p>
                   </div>
                 ))}
               </div>

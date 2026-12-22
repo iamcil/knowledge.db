@@ -1,6 +1,7 @@
 import { ArrowRight, Check, RotateCcw, Search, X } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import type { Chapter, GlossaryEntry, QuizQuestion } from '../../data/types';
+import { MathText } from '../MathText';
 
 interface GlossaryQuizViewProps {
   glossary: GlossaryEntry[];
@@ -112,7 +113,7 @@ export function GlossaryQuizView({ glossary, quiz, chapters, onOpenChapter }: Gl
                 >
                   <dt className="lg:col-span-3 font-sans tracking-tight text-lg text-[#EFEFEF]">{entry.term}</dt>
                   <dd className="lg:col-span-7 text-sm text-[#B0B0B0] leading-relaxed">
-                    {entry.definition}
+                    <MathText text={entry.definition} />
                   </dd>
                   <div className="lg:col-span-2 flex lg:justify-end">
                     {ch ? (
@@ -148,7 +149,7 @@ export function GlossaryQuizView({ glossary, quiz, chapters, onOpenChapter }: Gl
                 </div>
 
                 <h2 className="font-sans tracking-tight text-xl sm:text-2xl text-[#EFEFEF] leading-snug">
-                  {q.prompt}
+                  <MathText text={q.prompt} />
                 </h2>
 
                 <div className="space-y-2">
@@ -179,7 +180,7 @@ export function GlossaryQuizView({ glossary, quiz, chapters, onOpenChapter }: Gl
                           isAnswered ? 'cursor-default' : 'cursor-pointer'
                         }`}
                       >
-                        <span className="leading-relaxed">{opt}</span>
+                        <span className="leading-relaxed"><MathText text={opt} /></span>
                         {isAnswered && isCorrect && (
                           <span className="inline-flex items-center gap-1 text-xs font-sans shrink-0 text-[#EFEFEF] mt-0.5">
                             <Check className="w-3.5 h-3.5" aria-hidden="true" />
@@ -200,7 +201,7 @@ export function GlossaryQuizView({ glossary, quiz, chapters, onOpenChapter }: Gl
                 {isAnswered && (
                   <p className="text-sm text-[#B5B5B5] leading-relaxed pt-2">
                     <span className="font-sans text-xs text-[#EFEFEF] mr-2">Explanation:</span>
-                    {q.explanation}
+                    <MathText text={q.explanation} />
                   </p>
                 )}
               </div>
