@@ -288,6 +288,10 @@ export const CS_CHAPTERS_PART_1: Chapter[] = [
         title: 'Type Inference and Automated Verification',
         paragraphs: [
           'Hindley–Milner type inference (powering ML, OCaml, and Haskell) computes the most general principal type automatically via unification—delivering strong static guarantees with minimal annotations. Beyond types, model checking explores finite state transitions exhaustively for concurrency deadlocks (e.g., TLA+), while proof assistants (Lean, Coq/Rocq) verify critical OS kernels (seL4) and cryptographic primitives mathematically.'
+        ],
+        keyPoints: [
+          { term: 'Type Soundness ("Well-Typed Programs Cannot Go Wrong")', detail: 'Combines progress (well-typed terms never get stuck) and preservation (evaluation steps maintain types). Soundness forbids runtime type errors, while Rice’s theorem guarantees every decidable static checker stays incomplete—rejecting some harmless programs.' },
+          { term: 'Dependent Types', detail: 'Allow types to depend on runtime values (e.g., Vec<T, n> encoding exact length), turning invariants like bounds-check elimination directly into compile-time proofs.' },
         ]
       }
     ],

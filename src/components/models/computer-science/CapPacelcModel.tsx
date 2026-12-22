@@ -26,9 +26,9 @@ const EXAMPLES: Record<string, SystemExample> = {
     note: 'Favors availability during partitions and lowest latency normally, resolving conflicts later via last-write-wins or CRDTs.',
   },
   'A-C': {
-    name: 'MongoDB (majority) / Tunable',
+    name: 'MongoDB (historical) / Tunable',
     pacelc: 'PA/EC',
-    note: 'Rare combination: trades consistency for latency when healthy unless configured for majority quorum.',
+    note: 'Rare combination: accepts potential divergence during partitions (PA) while still paying replica synchronization latency when healthy (EC).',
   },
 };
 

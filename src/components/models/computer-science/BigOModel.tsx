@@ -65,10 +65,15 @@ export function BigOModel() {
     });
 
     const ticks = logScale
-      ? Array.from({ length: Math.min(7, Math.ceil(maxY) + 1) }, (_, idx) => {
-          const exp = Math.round((idx / Math.max(1, Math.min(6, Math.ceil(maxY)))) * maxY);
-          return { label: `10^${exp}`, y: padT + (1 - exp / maxY) * ch };
-        })
+      ? (() => {
+          const topExp = Math.floor(maxY);
+          const step = topExp <= 5 ? 1 : 2;
+          const out: { label: string; y: number }[] = [];
+          for (let exp = 0; exp <= topExp; exp += step) {
+            out.push({ label: `10^${exp}`, y: padT + (1 - exp / maxY) * ch });
+          }
+          return out;
+        })()
       : [0.25, 0.5, 0.75, 1].map((f) => ({
           label: fmtOps(f * maxY),
           y: padT + (1 - f) * ch,

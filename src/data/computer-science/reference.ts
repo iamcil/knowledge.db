@@ -186,6 +186,14 @@ export const CS_TIMELINE: HistoricalEvent[] = [
     paradigmShift: 'Exemplified rigorous correctness proofs inside algorithmic design.'
   },
   {
+    year: '1963',
+    title: 'Sketchpad & Interactive Graphics',
+    school: 'Graphics / HCI',
+    figure: 'Ivan Sutherland',
+    significance: 'Pioneered light-pen direct manipulation, geometric constraints, and early object-oriented data models.',
+    paradigmShift: 'Transformed computers from batch calculators into interactive visual workspaces.'
+  },
+  {
     year: '1968',
     title: 'Structured Programming & Software Engineering',
     school: 'Engineering',
@@ -216,6 +224,14 @@ export const CS_TIMELINE: HistoricalEvent[] = [
     figure: 'Stephen Cook & Leonid Levin',
     significance: 'Proved SAT is universal across NP, launching systematic polynomial reductions.',
     paradigmShift: 'Gave engineers a precise language for classifying intractable optimization.'
+  },
+  {
+    year: '1973',
+    title: 'Ethernet LAN & Xerox Alto GUI',
+    school: 'Networking / HCI',
+    figure: 'Robert Metcalfe · Alan Kay, Butler Lampson & PARC',
+    significance: 'Combined packet-based local networking with bitmapped displays, windows, mouse pointers, and WYSIWYG editing.',
+    paradigmShift: 'Defined the blueprint of modern personal and networked office computing.'
   },
   {
     year: '1974',
@@ -306,6 +322,14 @@ export const CS_TIMELINE: HistoricalEvent[] = [
     paradigmShift: 'Moved distributed architecture past naïve single-machine illusions.'
   },
   {
+    year: '2004',
+    title: 'MapReduce Distributed Compute',
+    school: 'Distributed Systems',
+    figure: 'Jeffrey Dean & Sanjay Ghemawat',
+    significance: 'Abstracted fault-tolerant parallel batch processing across thousands of commodity servers into map and reduce stages.',
+    paradigmShift: 'Democratized warehouse-scale data analytics and spawned the big-data ecosystem.'
+  },
+  {
     year: '2005',
     title: 'Git Content-Addressed VCS',
     school: 'Software Engineering',
@@ -344,6 +368,14 @@ export const CS_TIMELINE: HistoricalEvent[] = [
     figure: 'Kocher, Horn, Lipp, Gruss & Independent Teams',
     significance: 'Revealed that speculative execution and CPU cache timing can leak secret kernel/process memory across boundaries.',
     paradigmShift: 'Ended the illusion that performance microarchitecture is invisible to security.'
+  },
+  {
+    year: '2020',
+    title: 'AlphaFold 2 Protein Folding',
+    school: 'Deep Learning / Science',
+    figure: 'John Jumper, Demis Hassabis & DeepMind',
+    significance: 'Predicted 3D atomic protein structures from amino-acid sequences at experimental accuracy via equivariant attention.',
+    paradigmShift: 'Proved deep neural architectures can accelerate foundational scientific discovery.'
   },
   {
     year: '2024',
@@ -465,7 +497,74 @@ export const CS_GLOSSARY: GlossaryEntry[] = [
   { term: 'OAuth 2.0 & OIDC', domain: 'Security', chapterNumber: '19', definition: 'Standard protocols separating delegated resource access (OAuth) from signed user identity (OIDC).' },
   { term: 'PKI & Certificate Authority', domain: 'Security', chapterNumber: '19', definition: 'Signed trust hierarchy binding domain or entity identities to verified public encryption keys.' },
   { term: 'Segment Tree / Fenwick Tree', domain: 'Data Structures', chapterNumber: '07', definition: 'Logarithmic trees supporting dynamic range queries alongside point updates over arrays.' },
-  { term: 'Two-Phase Commit (2PC)', domain: 'Databases', chapterNumber: '16', definition: 'Blocking atomic commit protocol coordinating prepare votes before broadcasting global commit/abort.' }
+  { term: 'Two-Phase Commit (2PC)', domain: 'Databases', chapterNumber: '16', definition: 'Blocking atomic commit protocol coordinating prepare votes before broadcasting global commit/abort.' },
+  { term: 'ABI & Calling Convention', domain: 'Compilers', chapterNumber: '11', definition: 'Binary contract specifying register assignment, stack alignment, and symbol layout across compiled modules.' },
+  { term: 'Adjacency List', domain: 'Graphs & DP', chapterNumber: '09', definition: 'Sparse graph layout storing per-vertex outgoing neighbor lists in O(V + E) space.' },
+  { term: 'Ambiguity', domain: 'Automata', chapterNumber: '02', definition: 'Grammar flaw allowing a single valid input string to yield multiple distinct parse trees.' },
+  { term: 'Approximation Ratio', domain: 'Complexity', chapterNumber: '04', definition: 'Provable worst-case multiplier bounding how far a fast heuristic solution deviates from optimal.' },
+  { term: 'Binary Search', domain: 'Algorithms', chapterNumber: '08', definition: 'O(log n) algorithm halving any sorted or monotonic search interval on every comparison.' },
+  { term: 'Cache Stampede', domain: 'Infrastructure', chapterNumber: '18', definition: 'Thundering-herd spike when an expired hot cache key triggers simultaneous redundant backend rebuilds.' },
+  { term: 'Cook–Levin Theorem', domain: 'Complexity', chapterNumber: '04', definition: '1971 proof that Boolean satisfiability (SAT) is NP-complete, anchoring polynomial reductions.' },
+  { term: 'Cross-Validation', domain: 'Machine Learning', chapterNumber: '21', definition: 'Partitioning data into k rotating train/validation folds to estimate out-of-sample generalization reliably.' },
+  { term: 'Decision-Tree Bound', domain: 'Algorithms', chapterNumber: '08', definition: 'Proof that sorting n distinct elements via pairwise comparisons requires Ω(n log n) worst-case steps.' },
+  { term: 'Dependent Types', domain: 'Logic & Types', chapterNumber: '05', definition: 'Expressive types parameterized by runtime values, encoding invariants like exact array lengths statically.' },
+  { term: 'Distribution Shift', domain: 'Machine Learning', chapterNumber: '21', definition: 'Degradation caused when deployed input or label distributions diverge from training samples.' },
+  { term: 'ECDH / X25519', domain: 'Security', chapterNumber: '19', definition: 'Elliptic-curve Diffie–Hellman exchange providing compact fast key agreement with forward secrecy.' },
+  { term: 'Endianness', domain: 'Foundations', chapterNumber: '01', definition: 'Byte-ordering convention placing either most-significant (big) or least-significant (little) byte first.' },
+  { term: 'Entanglement', domain: 'Quantum', chapterNumber: '06', definition: 'Non-classical multi-qubit correlation whose joint state cannot factor into independent single qubits.' },
+  { term: 'Epipolar Geometry', domain: 'Graphics & Vision', chapterNumber: '23', definition: 'Projective constraint linking corresponding image points across two stereo camera viewpoints.' },
+  { term: 'Exploration–Exploitation', domain: 'Classical AI', chapterNumber: '20', definition: 'Sequential decision trade-off between gathering new information and acting on the best known reward.' },
+  { term: 'Fencing Token', domain: 'Distributed', chapterNumber: '17', definition: 'Monotonically increasing lease ID letting storage servers reject delayed writes from stale leaders.' },
+  { term: 'Gustafson’s Law', domain: 'Architecture', chapterNumber: '13', definition: 'Weak-scaling principle showing parallel speedup grows nearly linearly when problem size scales with cores.' },
+  { term: 'Homogeneous Matrix', domain: 'Graphics & Vision', chapterNumber: '23', definition: '4×4 projective matrix unifying 3D translation, rotation, scaling, and perspective into one multiply.' },
+  { term: 'Interference', domain: 'Quantum', chapterNumber: '06', definition: 'Cancellation and reinforcement of complex quantum amplitudes driving genuine algorithmic speedups.' },
+  { term: 'io_uring / epoll', domain: 'Operating Systems', chapterNumber: '14', definition: 'Linux asynchronous I/O interfaces multiplexing thousands of non-blocking sockets and disk requests per thread.' },
+  { term: 'Journaling', domain: 'Operating Systems', chapterNumber: '14', definition: 'Write-ahead filesystem log protecting metadata consistency across sudden crashes or power loss.' },
+  { term: 'Liskov Substitution (LSP)', domain: 'Languages', chapterNumber: '10', definition: 'Subtyping contract guaranteeing derived types can safely replace supertypes without breaking callers.' },
+  { term: 'Loop Invariant', domain: 'Logic & Types', chapterNumber: '05', definition: 'Assertion holding before and after every loop iteration, anchoring inductive correctness proofs.' },
+  { term: 'Max-Flow Min-Cut', domain: 'Graphs & DP', chapterNumber: '09', definition: 'Duality theorem proving maximum network flow equals capacity of its tightest bottleneck cut.' },
+  { term: 'MCTS', domain: 'Classical AI', chapterNumber: '20', definition: 'Monte Carlo Tree Search balancing exploration and rollout estimates inside massive game trees.' },
+  { term: 'Namespaces & cgroups', domain: 'Infrastructure', chapterNumber: '18', definition: 'Linux kernel primitives isolating container visibility (PID/net/mount) and capping CPU/memory quotas.' },
+  { term: 'NAND Completeness', domain: 'Foundations', chapterNumber: '01', definition: 'Property allowing any arbitrary Boolean logic function to be synthesized strictly from NAND gates.' },
+  { term: 'NAT', domain: 'Networking', chapterNumber: '15', definition: 'Network Address Translation multiplexing private IPv4 hosts onto shared public addresses via port rewriting.' },
+  { term: 'NeRF & Gaussian Splatting', domain: 'Graphics & Vision', chapterNumber: '23', definition: 'Differentiable 3D scene representations synthesizing photorealistic novel views from sparse photographs.' },
+  { term: 'Normalization (BCNF)', domain: 'Databases', chapterNumber: '16', definition: 'Relational schema decomposition eliminating redundant dependencies and update/delete anomalies.' },
+  { term: 'Observability', domain: 'Engineering', chapterNumber: '12', definition: 'Inspecting internal system behavior from outside via structured logs, metrics, and distributed traces.' },
+  { term: 'Open Addressing', domain: 'Data Structures', chapterNumber: '07', definition: 'Hash collision resolution storing all entries inline in one array via probing sequences.' },
+  { term: 'Optimal Substructure', domain: 'Graphs & DP', chapterNumber: '09', definition: 'Property where a global optimum builds cleanly from optimal solutions to smaller subproblems.' },
+  { term: 'Partial Failure', domain: 'Distributed', chapterNumber: '17', definition: 'Distributed reality where some nodes fail or stall while others stay reachable, unlike atomic single hosts.' },
+  { term: 'Pipeline Hazard', domain: 'Architecture', chapterNumber: '13', definition: 'Structural, data, or control dependency forcing a pipelined CPU to stall or speculate.' },
+  { term: 'Polynomial Reduction', domain: 'Complexity', chapterNumber: '04', definition: 'Fast transformation mapping problem A onto B to prove B is at least as hard as A.' },
+  { term: 'Property-Based Testing', domain: 'Engineering', chapterNumber: '12', definition: 'Testing universal invariants against hundreds of automatically generated randomized edge-case inputs.' },
+  { term: 'Pushdown Automaton', domain: 'Automata', chapterNumber: '02', definition: 'Finite-state machine augmented with one unbounded LIFO stack, recognizing context-free languages.' },
+  { term: 'Quaternion', domain: 'Graphics & Vision', chapterNumber: '23', definition: 'Four-component unit representation encoding 3D rotations smoothly without Euler gimbal lock.' },
+  { term: 'Qubit', domain: 'Quantum', chapterNumber: '06', definition: 'Fundamental quantum information unit residing in normalized complex amplitude superposition α|0⟩ + β|1⟩.' },
+  { term: 'Radix Sort', domain: 'Algorithms', chapterNumber: '08', definition: 'Non-comparison stable sort bucketing fixed-width integer digits in linear time relative to key width.' },
+  { term: 'Red–Black Tree', domain: 'Data Structures', chapterNumber: '07', definition: 'Self-balancing binary search tree guaranteeing O(log n) worst-case height using colored rotations.' },
+  { term: 'Reduction', domain: 'Computability', chapterNumber: '03', definition: 'Transforming one decision problem into another to transfer decidability or hardness proofs.' },
+  { term: 'Register Allocation', domain: 'Compilers', chapterNumber: '11', definition: 'Mapping unlimited IR temporaries onto scarce physical CPU registers, often via graph coloring.' },
+  { term: 'Residual Connection', domain: 'Deep Learning', chapterNumber: '22', definition: 'Identity skip pathway x + F(x) preserving clean gradient flow across very deep neural stacks.' },
+  { term: 'RLHF / DPO', domain: 'Deep Learning', chapterNumber: '22', definition: 'Post-training methods aligning generative models with human preference rankings over candidate outputs.' },
+  { term: 'RoPE', domain: 'Deep Learning', chapterNumber: '22', definition: 'Rotary Position Embedding injecting relative token distance into Transformer attention by vector rotation.' },
+  { term: 'Side-Channel Attack', domain: 'Security', chapterNumber: '19', definition: 'Recovering secret keys or memory via indirect physical leaks such as cache timing or power draw.' },
+  { term: 'SLI / SLO', domain: 'Infrastructure', chapterNumber: '18', definition: 'Service Level Indicators (measured metrics) and Objectives (reliability targets governing error budgets).' },
+  { term: 'Speed-of-Light RTT', domain: 'Networking', chapterNumber: '15', definition: 'Irreducible propagation delay floor imposed by electromagnetic signals traveling inside optical fiber.' },
+  { term: 'Stability (Sorting)', domain: 'Algorithms', chapterNumber: '08', definition: 'Sorting guarantee preserving original relative order among records sharing identical sort keys.' },
+  { term: 'STRIDE', domain: 'Security', chapterNumber: '19', definition: 'Threat-modeling mnemonic checking Spoofing, Tampering, Repudiation, Info disclosure, DoS, and Elevation.' },
+  { term: 'Subset Construction', domain: 'Automata', chapterNumber: '02', definition: 'Algorithm converting any NFA into an equivalent DFA whose states represent sets of active NFA states.' },
+  { term: 'Sum & Product Types', domain: 'Logic & Types', chapterNumber: '05', definition: 'Algebraic data types pairing choices (tagged unions/OR) and combinations (tuples/structs/AND).' },
+  { term: 'Superposition', domain: 'Quantum', chapterNumber: '06', definition: 'Coherent linear combination of basis states with complex amplitudes until measurement collapses output.' },
+  { term: 'Superscalar OoO', domain: 'Architecture', chapterNumber: '13', definition: 'CPU design issuing multiple instructions per cycle out of order while retiring strictly in program order.' },
+  { term: 'System Call', domain: 'Operating Systems', chapterNumber: '14', definition: 'Controlled hardware trap allowing unprivileged user code to request protected OS kernel services.' },
+  { term: 'Technical Debt', domain: 'Engineering', chapterNumber: '12', definition: 'Accumulated design shortcuts trading immediate delivery speed for higher future maintenance friction.' },
+  { term: 'Topological Sort', domain: 'Graphs & DP', chapterNumber: '09', definition: 'O(V + E) linear ordering of DAG vertices placing every dependency strictly before its dependents.' },
+  { term: 'Union–Find', domain: 'Graphs & DP', chapterNumber: '09', definition: 'Disjoint-set structure answering connectivity queries and merges in near-constant O(α(n)) time.' },
+  { term: 'Universal Turing Machine', domain: 'Computability', chapterNumber: '03', definition: 'Single programmable abstract machine simulating any other Turing machine from its encoded description.' },
+  { term: 'WCAG Accessibility', domain: 'HCI & Ethics', chapterNumber: '24', definition: 'Web Content Accessibility Guidelines ensuring contrast, keyboard focus, semantics, and screen-reader usability.' },
+  { term: 'Weak Generational Hypothesis', domain: 'Compilers', chapterNumber: '11', definition: 'Empirical observation that most allocated heap objects die quickly, driving generational GC efficiency.' },
+  { term: 'WebAssembly (Wasm)', domain: 'Compilers', chapterNumber: '11', definition: 'Compact typed portable bytecode executing near-natively inside memory-isolated browser and edge sandboxes.' },
+  { term: 'Write-Ahead Log (WAL)', domain: 'Databases', chapterNumber: '16', definition: 'Sequential append-only durability log flushed before mutating index pages so commits survive crashes.' },
+  { term: 'Z-Buffer', domain: 'Graphics & Vision', chapterNumber: '23', definition: 'Per-pixel depth array resolving closest visible triangle surfaces during forward rasterization.' }
 ];
 
 export const CS_QUIZ: QuizQuestion[] = [
@@ -475,12 +574,12 @@ export const CS_QUIZ: QuizQuestion[] = [
     domain: 'Foundations',
     prompt: 'Why does 0.1 + 0.2 === 0.3 evaluate to false in IEEE 754 binary floating-point arithmetic?',
     options: [
-      'CPUs randomize least-significant bits for entropy.',
       'One-tenth and two-tenths are repeating fractions in base 2 and get rounded at finite precision.',
+      'CPUs randomize least-significant bits for entropy.',
       'Two’s complement cannot represent positive fractions.',
       'Floating-point addition violates commutativity.'
     ],
-    correctIndex: 1,
+    correctIndex: 0,
     explanation: 'Just as 1/3 repeats in decimal, 1/10 repeats in binary; rounding at 53 significand bits yields a tiny mismatch.'
   },
   {
@@ -490,11 +589,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'Why can a pure deterministic finite automaton (DFA) never validate arbitrarily deeply nested parentheses?',
     options: [
       'DFAs lack access to ASCII punctuation symbols.',
-      'Finite state count cannot count unbounded opening depth without overflowing memory.',
       'Parentheses require Turing-undecidable diagonalization.',
+      'Finite state count cannot count unbounded opening depth without overflowing memory.',
       'NFAs handle nesting while DFAs cannot.'
     ],
-    correctIndex: 1,
+    correctIndex: 2,
     explanation: 'Balanced nesting needs unbounded memory (at least a stack in a pushdown automaton), lifting the language to context-free.'
   },
   {
@@ -504,11 +603,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'What practical engineering consequence follows directly from Rice’s theorem?',
     options: [
       'All sorting algorithms require exponential time.',
-      'No general static analyzer can detect every true semantic bug with zero false alarms.',
       'CPUs cannot execute interpreted languages directly.',
-      'Hash collisions cannot be reduced below 50%.'
+      'Hash collisions cannot be reduced below 50%.',
+      'No general static analyzer can detect every true semantic bug with zero false alarms.'
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation: 'Non-trivial properties of runtime input–output behavior are undecidable, forcing static tools to over- or under-approximate.'
   },
   {
@@ -545,12 +644,12 @@ export const CS_QUIZ: QuizQuestion[] = [
     domain: 'Logic & Types',
     prompt: 'Under the Curry–Howard correspondence, what logical connective maps directly to a tagged union / sum type (Either<A, B>)?',
     options: [
-      'Conjunction (A ∧ B)',
       'Disjunction (A ∨ B)',
+      'Conjunction (A ∧ B)',
       'Universal quantification (∀)',
       'Equality (=)'
     ],
-    correctIndex: 1,
+    correctIndex: 0,
     explanation: 'A sum type holds either an A or a B—mirroring logical OR; structs/tuples mirror logical AND.'
   },
   {
@@ -560,11 +659,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'What physical mechanism enables genuine quantum algorithmic speedups over classical computation?',
     options: [
       'Reading every parallel superposition state simultaneously in one measurement.',
-      'Constructive and destructive interference of complex probability amplitudes before measurement.',
       'Cloning unknown qubits across unlimited registers.',
-      'Eliminating Big-O scaling for every NP-hard problem.'
+      'Eliminating Big-O scaling for every NP-hard problem.',
+      'Constructive and destructive interference of complex probability amplitudes before measurement.'
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation: 'Measurement collapses to one sample; unitary gates interfere wrong paths destructively to amplify right answers.'
   },
   {
@@ -588,11 +687,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'If a Bloom filter returns "not present" for a queried key, what can you conclude with certainty?',
     options: [
       'The key might still exist in the set (1% false-negative rate).',
-      'The key is definitely absent from the set.',
       'The hash table must resize immediately.',
+      'The key is definitely absent from the set.',
       'All bits in the array are set to 1.'
     ],
-    correctIndex: 1,
+    correctIndex: 2,
     explanation: 'Bloom filters never produce false negatives; a single unset bit proves the key was never inserted.'
   },
   {
@@ -601,12 +700,12 @@ export const CS_QUIZ: QuizQuestion[] = [
     domain: 'Algorithms',
     prompt: 'What is the provable worst-case lower bound on pairwise comparisons required to sort n arbitrary distinct elements?',
     options: [
-      'Ω(n)',
       'Ω(n log n)',
+      'Ω(n)',
       'Ω(n²)',
       'Ω(log n)'
     ],
-    correctIndex: 1,
+    correctIndex: 0,
     explanation: 'A binary decision tree must separate n! leaves, requiring height at least log₂(n!) = Ω(n log n).'
   },
   {
@@ -616,11 +715,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'Why can Dijkstra’s algorithm produce incorrect shortest paths on graphs containing negative edge weights?',
     options: [
       'Binary heaps refuse negative integer comparisons.',
-      'It locks in minimum tentative vertices irreversibly before a later negative edge can lower their true cost.',
       'Negative weights force adjacency matrices to become dense.',
-      'Breadth-first search solves negative weights faster.'
+      'Breadth-first search solves negative weights faster.',
+      'It locks in minimum tentative vertices irreversibly before a later negative edge can lower their true cost.'
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation: 'Greedy settling assumes future path extensions never decrease total distance; Bellman–Ford handles negative edges.'
   },
   {
@@ -644,11 +743,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'How does Rust’s ownership and borrow checker prevent data races and use-after-free bugs without a garbage collector?',
     options: [
       'By running every thread sequentially on one CPU core.',
-      'By enforcing statically that references are either uniquely mutable OR multiply shared immutable.',
       'By allocating all variables on disk swap.',
+      'By enforcing statically that references are either uniquely mutable OR multiply shared immutable.',
       'By ignoring pointer aliasing inside loops.'
     ],
-    correctIndex: 1,
+    correctIndex: 2,
     explanation: 'Excluding simultaneous shared + mutable aliasing at compile time eliminates races and dangling frees cleanly.'
   },
   {
@@ -657,12 +756,12 @@ export const CS_QUIZ: QuizQuestion[] = [
     domain: 'Compilers',
     prompt: 'What key advantage motivates converting compiler code into Static Single Assignment (SSA) intermediate form?',
     options: [
-      'It compresses executables to zero bytes.',
       'Assigning each variable once makes def–use chains explicit, sharply simplifying dataflow optimizations.',
+      'It compresses executables to zero bytes.',
       'It removes the need for registers on hardware.',
       'It prevents syntax errors during lexing.'
     ],
-    correctIndex: 1,
+    correctIndex: 0,
     explanation: 'Explicit single definitions make dead-code removal, value numbering, constant propagation, and liveness analysis direct.'
   },
   {
@@ -672,11 +771,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'How does property-based testing complement traditional hand-written example unit tests?',
     options: [
       'It compiles code faster without assertions.',
-      'It generates hundreds of randomized adversarial inputs verifying universal algebraic invariants.',
       'It eliminates continuous integration pipelines.',
-      'It proves total program halting formally.'
+      'It proves total program halting formally.',
+      'It generates hundreds of randomized adversarial inputs verifying universal algebraic invariants.'
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation: 'Automated generators uncover subtle edge cases (empty slices, overflow boundaries, Unicode quirks) missed by examples.'
   },
   {
@@ -685,12 +784,12 @@ export const CS_QUIZ: QuizQuestion[] = [
     domain: 'Architecture',
     prompt: 'By Amdahl’s law, if 10% of a workload must execute strictly sequentially, what is the maximum theoretical speedup even with infinite CPU cores?',
     options: [
-      '10×',
       '90×',
+      '10×',
       '100×',
       'Unlimited'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation: '1 / (0.10 + 0.90/∞) = 1 / 0.10 = 10× hard ceiling.'
   },
   {
@@ -700,11 +799,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'Which practical rule deterministically breaks the circular-wait condition to prevent lock deadlocks?',
     options: [
       'Spin endlessly without backoff.',
-      'Acquire multiple locks strictly in one canonical global order.',
       'Replace virtual memory with flat physical RAM.',
+      'Acquire multiple locks strictly in one canonical global order.',
       'Spawn extra threads per request.'
     ],
-    correctIndex: 1,
+    correctIndex: 2,
     explanation: 'Strict lock ordering forbids cycles inside the wait-for graph, making Coffman circular wait impossible.'
   },
   {
@@ -713,12 +812,12 @@ export const CS_QUIZ: QuizQuestion[] = [
     domain: 'Networking',
     prompt: 'What major transport limitation of HTTP/2-over-TCP led HTTP/3 to adopt QUIC atop UDP?',
     options: [
-      'TCP cannot send JSON text.',
       'TCP head-of-line blocking stalls every multiplexed stream behind a single lost packet.',
+      'TCP cannot send JSON text.',
       'UDP automatically encrypts payloads without TLS.',
       'BGP drops all port 443 traffic.'
     ],
-    correctIndex: 1,
+    correctIndex: 0,
     explanation: 'QUIC multiplexes independent streams over UDP so loss on one stream never stalls unrelated ones.'
   },
   {
@@ -728,11 +827,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'Why do write-heavy databases like RocksDB and Cassandra favor LSM-trees over in-place B+ trees?',
     options: [
       'LSM-trees delete indexes entirely.',
-      'They convert random mutations into sequential in-memory flushes and batched SSTable compactions.',
       'B+ trees cannot survive crash recovery.',
-      'LSM-trees guarantee zero disk space usage.'
+      'LSM-trees guarantee zero disk space usage.',
+      'They convert random mutations into sequential in-memory flushes and batched SSTable compactions.'
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation: 'Sequential appends saturate write bandwidth far more efficiently than scattered random page overwrites.'
   },
   {
@@ -756,11 +855,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'Because asynchronous networks drop ACKs unpredictably, how do reliable APIs approximate "exactly-once" payment execution?',
     options: [
       'By disabling all timeouts.',
-      'By combining at-least-once retries with idempotent server-side request keys.',
       'By trusting wall-clock timestamps across servers.',
+      'By combining at-least-once retries with idempotent server-side request keys.',
       'By lowering TCP window size to 1 byte.'
     ],
-    correctIndex: 1,
+    correctIndex: 2,
     explanation: 'Retrying safely with a unique deduplicated operation ID guarantees the side effect executes once.'
   },
   {
@@ -769,12 +868,12 @@ export const CS_QUIZ: QuizQuestion[] = [
     domain: 'Infrastructure',
     prompt: 'A request fans out in parallel to 100 microservices, each independently taking >50 ms only 1% of the time (p99 = 50 ms). Roughly what share of user requests wait >50 ms?',
     options: [
+      '~63%',
       '~1%',
       '~10%',
-      '~63%',
       '~99%'
     ],
-    correctIndex: 2,
+    correctIndex: 0,
     explanation: 'Tail-at-scale amplification: 1 − 0.99¹⁰⁰ ≈ 0.634 (~63% of overall requests hit at least one slow shard).'
   },
   {
@@ -784,11 +883,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'Why should password storage use Argon2id with unique random salts instead of bare SHA-256?',
     options: [
       'SHA-256 is reversible.',
-      'SHA-256 is deliberately blazing fast on GPUs, enabling billions of guesses per second; Argon2id adds memory-hard cost.',
       'Argon2id skips hashing entirely.',
-      'Salts replace TLS encryption on the wire.'
+      'Salts replace TLS encryption on the wire.',
+      'SHA-256 is deliberately blazing fast on GPUs, enabling billions of guesses per second; Argon2id adds memory-hard cost.'
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation: 'Unique salts defeat rainbow tables while memory-hard work sharply throttles offline brute-force rigs.'
   },
   {
@@ -812,11 +911,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'Normalizing features using the mean and standard deviation computed over the entire dataset BEFORE train/test splitting causes:',
     options: [
       'Reduced bias with zero downsides.',
-      'Data leakage that inflates reported validation performance.',
       'Automatic L1 sparsity.',
+      'Data leakage that inflates reported validation performance.',
       'Convexity guarantee.'
     ],
-    correctIndex: 1,
+    correctIndex: 2,
     explanation: 'Fit scalers, imputers, and selectors strictly on training folds so test distributions stay unseen.'
   },
   {
@@ -825,12 +924,12 @@ export const CS_QUIZ: QuizQuestion[] = [
     domain: 'Deep Learning',
     prompt: 'Which architectural innovation lets Transformers route information across distant tokens in parallel without sequential recurrence?',
     options: [
-      '2×2 Max Pooling',
       'Scaled dot-product self-attention',
+      '2×2 Max Pooling',
       'Random forest bagging',
       'Linear hash probing'
     ],
-    correctIndex: 1,
+    correctIndex: 0,
     explanation: 'All-pairs attention computes contextual weights directly in parallel, replacing sequential RNN bottlenecks.'
   },
   {
@@ -840,11 +939,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'According to the Nyquist–Shannon sampling theorem, what causes jagged aliasing artifacts when rendering crisp diagonal edges?',
     options: [
       'GPU shader precision overflow.',
-      'High-frequency visual transitions exceeding half the discrete pixel sampling rate.',
       'Missing TCP congestion control.',
-      'Excessive Z-buffer depth bits.'
+      'Excessive Z-buffer depth bits.',
+      'High-frequency visual transitions exceeding half the discrete pixel sampling rate.'
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation: 'Undersampled high frequencies fold back into false low-frequency stair-stepping patterns.'
   },
   {
@@ -868,11 +967,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'What fundamental limit does the FLP impossibility theorem (1985) establish for distributed consensus?',
     options: [
       'Distributed nodes can never communicate over fiber optics.',
-      'No deterministic consensus protocol guarantees termination in a purely asynchronous network if even one node may crash.',
       'Byzantine nodes can be tolerated with f + 1 replicas.',
+      'No deterministic consensus protocol guarantees termination in a purely asynchronous network if even one node may crash.',
       'Vector clocks consume exponential disk space.'
     ],
-    correctIndex: 1,
+    correctIndex: 2,
     explanation: 'Safety can always be preserved, so real protocols (Raft, Paxos) rely on partial synchrony and randomized timeouts to achieve liveness.'
   },
   {
@@ -881,12 +980,12 @@ export const CS_QUIZ: QuizQuestion[] = [
     domain: 'Algorithms',
     prompt: 'How does the Fast Fourier Transform (FFT) accelerate signal spectral analysis and polynomial multiplication?',
     options: [
-      'By rounding all coefficients to zero.',
       'By exploiting roots-of-unity symmetry via divide-and-conquer to lower complexity from O(n²) to O(n log n).',
+      'By rounding all coefficients to zero.',
       'By replacing recursion with a hash table.',
       'By running strictly on quantum qubits.'
     ],
-    correctIndex: 1,
+    correctIndex: 0,
     explanation: 'Cooley–Tukey splits even and odd terms recursively, turning quadratic convolutions into O(n log n) pointwise multiplies.'
   },
   {
@@ -896,11 +995,11 @@ export const CS_QUIZ: QuizQuestion[] = [
     prompt: 'What major operational vulnerability occurs in Two-Phase Commit (2PC) if the coordinator crashes right after collecting "yes" votes?',
     options: [
       'Shards silently drop their historical tables.',
-      'Participating shards must block holding locks indefinitely until the coordinator recovers.',
       'Read Committed automatically upgrades to Serializable.',
-      'Write-ahead logs stop compressing.'
+      'Write-ahead logs stop compressing.',
+      'Participating shards must block holding locks indefinitely until the coordinator recovers.'
     ],
-    correctIndex: 1,
+    correctIndex: 3,
     explanation: 'Once a participant votes prepared, it cannot unilaterally abort or commit safely—making 2PC a blocking protocol.'
   },
   {
@@ -916,5 +1015,117 @@ export const CS_QUIZ: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation: 'Hardware two’s complement wraps, but C/C++ treat signed overflow as undefined behavior—use explicit bounds checks or wrapping primitives.'
+  },
+  {
+    id: 'csq33',
+    chapterNumber: '02',
+    domain: 'Automata',
+    prompt: 'Why can backtracking regex engines suffer catastrophic ReDoS slowdowns while pure DFA-based engines guarantee linear scanning?',
+    options: [
+      'Backtracking extensions exit the regular class and can explore exponentially many match paths on crafted inputs.',
+      'DFAs run exclusively on GPUs.',
+      'Pure regular expressions prohibit repetition operators.',
+      'Backtracking engines ignore character encoding limits.'
+    ],
+    correctIndex: 0,
+    explanation: 'Thompson NFA/DFA engines track active state sets in O(n·m) worst-case time, avoiding exponential backtracking.'
+  },
+  {
+    id: 'csq34',
+    chapterNumber: '05',
+    domain: 'Logic & Types',
+    prompt: 'What two properties together establish formal type soundness ("well-typed programs cannot go wrong")?',
+    options: [
+      'Recursion and laziness',
+      'Polymorphism and inheritance',
+      'Progress and preservation',
+      'Soundness and completeness of SAT'
+    ],
+    correctIndex: 2,
+    explanation: 'Progress ensures well-typed expressions are values or can step; preservation ensures stepping keeps their type valid.'
+  },
+  {
+    id: 'csq35',
+    chapterNumber: '06',
+    domain: 'Quantum',
+    prompt: 'What speedup does Grover’s quantum algorithm provide for unstructured search over N items?',
+    options: [
+      'Constant O(1) lookup',
+      'Exponential O(log N)',
+      'Zero improvement over classical search',
+      'Quadratic O(√N) via amplitude amplification'
+    ],
+    correctIndex: 3,
+    explanation: 'Grover halves effective symmetric key entropy (e.g., AES-256 retains ~128-bit resistance), unlike Shor’s exponential factoring break.'
+  },
+  {
+    id: 'csq36',
+    chapterNumber: '11',
+    domain: 'Compilers',
+    prompt: 'Which empirical pattern allows generational garbage collectors to reclaim most dead memory rapidly?',
+    options: [
+      'Long-lived objects never contain pointers.',
+      'Most allocated objects die very quickly (weak generational hypothesis).',
+      'Heap memory allocates linearly on the CPU register file.',
+      'Reference cycles occur only in static arrays.'
+    ],
+    correctIndex: 1,
+    explanation: 'Concentrating frequent minor collections on a small nursery keeps GC throughput high and pause times short.'
+  },
+  {
+    id: 'csq37',
+    chapterNumber: '13',
+    domain: 'Architecture',
+    prompt: 'What causes "false sharing" slowdowns across two CPU cores updating completely independent variables?',
+    options: [
+      'Both cores accidentally overwrite the same memory address.',
+      'Virtual memory maps both threads to identical stack pointers.',
+      'Both variables sit inside the same 64-byte cache line, triggering coherence invalidation ping-pong.',
+      'Branch prediction disables L1 caches globally.'
+    ],
+    correctIndex: 2,
+    explanation: 'MESI tracks coherence per cache line, not per variable—padding or aligning hot per-thread counters prevents ping-pong.'
+  },
+  {
+    id: 'csq38',
+    chapterNumber: '14',
+    domain: 'Operating Systems',
+    prompt: 'Why is Unix fork() typically near-instantaneous even when a parent process occupies gigabytes of RAM?',
+    options: [
+      'Copy-on-write shares physical memory pages read-only until either process mutates a page.',
+      'It moves all parent RAM synchronously to SSD swap first.',
+      'It copies pages using UDP datagrams.',
+      'Child processes share the parent’s mutable heap indefinitely.'
+    ],
+    correctIndex: 0,
+    explanation: 'Marking shared page-table entries read-only defers physical duplication exclusively to pages that are actually written.'
+  },
+  {
+    id: 'csq39',
+    chapterNumber: '19',
+    domain: 'Security',
+    prompt: 'What specific protection does ephemeral ECDHE forward secrecy provide inside TLS 1.3?',
+    options: [
+      'It prevents phishing websites from registering lookalike domains.',
+      'It eliminates the need for symmetric encryption after handshake.',
+      'It makes passwords immune to reuse across sites.',
+      'Compromising the server’s long-term private key later cannot decrypt previously recorded sessions.'
+    ],
+    correctIndex: 3,
+    explanation: 'Discarding per-session ephemeral key pairs guarantees past traffic remains confidential even after future key theft.'
+  },
+  {
+    id: 'csq40',
+    chapterNumber: '23',
+    domain: 'Graphics & Vision',
+    prompt: 'Why do 3D game engines and robotics stacks generally store orientations as unit quaternions instead of Euler angles?',
+    options: [
+      'Euler angles cannot rotate objects around the Z axis.',
+      'Quaternions avoid gimbal lock singularities and support smooth spherical linear interpolation (SLERP).',
+      'Quaternions require half as many bytes as 2D coordinates.',
+      'GPUs cannot multiply 4×4 matrices.'
+    ],
+    correctIndex: 1,
+    explanation: 'When two Euler axes align, a degree of freedom vanishes (gimbal lock); unit quaternions represent SO(3) smoothly.'
   }
 ];

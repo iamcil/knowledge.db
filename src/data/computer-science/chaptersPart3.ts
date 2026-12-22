@@ -44,6 +44,10 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
         title: 'SIMD, Multicore, and Amdahl’s Law',
         paragraphs: [
           'When Dennard power scaling ended around 2005–2006, single-thread frequency stalled and architectures shifted toward multicore parallelism, wide SIMD vector lanes, and domain accelerators (GPUs executing SIMT warps, TPUs). Weak hardware memory models reorder loads and stores out of sight unless constrained by explicit fences/barriers. Amdahl’s law limits total speedup strictly by the serial fraction s remaining unparallelized: Speedup ≤ 1 / (s + (1 − s)/N)—so even a 5% serial bottleneck caps maximum theoretical gain at 20× regardless of core count.'
+        ],
+        keyPoints: [
+          { term: 'Superscalar Out-of-Order (OoO) Execution', detail: 'Modern cores fetch and decode multiple instructions per cycle, eliminate false dependencies via register renaming, execute independent ops out of order as operands arrive, and retire results strictly in program order via a Reorder Buffer (ROB).' },
+          { term: 'Gustafson’s Law (Weak Scaling)', detail: 'Counterbalances Amdahl’s fixed-problem ceiling: when larger core counts tackle proportionally larger datasets in fixed wall time, scaled speedup rises nearly linearly with N.' },
         ]
       }
     ],
@@ -100,6 +104,10 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
         title: 'Synchronization and Crash-Safe Filesystems',
         paragraphs: [
           'Preventing race conditions requires hardware atomic instructions (compare-and-swap, load-linked/store-conditional) underpinning mutexes, semaphores, and lock-free queues. Modern persistent filesystems (ext4, APFS, ZFS) protect metadata consistency across sudden power loss using write-ahead journaling or copy-on-write trees rather than naive in-place overwrites.'
+        ],
+        keyPoints: [
+          { term: 'Thrashing & Working Set', detail: 'When active process pages exceed physical RAM, the kernel spends nearly all cycles swapping pages to disk rather than running code—dropping CPU utilization toward zero.' },
+          { term: 'mmap & Async I/O (epoll / io_uring)', detail: 'Memory-mapped files let processes access disk pages through the virtual-memory cache with fewer copies; epoll and ring-buffer io_uring let a single thread multiplex tens of thousands of non-blocking sockets and storage requests.' },
         ]
       }
     ],
@@ -157,6 +165,10 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
         title: 'Naming, Routing, and Latency Physics',
         paragraphs: [
           'DNS translates human names hierarchically (root → TLD → authoritative) with aggressive TTL caching; BGP exchanges reachability policies between Autonomous Systems (vulnerable historically to prefix hijacks without RPKI validation). Above all, light traveling through glass fiber moves roughly 200,000 km/s—meaning a single trans-oceanic round trip faces irreducible physical latency floors measured in tens to hundreds of milliseconds.'
+        ],
+        keyPoints: [
+          { term: 'ARP, DHCP & NAT', detail: 'ARP maps local IP addresses to link-layer MAC frames; DHCP leases subnet addresses dynamically; NAT rewrites private IP:port tuples onto shared public IPv4 addresses—conserving space while complicating direct peer-to-peer connections.' },
+          { term: 'REST vs. gRPC vs. WebSockets', detail: 'REST maps stateless CRUD operations onto HTTP verbs and JSON; gRPC pairs strongly typed Protobuf schemas with HTTP/2 streaming for fast internal RPC; WebSockets upgrade HTTP into persistent full-duplex channels for live push updates.' },
         ]
       }
     ],
@@ -211,6 +223,11 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
         title: 'Row vs. Columnar Storage (OLTP vs. OLAP)',
         paragraphs: [
           'Transactional workloads read/write whole rows fast (row-oriented). Analytical queries aggregate two columns across billions of rows (SUM, GROUP BY). Columnar engines (Parquet, DuckDB, ClickHouse) pack identical data types together, enabling massive dictionary/run-length compression and SIMD vectorized scans skipping irrelevant columns completely. Across distributed shards, atomic commits require coordinators like Two-Phase Commit (2PC)—though coordinator crashes can block locks—while semantic search systems pair embeddings with approximate nearest-neighbor graphs such as HNSW.'
+        ],
+        keyPoints: [
+          { term: 'Normalization (1NF–3NF / BCNF)', detail: 'Decomposing tables so every non-key attribute depends strictly on the whole candidate key eliminates update, insert, and delete anomalies; selective denormalization deliberately duplicates data when read-heavy paths outweigh write consistency costs.' },
+          { term: 'Composite & Covering Indexes', detail: 'B+ tree indexes on (a, b) accelerate queries filtering leftmost prefix a; covering indexes include projected columns directly inside leaf pages to avoid extra table heap lookups.' },
+          { term: 'Partitioning & Sharding', detail: 'Horizontal range or hash sharding splits rows across nodes to exceed single-machine write/storage limits—requiring explicit shard keys to avoid hot spots and expensive scatter–gather cross-shard joins.' },
         ]
       }
     ],
@@ -268,6 +285,10 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
         title: 'Consensus (Paxos/Raft) and Idempotency',
         paragraphs: [
           'The FLP impossibility theorem (Fischer, Lynch & Paterson, 1985) proves no deterministic consensus protocol can guarantee termination in a purely asynchronous network if even a single node may crash silently—so real systems combine safety guarantees with partial synchrony (randomized election timeouts). Replicated state machines agree on one immutable log order despite minority crash failures using Raft or Paxos: term-numbered leader election, majority quorums (tolerating f crashes with 2f + 1 nodes), and log-matching invariants guaranteeing a split-brain leader can never commit conflicting entries. When nodes may act maliciously (Byzantine Fault Tolerance, PBFT), tolerating f liars requires 3f + 1 nodes. Finally, because networks drop acknowledgments unpredictably, "exactly-once delivery" is impossible in isolation—reliable systems deliver at-least-once paired with idempotent operations (unique request keys).'
+        ],
+        keyPoints: [
+          { term: 'Split-Brain & Fencing Tokens', detail: 'A GC-paused leader can wake believing its expired lease is still valid and corrupt shared storage. Monotonically increasing fencing tokens let storage servers reject writes carrying stale leader epochs.' },
+          { term: 'CRDTs vs. Consensus', detail: 'When operations form a mathematical join-semilattice (commutative, associative, idempotent), CRDTs achieve strong eventual convergence offline with zero coordination round trips—unlike uniqueness constraints or balances requiring consensus.' },
         ]
       }
     ],
@@ -318,6 +339,14 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
             ['Backpressure', 'Propagates queue saturation upstream', 'Out-of-memory crashes from unbounded buffers'],
           ],
         }
+      },
+      {
+        id: 'caching-slo-profiling',
+        title: 'Caching Strategies, SLOs, and Performance Profiling',
+        paragraphs: [
+          'Caches collapse repeated read costs across CDNs, reverse proxies, and in-memory tiers (Redis/Memcached), using distinct write policies: cache-aside (app fetches and populates on miss), write-through (updates cache and database together), and write-back (buffers dirty writes asynchronously for peak throughput at durability risk). Guard hot keys against cache stampedes (thundering herd) using request coalescing (singleflight) and jittered TTL expirations.',
+          'Reliability engineering anchors targets quantitatively through SLIs (measured indicators like p99 latency or error rate), SLOs (target thresholds such as 99.9% over 30 days), and error budgets balancing release velocity against stability. When tuning throughput, always profile before optimizing—comparing workloads against hardware compute-to-bandwidth ceilings (the Roofline model) to separate CPU-bound loops from memory- or I/O-bound stalls.'
+        ]
       }
     ],
     thinkers: [

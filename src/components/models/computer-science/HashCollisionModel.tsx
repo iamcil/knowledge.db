@@ -43,7 +43,7 @@ export function HashCollisionModel() {
     }
 
     const markerY = strategy === 'linear'
-      ? Math.min(maxY, 0.5 * (1 + 1 / Math.pow(Math.max(0.05, 1 - stats.a), 2)))
+      ? Math.min(maxY, 0.5 * (1 + 1 / Math.pow(Math.max(0.02, 1 - stats.a), 2)))
       : 1 + stats.a;
 
     return {

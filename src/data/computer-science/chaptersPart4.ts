@@ -44,6 +44,11 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
         title: 'Threat Modeling and Defense-in-Depth',
         paragraphs: [
           'Real breaches rarely crack AES—they exploit software bugs, leaked tokens, or confused boundaries: injection flaws (solved by parameterized queries), cross-site scripting (contextual output encoding + CSP), broken authorization checks, memory corruption, and microarchitectural side channels (Spectre/Meltdown leaking secrets via CPU cache timing).'
+        ],
+        keyPoints: [
+          { term: 'Least Privilege & Zero Trust', detail: 'Grant every service, user, and token strictly the narrowest scope needed; verify identity and authorization per request rather than trusting implicit private-network location.' },
+          { term: 'STRIDE Threat Modeling', detail: 'Systematic design checklist enumerating Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, and Elevation of privilege before shipping code.' },
+          { term: 'CSRF, SSRF & Supply-Chain Attacks', detail: 'Block cross-site request forgery via SameSite cookies/Origin checks, server-side request forgery via egress allowlists and metadata blocking, and dependency tampering via locked cryptographic hashes and reproducible builds.' },
         ]
       }
     ],
@@ -206,6 +211,10 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
         title: 'Known Limitations and Epistemic Humility',
         paragraphs: [
           'Despite striking fluency, autoregressive generators optimize conditional token plausibility rather than grounded factual truth—producing confident hallucinations, sensitivity to prompt framing, and uneven multi-step reliability outside verification loops. Mechanistic interpretability seeks to decompose opaque weights into understandable circuits, yet full transparency of frontier models remains an open research problem.'
+        ],
+        keyPoints: [
+          { term: 'Positional Encodings (RoPE)', detail: 'Because bare self-attention is permutation-invariant, Transformers inject token order—modern Rotary Position Embeddings (RoPE) encode relative distance directly by rotating query and key vectors.' },
+          { term: 'RAG & Tool Augmentation', detail: 'Retrieval-Augmented Generation grounds responses in live external citations fetched at query time, while tool execution delegates arithmetic, search, and code checks to deterministic software.' },
         ]
       }
     ],
@@ -256,6 +265,14 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
         paragraphs: [
           'Converting continuous scenes to discrete pixel grids obeys the Nyquist–Shannon sampling theorem: frequencies exceeding half the sampling rate fold backward as jagged aliasing artifacts, suppressed by pre-filtering or multisampling (MSAA/TAA). Physically Based Rendering (PBR) models energy-conserving Bidirectional Reflectance Distribution Functions (BRDFs)—separating dielectric diffuse scatter from metallic Fresnel mirror reflections.'
         ]
+      },
+      {
+        id: 'neural-vision-3d',
+        title: 'Neural Vision, 3D Reconstruction, and Rotations',
+        paragraphs: [
+          'Modern computer vision fuses classical projective geometry with deep architectures: convolutional detectors and U-Net/Transformer segmenters localize objects at pixel precision, while Vision Transformers (ViTs) treat image patches directly as attention tokens. For photorealistic 3D capture from sparse photographs, Neural Radiance Fields (NeRFs) and 3D Gaussian Splatting optimize differentiable scene representations yielding real-time novel-view synthesis.',
+          'Representing 3D orientation reliably matters across both graphics and robotics: Euler angles suffer gimbal lock (losing a rotational degree of freedom when two axes align), so engines store rotations as unit quaternions supporting smooth spherical linear interpolation (SLERP) without singularities.'
+        ]
       }
     ],
     thinkers: [
@@ -302,6 +319,10 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
         title: 'Algorithmic Fairness and Sociotechnical Responsibility',
         paragraphs: [
           'Automated decisions affect hiring, credit, healthcare, and criminal risk scoring—carrying structural feedback loops. Crucially, fairness impossibility theorems (Chouldechova; Kleinberg et al.) prove that whenever base rates differ between groups, no imperfect classifier can simultaneously satisfy calibration, equal false-positive rates, and equal false-negative rates. Technical optimization therefore never substitutes for explicit human value judgments, contestability, and transparent governance.'
+        ],
+        keyPoints: [
+          { term: 'Usability Heuristics & Cognitive Load', detail: 'Nielsen’s principles—visible system status, error prevention, recognition over recall, and forgiving undo—cut extraneous working-memory load so users stay focused on their goal.' },
+          { term: 'Dark Patterns & Informed Agency', detail: 'Deceptive layouts exploit confirmation bias and friction asymmetry (easy opt-in, buried opt-out) to override user intent—turning interaction design from usability into an ethical boundary.' },
         ]
       }
     ],

@@ -59,17 +59,17 @@ function solve(algo: SearchAlgo, walls: Set<number>) {
       }
     }
   } else if (algo === 'dfs') {
-    const stack = [START];
+    const stack: [number, number | null][] = [[START, null]];
     while (stack.length > 0) {
-      const cur = stack.pop()!;
+      const [cur, parent] = stack.pop()!;
       if (seen.has(cur)) continue;
       seen.add(cur);
+      if (parent !== null) cameFrom.set(cur, parent);
       visitedOrder.push(cur);
       if (cur === GOAL) break;
       for (const n of neighbors(cur).reverse()) {
         if (!seen.has(n)) {
-          if (!cameFrom.has(n)) cameFrom.set(n, cur);
-          stack.push(n);
+          stack.push([n, cur]);
         }
       }
     }

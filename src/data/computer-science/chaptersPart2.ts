@@ -142,7 +142,9 @@ export const CS_CHAPTERS_PART_2: Chapter[] = [
             ['Dijkstra', 'Non-negative weights', 'O((V + E) log V) with binary heap'],
             ['A* Search', 'Non-negative + admissible heuristic h(v)', 'Prunes search sharply toward target'],
             ['Bellman–Ford', 'Allows negative weights; detects neg cycles', 'O(V · E)'],
+            ['Floyd–Warshall', 'All-pairs shortest paths (no neg cycles)', 'O(V³) time · O(V²) space'],
             ['Kruskal MST + Union–Find', 'Undirected weighted spanning tree', 'O(E log E)'],
+            ['Tarjan SCC', 'Maximal directed cycles in one DFS pass', 'O(V + E)'],
           ],
         }
       },
@@ -208,6 +210,14 @@ export const CS_CHAPTERS_PART_2: Chapter[] = [
           'A closure bundles a function with references to its enclosing lexical scope—enabling callbacks, higher-order composition, and lightweight encapsulation. Eager languages evaluate arguments before calls; lazy languages (Haskell) defer evaluation via thunks until demanded, enabling infinite data structures.',
           'Manual memory management (C/C++) risks use-after-free, double-free, and buffer overflows—source of most severe memory-corruption vulnerabilities. Modern languages prevent them via either runtime garbage collection (Java, Go, Python) or compile-time ownership and borrow checking (Rust), enforcing at most one mutable reference OR any number of shared immutable references statically with zero GC pauses.'
         ]
+      },
+      {
+        id: 'polymorphism-subtyping',
+        title: 'Polymorphism, Subtyping, and Effect Boundaries',
+        paragraphs: [
+          'Abstraction scales via three distinct mechanisms: parametric polymorphism (generics reusing one algorithm across arbitrary types), ad-hoc polymorphism (operator overloading, typeclasses, or traits dispatching behavior per type), and subtype polymorphism (interfaces/inheritance resolved via virtual tables at runtime). Generics compile either via monomorphization (fast specialized copies, larger binaries) or type erasure (compact bytecode, boxed primitives).',
+          'Under the Liskov Substitution Principle (LSP), a subtype must honor every behavioral contract promised by its supertype—variance rules keep function parameters contravariant and return types covariant to prevent silent runtime crashes. Emerging effect systems track I/O, exceptions, and async suspension directly in function signatures alongside types.'
+        ]
       }
     ],
     thinkers: [
@@ -257,6 +267,14 @@ export const CS_CHAPTERS_PART_2: Chapter[] = [
             ['Concurrent Tri-Color', 'Marks concurrently with mutator via write barriers', 'Millisecond tail pauses; modest CPU/memory overhead'],
           ],
         }
+      },
+      {
+        id: 'linking-abi-wasm',
+        title: 'ABIs, Linking, and Portable Sandboxed Targets',
+        paragraphs: [
+          'Compiling individual files produces relocatable object code; static linkers resolve symbols into a single self-contained binary, whereas dynamic linkers load shared libraries at launch (trading smaller binaries and live security patches for runtime lookup overhead). The Application Binary Interface (ABI) fixes calling conventions—which registers pass arguments, who saves volatile registers, and how stack frames align—so separately compiled modules (e.g., C, Rust, Python extensions) interoperate safely.',
+          'Portable bytecode targets extend that contract across hardware and operating systems. WebAssembly (Wasm) defines a compact, typed stack-machine binary format achieving near-native ahead-of-time (AOT) execution inside memory-isolated sandboxes—running safely across browsers, serverless edge runtimes, and plugin hosts.'
+        ]
       }
     ],
     thinkers: [

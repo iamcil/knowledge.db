@@ -11,7 +11,7 @@ Abstract tools of thought, proof, computation, uncertainty, and complexity.
 
 - **01.1 Mathematics** *(Mapped)* — Arithmetic & Number Theory, Algebra & Linear Algebra, Geometry & Topology, Calculus & Analysis, Discrete Math & Combinatorics, Applied Mathematics.
 - **01.2 Logic** *(Mapped)* — Propositional & Predicate Logic, Modal & Temporal Logic, Set Theory & Foundations, Computability & Proof Theory, Inductive & Informal Logic.
-- **01.3 Computer Science** *(Complete — 24 chapters, 10 interactive models, 52 catalog entries, 30 timeline events, 12 paradigms, 110 glossary terms, 32 quiz items)* — Theory of Computation, Algorithms & Data Structures, Systems & Architecture, Databases & Distributed Systems, Artificial Intelligence & ML, Security & Cryptography, Human–Computer Interaction.
+- **01.3 Computer Science** *(Complete — 24 chapters, 10 interactive models, 72 catalog entries, 34 timeline events, 12 paradigms, 177 glossary terms, 40 quiz items)* — Theory of Computation, Algorithms & Data Structures, Systems & Architecture, Databases & Distributed Systems, Artificial Intelligence & ML, Security & Cryptography, Human–Computer Interaction.
 - **01.4 Statistics** *(Mapped)* — Probability Theory, Descriptive Statistics, Frequentist & Bayesian Inference, Regression & Multivariate Models, Causal Inference, Experimental Design.
 - **01.5 Complex Systems & Information Theory** *(Mapped)* — Information Theory, Systems Theory & Emergence, Cybernetics & Feedback Control, Chaos & Nonlinear Dynamics, Network Science.
 
