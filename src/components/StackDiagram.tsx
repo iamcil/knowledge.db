@@ -147,7 +147,7 @@ export function StackDiagram({ onOpenDiscipline, showFullPageHeader = false }: S
       )}
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <div className="lg:col-span-9 border border-[#222222] bg-[#0B0B0B] p-4 sm:p-6 overflow-x-auto">
+        <div className="lg:col-span-9 border border-[#222222] rounded-lg bg-[#0B0B0B] p-4 sm:p-6 overflow-x-auto">
           <svg
             viewBox={`0 0 ${svgWidth} ${svgHeight}`}
             className="w-full min-w-[780px] h-auto"
@@ -186,16 +186,28 @@ export function StackDiagram({ onOpenDiscipline, showFullPageHeader = false }: S
               const highlighted = isUpstream || isDownstream;
 
               const x1 = a.x + a.w / 2;
-              const y1 = a.y + a.h;
               const x2 = b.x + b.w / 2;
-              const y2 = b.y;
-              const midY = (y1 + y2) / 2;
+              const sameRow = a.y === b.y;
+              let dPath: string;
+              if (sameRow) {
+                const span = Math.abs(x2 - x1);
+                const arch = Math.min(34, 16 + span * 0.045);
+                const baseY = a.y + a.h;
+                dPath = `M ${x1} ${baseY} C ${x1} ${baseY + arch}, ${x2} ${baseY + arch}, ${x2} ${baseY}`;
+              } else {
+                const goingDown = b.y > a.y;
+                const y1 = goingDown ? a.y + a.h : a.y;
+                const y2 = goingDown ? b.y : b.y + b.h;
+                const midY = (y1 + y2) / 2;
+                dPath = `M ${x1} ${y1} C ${x1} ${midY}, ${x2} ${midY}, ${x2} ${y2}`;
+              }
 
               if (!highlighted) {
+                if (sameRow) return null;
                 return (
                   <path
                     key={`${from}-${to}`}
-                    d={`M ${x1} ${y1} C ${x1} ${midY}, ${x2} ${midY}, ${x2} ${y2}`}
+                    d={dPath}
                     fill="none"
                     stroke="#1D1D1D"
                     strokeWidth="0.9"
@@ -206,7 +218,7 @@ export function StackDiagram({ onOpenDiscipline, showFullPageHeader = false }: S
               return (
                 <path
                   key={`${from}-${to}`}
-                  d={`M ${x1} ${y1} C ${x1} ${midY}, ${x2} ${midY}, ${x2} ${y2}`}
+                  d={dPath}
                   fill="none"
                   stroke={isDownstream ? '#EFEFEF' : '#9A9A9A'}
                   strokeWidth={isDownstream ? '1.5' : '1.25'}
@@ -262,6 +274,8 @@ export function StackDiagram({ onOpenDiscipline, showFullPageHeader = false }: S
                     y={node.y}
                     width={node.w}
                     height={node.h}
+                    rx={6}
+                    ry={6}
                     fill={fill}
                     stroke={stroke}
                     strokeWidth={isSelected || node.complete ? '1.35' : '1'}
@@ -295,7 +309,7 @@ export function StackDiagram({ onOpenDiscipline, showFullPageHeader = false }: S
         </div>
 
         {/* Titles-Only Inspector */}
-        <div className="lg:col-span-3 border border-[#222222] bg-[#0B0B0B] p-6 space-y-6">
+        <div className="lg:col-span-3 border border-[#222222] rounded-lg bg-[#0B0B0B] p-6 space-y-6">
           <div className="pb-4 border-b border-[#1E1E1E] space-y-1.5">
             <div className="flex items-center justify-between text-xs text-[#858585] tabular-nums">
               <span>{active.code} · {activePillar?.title}</span>
@@ -357,7 +371,7 @@ export function StackDiagram({ onOpenDiscipline, showFullPageHeader = false }: S
           <button
             type="button"
             onClick={() => onOpenDiscipline(active.id)}
-            className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-medium bg-[#EFEFEF] text-[#080808] hover:bg-white transition-colors cursor-pointer"
+            className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md text-xs font-medium bg-[#EFEFEF] text-[#080808] hover:bg-white transition-colors cursor-pointer"
           >
             <span>Open {active.name}</span>
             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
