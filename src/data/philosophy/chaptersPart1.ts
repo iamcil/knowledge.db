@@ -32,7 +32,7 @@ export const PHILOSOPHY_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Socrates turned ignorance into an analytical starting point rather than a failure.', 'Plato vs. Aristotle launched philosophy’s enduring tension between ideals and observation.', 'Modern science dropped final causes from physics while keeping material and efficient laws.'],
   },
   {
-    id: 'phil-02', number: '02', slug: 'rationalism-empiricism-modern-foundations', part: 'Foundations, Mind & Knowledge', domain: 'Modern Philosophy',
+    id: 'phil-02', number: '03', slug: 'rationalism-empiricism-modern-foundations', part: 'Foundations, Mind & Knowledge', domain: 'Modern Philosophy',
     title: 'Rationalism, Empiricism & Modern Foundations',
     subtitle: 'Cartesian doubt, Spinoza’s monism, Locke’s tabula rasa, Hume’s skepticism, and Kant’s synthetic a priori.',
     summary: 'The seventeenth- and eighteenth-century clash over whether pure reason or sensory experience anchors certainty.',
@@ -62,7 +62,7 @@ export const PHILOSOPHY_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Descartes sought an indubitable axiom; Hume showed raw senses supply correlation, not necessity.', 'Kant shifted inquiry from matching mind to world toward how mind formats experience.', 'Modern empirical science borrows observation from Hume and mathematical models from Descartes.'],
   },
   {
-    id: 'phil-03', number: '03', slug: 'epistemology-knowledge-justification-skepticism', part: 'Foundations, Mind & Knowledge', domain: 'Epistemology',
+    id: 'phil-03', number: '04', slug: 'epistemology-knowledge-justification-skepticism', part: 'Foundations, Mind & Knowledge', domain: 'Epistemology',
     title: 'Epistemology: Knowledge, Justification & Skepticism',
     subtitle: 'Justified True Belief (JTB), Gettier counterexamples, foundationalism vs. coherentism, reliabilism, and Bayesianism.',
     summary: 'What separates genuine knowledge from lucky guesses—and how we justify beliefs under radical doubt.',
@@ -92,7 +92,7 @@ export const PHILOSOPHY_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Knowledge excludes epistemic luck—true justified guesses still fall short.', 'Fallibilism allows genuine knowledge even when absolute Cartesian certainty stays unreachable.', 'Bayesian epistemology reframes belief from binary yes/no into calibrated probability credences.'],
   },
   {
-    id: 'phil-04', number: '04', slug: 'metaphysics-ontology-identity-free-will', part: 'Foundations, Mind & Knowledge', domain: 'Metaphysics',
+    id: 'phil-04', number: '05', slug: 'metaphysics-ontology-identity-free-will', part: 'Foundations, Mind & Knowledge', domain: 'Metaphysics',
     title: 'Metaphysics, Ontology, Identity & Free Will',
     subtitle: 'Universals vs. particulars, Ship of Theseus, personal identity, determinism, libertarianism, and compatibilism.',
     summary: 'Investigating what exists fundamentally, what keeps objects and selves identical over time, and whether choices are free.',
@@ -122,7 +122,7 @@ export const PHILOSOPHY_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Most professional philosophers favor compatibilism—grounding freedom in uncoerced agency.', 'Psychological continuity explains why memory loss feels deeply tied to identity shifts.', 'Ontology clarifies hidden assumptions whenever scientists debate whether fields or numbers “exist.”'],
   },
   {
-    id: 'phil-05', number: '05', slug: 'philosophy-of-mind-hard-problem', part: 'Foundations, Mind & Knowledge', domain: 'Philosophy of Mind',
+    id: 'phil-05', number: '06', slug: 'philosophy-of-mind-hard-problem', part: 'Foundations, Mind & Knowledge', domain: 'Philosophy of Mind',
     title: 'Philosophy of Mind & The Hard Problem of Consciousness',
     subtitle: 'Substance dualism, physicalism, functionalism, qualia, Mary’s Room, philosophical zombies, and panpsychism.',
     summary: 'How subjective first-person experience—feeling redness or pain—fits inside an objective physical universe.',
@@ -152,7 +152,7 @@ export const PHILOSOPHY_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Correlating brain scans with reports explains behavior faster than explaining inner subjectivity.', 'Functionalism explains why machine minds remain conceptually coherent even across different hardware.', 'Consciousness studies sit at a productive frontier linking neuroscience, philosophy, and computation.'],
   },
   {
-    id: 'phil-06', number: '06', slug: 'normative-ethics-virtue-deontology-utilitarianism', part: 'Ethics, Society, Language & Science', domain: 'Normative Ethics',
+    id: 'phil-06', number: '07', slug: 'normative-ethics-virtue-deontology-utilitarianism', part: 'Ethics, Society, Language & Science', domain: 'Normative Ethics',
     title: 'Normative Ethics: Virtue, Deontology & Utilitarianism',
     subtitle: 'Aristotelian eudaimonia, Kant’s Categorical Imperative, Mill’s utility, trolley dilemmas, and moral trade-offs.',
     summary: 'Three grand frameworks deciding what makes an action right: character, duty, or total consequences.',

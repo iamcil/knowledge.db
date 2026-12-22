@@ -7,7 +7,7 @@ export const CHAPTERS_PART_2: Chapter[] = [
     slug: 'cognition-decision',
     part: 'Mind & Cognition',
     domain: 'Cognition',
-    title: 'Cognition, Language & Decision',
+    title: 'Cognition, Language & Decision-Making',
     subtitle: 'How humans reason under uncertainty, deploy fast heuristics, structure language, and solve novel problems.',
     summary: 'Dual-process thinking, bounded rationality, prospect theory, heuristics, language comprehension, and intelligence models.',
     readTime: '8 min read',

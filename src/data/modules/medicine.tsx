@@ -17,9 +17,9 @@ const medicineModule: DisciplineModuleContent = {
   chapters: MEDICINE_CHAPTERS,
   parts: MEDICINE_PARTS,
   models: [
-    { id: 'cardio-pressure', label: 'Hemodynamics (MAP)', chapterRef: 'Ch. 05', render: () => <CardioPressureModel /> },
-    { id: 'pk-clearance', label: 'PK Clearance', chapterRef: 'Ch. 07', render: () => <PkClearanceModel /> },
-    { id: 'diagnostic-predictive', label: 'Screening PPV', chapterRef: 'Ch. 09', render: () => <DiagnosticPredictiveModel /> },
+    { id: 'cardio-pressure', label: 'Hemodynamics (MAP)', chapterRef: 'Ch. 04', render: () => <CardioPressureModel /> },
+    { id: 'pk-clearance', label: 'PK Clearance', chapterRef: 'Ch. 08', render: () => <PkClearanceModel /> },
+    { id: 'diagnostic-predictive', label: 'Screening PPV', chapterRef: 'Ch. 07', render: () => <DiagnosticPredictiveModel /> },
     { id: 'sir-epidemic', label: 'SIR Epidemic', chapterRef: 'Ch. 10', render: () => <SirEpidemicModel /> },
   ],
   catalogs: MEDICINE_CATALOGS,

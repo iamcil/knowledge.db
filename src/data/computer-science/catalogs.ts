@@ -12,7 +12,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Dynamic Array',
         group: 'Linear',
         summary: 'Contiguous resizable memory buffer providing O(1) random access and amortized O(1) append.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Access O(1) · Search O(n) · Append O(1)* · Middle Insert O(n)' },
           { label: 'Mechanism', value: 'Geometric growth (typically 1.5×–2×) keeps resizing copies rare across pushes.' },
@@ -24,7 +24,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Doubly Linked List',
         group: 'Linear',
         summary: 'Pointer-linked heap nodes supporting O(1) splice/removal when holding an existing node reference.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Access O(n) · Search O(n) · Splice O(1) · Space +2 pointers/node' },
           { label: 'Mechanism', value: 'Adjacent prev/next pointers eliminate contiguous shifting during interior mutations.' },
@@ -36,7 +36,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Ring Buffer (Circular Queue)',
         group: 'Linear',
         summary: 'Fixed-capacity array wrapping read/write cursors modulo capacity for lock-free streaming FIFO.',
-        relatedChapter: '14',
+        relatedChapter: '13',
         fields: [
           { label: 'Complexity', value: 'Enqueue O(1) · Dequeue O(1) · Zero heap allocations after init' },
           { label: 'Mechanism', value: 'Power-of-two sizing turns modulo wrap into a single bitwise AND mask.' },
@@ -48,7 +48,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Hash Table',
         group: 'Associative',
         summary: 'Key-value dictionary mapping hashed keys directly onto bucket indices for expected O(1) operations.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Avg O(1) lookup/insert/delete · Worst O(n) on pathological collisions' },
           { label: 'Mechanism', value: 'Chaining or open addressing (linear probing / Robin Hood) with load-factor resizing.' },
@@ -60,7 +60,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Binary Heap',
         group: 'Hierarchical',
         summary: 'Array-packed complete binary tree enforcing parent ≤ children (min-heap) for fast priority extraction.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Peek O(1) · Push/Pop O(log n) · Heapify O(n)' },
           { label: 'Mechanism', value: 'Children live implicitly at 2i+1 and 2i+2—zero pointer overhead.' },
@@ -72,7 +72,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Red–Black / AVL Tree',
         group: 'Hierarchical',
         summary: 'Self-balancing binary search trees keeping height strictly O(log n) under arbitrary updates.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Lookup/Insert/Delete O(log n) worst-case · Ordered range scans' },
           { label: 'Mechanism', value: 'Local rotations plus color (RB) or height-balance (AVL) invariants prevent degeneration.' },
@@ -84,7 +84,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'B+ Tree',
         group: 'Hierarchical',
         summary: 'High-fanout page-aligned search tree anchoring relational database indexes and filesystems.',
-        relatedChapter: '16',
+        relatedChapter: '15',
         fields: [
           { label: 'Complexity', value: '$O(\\log_B n)$ disk reads — billions of rows sit inside depth 3–4' },
           { label: 'Mechanism', value: 'Internal nodes hold keys only; values live inside doubly linked sequential leaves.' },
@@ -96,7 +96,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Trie (Radix / Prefix Tree)',
         group: 'Hierarchical',
         summary: 'Edge-labeled tree sharing common string prefixes so search scales with key length k.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Lookup/Prefix O(k) independent of total stored entries n' },
           { label: 'Mechanism', value: 'Compressed radix trees merge single-child chains to cut pointer bloat.' },
@@ -108,7 +108,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Skip List',
         group: 'Associative',
         summary: 'Layered sorted linked list using randomized express lanes to achieve O(log n) search.',
-        relatedChapter: '16',
+        relatedChapter: '15',
         fields: [
           { label: 'Complexity', value: 'Expected O(log n) lookup/insert/delete · Simple concurrent locking' },
           { label: 'Mechanism', value: 'Geometric coin flips promote nodes upward without global rebalancing rotations.' },
@@ -120,7 +120,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Disjoint Set (Union–Find)',
         group: 'Graph',
         summary: 'Tracks partitioned equivalence classes supporting near-constant amortized merge and query.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: '$O(\\alpha(n))$ inverse Ackermann amortized (< 5 for all practical n)' },
           { label: 'Mechanism', value: 'Path compression flattens parent trees during finds; union by rank limits height.' },
@@ -132,7 +132,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Adjacency List',
         group: 'Graph',
         summary: 'Array/map storing each vertex’s outgoing edge list for compact sparse-graph traversal.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'Space O(V + E) · Iterate neighbors O(deg(v))' },
           { label: 'Mechanism', value: 'Compressed Sparse Row (CSR) packs all edge targets flat for GPU/CPU speed.' },
@@ -144,7 +144,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Bloom Filter',
         group: 'Probabilistic',
         summary: 'Compact bit array with k hashes answering approximate set membership with zero false negatives.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Insert/Query O(k) · ~10 bits per element for ~1% false positive rate' },
           { label: 'Mechanism', value: 'Sets k hash positions to 1; any 0 bit proves definitive non-membership.' },
@@ -156,7 +156,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'HyperLogLog',
         group: 'Probabilistic',
         summary: 'Estimates cardinality (distinct count) across billions of items inside a few kilobytes.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'O(1) update · $\\approx 1.04/\\sqrt{m}$ relative error using m registers' },
           { label: 'Mechanism', value: 'Tracks maximum leading-zero run across hashed buckets and takes harmonic mean.' },
@@ -168,7 +168,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Merkle Tree / DAG',
         group: 'Hierarchical',
         summary: 'Hash tree committing every descendant leaf inside one root digest for tamper-evident verification.',
-        relatedChapter: '12',
+        relatedChapter: '11',
         fields: [
           { label: 'Complexity', value: 'Inclusion proof O(log n) hashes · Tamper detection O(1) root check' },
           { label: 'Mechanism', value: 'Parent node stores cryptographic hash of concatenated child hashes.' },
@@ -180,7 +180,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Segment Tree / Fenwick Tree',
         group: 'Hierarchical',
         summary: 'Supports dynamic prefix or range aggregates (sum, min, max) alongside point updates in logarithmic time.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Build O(n) · Query O(log n) · Update O(log n)' },
           { label: 'Mechanism', value: 'Segment trees store associative intervals; Fenwick trees (BIT) pack prefix spans using lowest-set-bit jumps.' },
@@ -192,7 +192,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'LRU Cache',
         group: 'Associative',
         summary: 'Fixed-capacity cache evicting the least recently accessed entry in strict constant time.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Get O(1) · Put O(1) · Evict O(1)' },
           { label: 'Mechanism', value: 'Pairs a hash map (key → node) with a doubly linked list ordered by recency.' },
@@ -204,7 +204,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'CRDT (Conflict-Free Replicated Data Type)',
         group: 'Distributed',
         summary: 'Data structure whose replicas merge mathematically without central coordination or conflicting states.',
-        relatedChapter: '17',
+        relatedChapter: '16',
         fields: [
           { label: 'Convergence', value: 'Guaranteed strong eventual consistency via commutative, associative, idempotent merges.' },
           { label: 'Mechanism', value: 'State-based join semilattices (G-Counter, OR-Set) or operation-based causal logs (RGA, Yjs).' },
@@ -216,7 +216,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Stack, Queue & Deque',
         group: 'Linear',
         summary: 'Restricted-access linear structures enforcing LIFO, FIFO, or double-ended O(1) operations.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Push/Pop/Peek O(1) amortized (circular array or chunked deque)' },
           { label: 'Mechanism', value: 'Constraining mutation points prevents interior shifts and keeps invariants crisp.' },
@@ -228,7 +228,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'k-d Tree / Quadtree',
         group: 'Hierarchical',
         summary: 'Recursive spatial-partitioning trees accelerating range, collision, and nearest-neighbor queries.',
-        relatedChapter: '23',
+        relatedChapter: '22',
         fields: [
           { label: 'Complexity', value: 'Build O(n log n) · Avg NN O(log n) in low dimensions; degrades in high-d' },
           { label: 'Mechanism', value: 'Alternates axis-aligned hyperplanes (k-d) or 4-way quadrants to prune empty regions.' },
@@ -240,7 +240,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'HNSW Vector Index',
         group: 'Graph',
         summary: 'Multi-layer navigable small-world graph answering approximate nearest-neighbor embedding queries fast.',
-        relatedChapter: '16',
+        relatedChapter: '15',
         fields: [
           { label: 'Complexity', value: 'Avg query O(log n) with tunable recall-vs-latency beam parameter efSearch' },
           { label: 'Mechanism', value: 'Sparse upper layers take long semantic jumps; dense base layer refines nearest hits.' },
@@ -252,7 +252,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Rope / Piece Table',
         group: 'Hierarchical',
         summary: 'Text-buffer structures turning large-document edits from O(n) array shifts into logarithmic operations.',
-        relatedChapter: '07',
+        relatedChapter: '06',
         fields: [
           { label: 'Complexity', value: 'Rope concat/split/insert O(log n) · Piece table append-only undo O(1)' },
           { label: 'Mechanism', value: 'Stores immutable text slices in balanced binary trees (rope) or offset descriptors (piece table).' },
@@ -264,7 +264,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Inverted Index',
         group: 'Associative',
         summary: 'Maps every normalized token to sorted posting lists of documents containing it for sub-second full-text search.',
-        relatedChapter: '16',
+        relatedChapter: '15',
         fields: [
           { label: 'Complexity', value: 'Lookup O(1) term dict + compressed posting-list intersection (skip pointers)' },
           { label: 'Mechanism', value: 'Delta + variable-byte encoding shrinks sorted docID lists alongside BM25 relevance scores.' },
@@ -284,7 +284,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Binary Search',
         group: 'Search & Graph',
         summary: 'Halves any sorted or monotonic search interval per probe in logarithmic time.',
-        relatedChapter: '08',
+        relatedChapter: '07',
         fields: [
           { label: 'Complexity', value: 'Time O(log n) · Space O(1) iterative' },
           { label: 'Mechanism', value: 'Maintains half-open [lo, hi) invariant; generalizes to binary search on answers.' },
@@ -296,7 +296,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Mergesort',
         group: 'Sorting',
         summary: 'Stable divide-and-conquer sort guaranteeing O(n log n) performance independent of input skew.',
-        relatedChapter: '08',
+        relatedChapter: '07',
         fields: [
           { label: 'Complexity', value: 'Time O(n log n) best/avg/worst · Space O(n)' },
           { label: 'Mechanism', value: 'Recursively splits halves, then linearly zips sorted sub-runs preserving equal-key order.' },
@@ -308,7 +308,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Quicksort',
         group: 'Sorting',
         summary: 'In-place partition sort achieving top real-world cache speed with randomized pivot selection.',
-        relatedChapter: '08',
+        relatedChapter: '07',
         fields: [
           { label: 'Complexity', value: 'Avg O(n log n) · Worst O(n²) without randomization/introsort guard' },
           { label: 'Mechanism', value: 'Partitions items around pivot sequentially in-place; 3-way handles duplicates.' },
@@ -320,7 +320,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Timsort',
         group: 'Sorting',
         summary: 'Adaptive hybrid merge/insertion sort dominating Python, Java, and Rust standard libraries.',
-        relatedChapter: '08',
+        relatedChapter: '07',
         fields: [
           { label: 'Complexity', value: 'Best O(n) nearly sorted · Avg/Worst O(n log n) · Stable' },
           { label: 'Mechanism', value: 'Detects natural ascending/descending runs, pads tiny runs via insertion, merges via stack invariants.' },
@@ -332,7 +332,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Dijkstra’s Shortest Path',
         group: 'Search & Graph',
         summary: 'Greedy single-source shortest paths over non-negative weighted graphs.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'O((V + E) log V) with binary heap' },
           { label: 'Mechanism', value: 'Relaxes lowest tentative-distance unsettled vertex irrevocably.' },
@@ -344,7 +344,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'A* Heuristic Search',
         group: 'Search & Graph',
         summary: 'Goal-directed Dijkstra variant ranking frontier nodes by f(n) = g(n) + h(n).',
-        relatedChapter: '20',
+        relatedChapter: '19',
         fields: [
           { label: 'Complexity', value: 'Depends sharply on heuristic tightness; optimal when h is admissible' },
           { label: 'Mechanism', value: 'Underestimating remaining distance h(n) preserves guaranteed shortest path.' },
@@ -356,7 +356,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Bellman–Ford',
         group: 'Search & Graph',
         summary: 'Handles negative edge weights and detects reachable negative-weight cycles cleanly.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'Time O(V · E) · Space O(V)' },
           { label: 'Mechanism', value: 'Relaxes every edge V − 1 passes; any further improvement on pass V proves a negative cycle.' },
@@ -368,7 +368,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Kruskal MST',
         group: 'Search & Graph',
         summary: 'Builds a minimum-weight spanning tree greedily by sorting edges and checking cycles.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'Time O(E log E) dominated by edge sort' },
           { label: 'Mechanism', value: 'Accepts lightest edge bridging two disconnected components via Union–Find.' },
@@ -380,7 +380,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Topological Sort (Kahn / DFS)',
         group: 'Search & Graph',
         summary: 'Linearizes directed acyclic graph (DAG) vertices so every dependency precedes its dependents.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'Time O(V + E) · Simultaneously detects directed cycles' },
           { label: 'Mechanism', value: 'Kahn’s algorithm iteratively peels zero-in-degree nodes from a queue.' },
@@ -392,7 +392,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: '0/1 Knapsack (DP)',
         group: 'Dynamic Programming',
         summary: 'Canonical overlapping-subproblem optimization selecting max value within capacity W.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'Pseudo-polynomial O(n · W) time · O(W) rolling space' },
           { label: 'Mechanism', value: 'dp[w] = max(dp[w], dp[w − wᵢ] + vᵢ) iterating capacity backward per item.' },
@@ -416,7 +416,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'RSA & Elliptic Curve Crypto',
         group: 'String & Crypto',
         summary: 'Asymmetric trapdoor schemes anchoring digital signatures and key establishment.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Security Basis', value: 'RSA: large integer factoring · ECC: elliptic-curve discrete log' },
           { label: 'Key Efficiency', value: '256-bit ECC matches ~3072-bit RSA classical security strength.' },
@@ -428,7 +428,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Raft Consensus',
         group: 'Distributed',
         summary: 'Leader-based replicated log protocol keeping clusters consistent under minority crashes.',
-        relatedChapter: '17',
+        relatedChapter: '16',
         fields: [
           { label: 'Fault Tolerance', value: 'Tolerates f crash failures using 2f + 1 voting nodes' },
           { label: 'Mechanism', value: 'Randomized election timers, term numbers, majority AppendEntries commits.' },
@@ -440,7 +440,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Consistent Hashing',
         group: 'Distributed',
         summary: 'Places nodes and keys on a shared ring to minimize re-sharding when cluster size changes.',
-        relatedChapter: '18',
+        relatedChapter: '17',
         fields: [
           { label: 'Key Movement', value: '~K/N keys remapped on node add/remove vs. nearly all under key % N' },
           { label: 'Mechanism', value: 'Virtual nodes scatter each physical server evenly across the ring to balance load.' },
@@ -452,7 +452,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Heapsort',
         group: 'Sorting',
         summary: 'In-place comparison sort guaranteeing O(n log n) worst-case time with O(1) auxiliary memory.',
-        relatedChapter: '08',
+        relatedChapter: '07',
         fields: [
           { label: 'Complexity', value: 'Time O(n log n) best/avg/worst · Space O(1) · Unstable' },
           { label: 'Mechanism', value: 'Builds a max-heap in O(n), then repeatedly swaps the maximum root to the tail and sifts down.' },
@@ -464,7 +464,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Fast Fourier Transform (FFT)',
         group: 'Search & Graph',
         summary: 'Divide-and-conquer algorithm computing the Discrete Fourier Transform in O(n log n) time.',
-        relatedChapter: '08',
+        relatedChapter: '07',
         fields: [
           { label: 'Complexity', value: 'Time O(n log n) vs. O(n²) naive DFT · Space O(n)' },
           { label: 'Mechanism', value: 'Cooley–Tukey exploits roots-of-unity symmetry to recursively split even and odd indices.' },
@@ -476,7 +476,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Floyd–Warshall (All-Pairs Shortest Paths)',
         group: 'Dynamic Programming',
         summary: 'Compact triple-loop DP computing shortest distances between every pair of vertices.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'Time O(V³) · Space O(V²) · Detects negative cycles via diagonal < 0' },
           { label: 'Mechanism', value: 'Progressively expands allowed intermediate vertices k ∈ [1..V] relaxing dist[i][j].' },
@@ -488,7 +488,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Tarjan’s Strongly Connected Components',
         group: 'Search & Graph',
         summary: 'Finds maximal directed cycles (SCCs) in a single linear-time depth-first traversal.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'Time O(V + E) · Space O(V)' },
           { label: 'Mechanism', value: 'Tracks discovery indices and low-link values on an active recursion stack to pop roots.' },
@@ -500,7 +500,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Max-Flow / Min-Cut (Edmonds–Karp / Dinic)',
         group: 'Search & Graph',
         summary: 'Computes maximum throughput across directed capacitated networks using residual graphs.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'Edmonds–Karp O(V · E²) · Dinic O(V² · E)' },
           { label: 'Mechanism', value: 'Augments shortest/level-graph paths until no residual path reaches sink; saturates min-cut.' },
@@ -512,7 +512,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Breadth-First & Depth-First Search',
         group: 'Search & Graph',
         summary: 'Foundational O(V + E) graph traversals using a queue (layers) or stack/recursion (paths).',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'Time O(V + E) · Space O(V) visited + frontier' },
           { label: 'Guarantee', value: 'BFS guarantees shortest unweighted hop count; DFS finds cycles, SCCs, and topo order.' },
@@ -524,7 +524,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Prim’s MST',
         group: 'Search & Graph',
         summary: 'Grows a single minimum spanning tree outward by always attaching the lightest frontier edge.',
-        relatedChapter: '09',
+        relatedChapter: '08',
         fields: [
           { label: 'Complexity', value: 'O((V + E) log V) with binary heap · O(V²) dense array' },
           { label: 'Mechanism', value: 'Maintains a priority queue of candidate cross-cut edges extending the visited component.' },
@@ -548,7 +548,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Rabin–Karp (Rolling Hash)',
         group: 'String & Crypto',
         summary: 'Matches substring patterns by sliding an incrementally updated numeric hash across text.',
-        relatedChapter: '08',
+        relatedChapter: '07',
         fields: [
           { label: 'Complexity', value: 'Expected O(n + m) · Worst O(n · m) on collisions (verify exact slice)' },
           { label: 'Mechanism', value: 'Subtracts outgoing byte weight and shifts in incoming byte modulo prime in O(1).' },
@@ -560,7 +560,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'SGD & AdamW Optimization',
         group: 'Dynamic Programming',
         summary: 'Iterative first-order optimizers minimizing differentiable loss landscapes across millions to trillions of parameters.',
-        relatedChapter: '22',
+        relatedChapter: '21',
         fields: [
           { label: 'Mechanism', value: 'SGD follows mini-batch negative gradients; AdamW tracks first/second moments plus decoupled weight decay.' },
           { label: 'Scaling', value: 'Warmup + cosine learning-rate schedules stabilize early curvature spikes in Transformers.' },
@@ -572,7 +572,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'k-Means & PCA',
         group: 'Search & Graph',
         summary: 'Unsupervised pillars partitioning points into k centroids (k-Means) or orthogonal max-variance axes (PCA).',
-        relatedChapter: '21',
+        relatedChapter: '20',
         fields: [
           { label: 'Mechanism', value: 'k-Means alternates assignment/centroid updates (k-means++ init); PCA decomposes covariance eigenvectors/SVD.' },
           { label: 'Limitation', value: 'k-Means assumes spherical equal-size clusters; PCA captures strictly linear variance.' },
@@ -603,7 +603,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'TCP',
         group: 'Transport',
         summary: 'Ordered, reliable byte stream with cumulative ACKs, flow windows, and AIMD congestion control.',
-        relatedChapter: '15',
+        relatedChapter: '14',
         fields: [
           { label: 'Trade-Off', value: 'Head-of-line blocking stalls unrelated multiplexed HTTP/2 streams on loss.' },
           { label: 'Handshake', value: '3-way SYN / SYN-ACK / ACK (1 RTT before TLS adds another).' },
@@ -614,7 +614,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'UDP',
         group: 'Transport',
         summary: 'Minimal message-oriented datagram delivery with zero ordering, retry, or congestion logic.',
-        relatedChapter: '15',
+        relatedChapter: '14',
         fields: [
           { label: 'Header Size', value: '8 bytes (ports, length, checksum) — minimal overhead.' },
           { label: 'Primary Use', value: 'DNS lookups, real-time voice/video, games, foundation under QUIC.' },
@@ -625,7 +625,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'QUIC / HTTP/3',
         group: 'Transport',
         summary: 'Encrypted UDP-based multiplexed transport eliminating TCP head-of-line blocking.',
-        relatedChapter: '15',
+        relatedChapter: '14',
         fields: [
           { label: 'Latency Win', value: 'Fuses TLS 1.3 handshake to 1 RTT (0-RTT resume needs replay guards); connection IDs survive Wi-Fi→LTE.' },
           { label: 'Design', value: 'Independent per-stream loss recovery in user space.' },
@@ -636,7 +636,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'TLS 1.3',
         group: 'Security Protocol',
         summary: 'Modern transport encryption pairing ephemeral ECDHE forward secrecy with AEAD ciphers.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Security', value: 'Removes legacy RSA key transport, CBC padding oracles, SHA-1, and compression.' },
           { label: 'Forward Secrecy', value: 'Compromising server long-term key later cannot decrypt recorded sessions.' },
@@ -647,7 +647,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'DNS',
         group: 'Naming',
         summary: 'Globally replicated hierarchical tree mapping domain names to IP records via TTL caching.',
-        relatedChapter: '15',
+        relatedChapter: '14',
         fields: [
           { label: 'Path', value: 'Stub resolver → recursive cache → root → TLD → authoritative nameserver.' },
           { label: 'Security', value: 'DNSSEC signs authenticity; DoH/DoT encrypt lookup privacy.' },
@@ -658,7 +658,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'BGP',
         group: 'Routing',
         summary: 'Policy-driven inter-domain routing protocol exchanging IP prefixes between Autonomous Systems.',
-        relatedChapter: '15',
+        relatedChapter: '14',
         fields: [
           { label: 'Weakness', value: 'Historically trust-based, enabling accidental route leaks or prefix hijacks.' },
           { label: 'Defense', value: 'RPKI cryptographic origin validation rejects forged announcements.' },
@@ -669,7 +669,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'LSM-Tree',
         group: 'Storage Engine',
         summary: 'Append-friendly engine flushing sorted MemTables into immutable compacted SSTables.',
-        relatedChapter: '16',
+        relatedChapter: '15',
         fields: [
           { label: 'Strength', value: 'Turns random updates into sequential disk writes for massive ingest rates.' },
           { label: 'Cost', value: 'Background compaction spikes & Bloom-mitigated multi-level reads.' },
@@ -680,7 +680,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'MVCC',
         group: 'Database Concurrency',
         summary: 'Multi-Version Concurrency Control lets readers observe snapshots without blocking writers.',
-        relatedChapter: '16',
+        relatedChapter: '15',
         fields: [
           { label: 'Mechanism', value: 'Retains timestamped row versions; garbage-collected via vacuum/compaction.' },
           { label: 'Caveat', value: 'Snapshot isolation still allows write skew without serializable checks.' },
@@ -691,7 +691,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'SQL Injection',
         group: 'Vulnerability',
         summary: 'Untrusted input concatenated directly into SQL alters query grammar and privileges.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Root Cause', value: 'Mixing executable command syntax with raw user data.' },
           { label: 'Defense', value: 'Parameterized prepared statements separating code from bound values.' },
@@ -702,7 +702,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Cross-Site Scripting (XSS)',
         group: 'Vulnerability',
         summary: 'Injected scripts execute inside a victim’s browser under the trusted site’s origin.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Impact', value: 'Session theft, unauthorized actions, DOM tampering.' },
           { label: 'Defense', value: 'Contextual escaping, safe framework bindings, strict Content-Security-Policy.' },
@@ -713,7 +713,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'CSRF',
         group: 'Vulnerability',
         summary: 'Third-party sites trick a browser into sending authenticated cookies with forged requests.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Root Cause', value: 'Ambient credentials attached automatically across cross-origin submits.' },
           { label: 'Defense', value: 'SameSite cookies, unpredictable anti-CSRF tokens, Origin header verification.' },
@@ -724,7 +724,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Microarchitectural Side Channels',
         group: 'Vulnerability',
         summary: 'Spectre/timing attacks recover secrets from shared cache latency or speculative execution.',
-        relatedChapter: '13',
+        relatedChapter: '12',
         fields: [
           { label: 'Mechanism', value: 'Transient out-of-order execution leaves measurable traces inside CPU caches.' },
           { label: 'Defense', value: 'Constant-time crypto code, site isolation, speculative fences & microcode updates.' },
@@ -735,7 +735,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'HTTP/1.1 → HTTP/2 → HTTP/3',
         group: 'Application Protocol',
         summary: 'Stateless web semantics evolved from text connections to binary streams over QUIC.',
-        relatedChapter: '15',
+        relatedChapter: '14',
         fields: [
           { label: 'Evolution', value: '1.1: keep-alive text · 2: binary frames & HPACK headers over TCP · 3: multiplexed QUIC/UDP.' },
           { label: 'Key Trade-Off', value: 'HTTP/2 eliminates app-layer HoL blocking; HTTP/3 also removes TCP packet-level HoL blocking.' },
@@ -746,7 +746,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'OAuth 2.0 & OpenID Connect',
         group: 'Security Protocol',
         summary: 'Delegated authorization framework paired with signed JWT identity tokens.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Core Rule', value: 'Use Authorization Code + PKCE and strict state/nonce validation for CSRF protection.' },
           { label: 'Pitfall', value: 'Confusing OAuth access tokens (authorization) with OIDC ID tokens (authentication).' },
@@ -757,7 +757,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Two-Phase Commit (2PC)',
         group: 'Distributed Protocol',
         summary: 'Atomic commit coordinator ensuring all database shards either commit or abort together.',
-        relatedChapter: '16',
+        relatedChapter: '15',
         fields: [
           { label: 'Phases', value: 'Phase 1: Prepare (vote & durably log) · Phase 2: Commit or Abort broadcast.' },
           { label: 'Weakness', value: 'Blocking protocol—if the coordinator crashes after votes, participants hold locks waiting.' },
@@ -768,7 +768,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Memory Corruption (Overflow / UAF)',
         group: 'Vulnerability',
         summary: 'Out-of-bounds writes or dangling pointer reuse hijack control flow or leak secrets.',
-        relatedChapter: '10',
+        relatedChapter: '09',
         fields: [
           { label: 'Root Cause', value: 'Manual allocation/pointer arithmetic lacking bounds or lifetime enforcement.' },
           { label: 'Defense', value: 'Memory-safe languages (Rust, Java, Go), ASLR, stack canaries, CFI, sanitizers (ASan).' },
@@ -779,7 +779,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'gRPC & Protobuf',
         group: 'Application Protocol',
         summary: 'Schema-first binary RPC framework running multiplexed streaming calls atop HTTP/2.',
-        relatedChapter: '15',
+        relatedChapter: '14',
         fields: [
           { label: 'Strength', value: 'Compact typed wire format, bidirectional streaming, code-generated multi-language clients.' },
           { label: 'Trade-Off', value: 'Less human-inspectable than JSON; browsers require gRPC-Web proxies.' },
@@ -790,7 +790,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'WebSockets',
         group: 'Application Protocol',
         summary: 'Upgrades an HTTP handshake into one persistent full-duplex framed TCP message channel.',
-        relatedChapter: '15',
+        relatedChapter: '14',
         fields: [
           { label: 'Advantage', value: 'Sub-frame bidirectional push with minimal per-message header overhead vs. HTTP polling.' },
           { label: 'Scaling Note', value: 'Stateful connections require sticky routing or pub/sub backplanes across server fleets.' },
@@ -801,7 +801,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'SSH (Secure Shell)',
         group: 'Security Protocol',
         summary: 'Authenticated encrypted remote shell, port forwarding, and tunneling over untrusted networks.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Mechanism', value: 'Verifies host key, runs ECDH/PQ hybrid exchange, authenticates client via Ed25519 keys.' },
           { label: 'Note', value: 'Trust-on-first-use (TOFU) warns immediately if a pinned host key ever changes.' },
@@ -812,7 +812,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'ARP, DHCP & NAT',
         group: 'Routing',
         summary: 'Local-link bootstrap trio translating IP↔MAC, leasing addresses, and sharing IPv4 endpoints.',
-        relatedChapter: '15',
+        relatedChapter: '14',
         fields: [
           { label: 'Roles', value: 'ARP resolves local MACs · DHCP assigns IP/DNS/gateway · NAT multiplexes private ports.' },
           { label: 'Trade-Off', value: 'NAT extended IPv4 life but broke symmetric end-to-end reachability (motivating IPv6).' },
@@ -823,7 +823,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'AES-GCM & ChaCha20-Poly1305',
         group: 'Security Protocol',
         summary: 'Modern symmetric AEAD ciphers providing high-speed encryption plus authentication tags.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Hardware Fit', value: 'AES-GCM excels with AES-NI silicon; ChaCha20 runs fast constant-time on any CPU.' },
           { label: 'Fatal Pitfall', value: 'Reusing a nonce with the same key shatters both confidentiality and tag forgery safety.' },
@@ -834,7 +834,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'SHA-256 & BLAKE3',
         group: 'Security Protocol',
         summary: 'Cryptographic hash functions compressing arbitrary bytes into fixed tamper-evident digests.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Properties', value: 'Preimage resistance, second-preimage resistance, and collision resistance (birthday bound).' },
           { label: 'Use Rule', value: 'Never hash passwords with fast hashes directly; pair with salted memory-hard Argon2id.' },
@@ -845,7 +845,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'Argon2id',
         group: 'Security Protocol',
         summary: 'PHC-winning memory-hard key derivation function resisting GPU and ASIC password cracking.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Design', value: 'Blends data-independent (side-channel resistant) and data-dependent (memory-hard) passes.' },
           { label: 'Requirement', value: 'Always combine with a unique random ≥16-byte salt per stored password.' },
@@ -856,7 +856,7 @@ export const CS_CATALOGS: ReferenceCatalog[] = [
         name: 'SSRF (Server-Side Request Forgery)',
         group: 'Vulnerability',
         summary: 'Tricks a backend into fetching internal URLs, cloud metadata endpoints, or private services.',
-        relatedChapter: '19',
+        relatedChapter: '18',
         fields: [
           { label: 'Root Cause', value: 'Fetching attacker-supplied URLs without restricting resolved destination IPs/schemes.' },
           { label: 'Defense', value: 'Allowlist hosts, block RFC 1918/link-local IPs post-DNS (preventing rebinding), enforce IMDSv2.' },

@@ -41,7 +41,7 @@ export const MATH_CATALOGS: ReferenceCatalog[] = [
           { label: 'Mechanism', value: 'Left cosets $gH$ partition $G$ into equal-sized disjoint blocks.' },
           { label: 'Converse Warning', value: 'Dividing $|G|$ does not guarantee a subgroup exists (e.g., $A_4$ has no subgroup of order $6$).' },
         ],
-        relatedChapter: '03',
+        relatedChapter: '04',
       },
       {
         id: 'first-iso',
@@ -53,7 +53,7 @@ export const MATH_CATALOGS: ReferenceCatalog[] = [
           { label: 'Scope', value: 'Holds identically for groups, rings, modules, and vector spaces.' },
           { label: 'Meaning', value: 'Collapsing everything mapped to identity isolates pure structural output.' },
         ],
-        relatedChapter: '03',
+        relatedChapter: '04',
       },
       {
         id: 'spectral',
@@ -65,7 +65,7 @@ export const MATH_CATALOGS: ReferenceCatalog[] = [
           { label: 'Impact', value: 'Decouples quadratic forms, covariance matrices, and quantum observables.' },
           { label: 'Companion', value: 'SVD ($U \\Sigma V^\\top$) extends orthogonal factorization to arbitrary rectangular matrices.' },
         ],
-        relatedChapter: '04',
+        relatedChapter: '03',
       },
       {
         id: 'gauss-bonnet',
@@ -168,7 +168,7 @@ export const MATH_CATALOGS: ReferenceCatalog[] = [
           { label: 'Examples', value: '$(\\mathbb{Z}, +)$, $S_n$, $\\mathrm{GL}_n(\\mathbb{R})$, $\\mathrm{SO}(3)$' },
           { label: 'Invariant', value: 'Subgroup orders divide $|G|$; normal subgroups yield quotients.' },
         ],
-        relatedChapter: '03',
+        relatedChapter: '04',
       },
       {
         id: 'st-ring',
@@ -179,7 +179,7 @@ export const MATH_CATALOGS: ReferenceCatalog[] = [
           { label: 'Examples', value: '$\\mathbb{Z}$, $k[x]$, $\\mathbb{Z}/n\\mathbb{Z}$, $M_n(\\mathbb{R})$' },
           { label: 'Quotient', value: 'Formed via two-sided ideals $R/I$.' },
         ],
-        relatedChapter: '03',
+        relatedChapter: '04',
       },
       {
         id: 'st-field',
@@ -190,7 +190,7 @@ export const MATH_CATALOGS: ReferenceCatalog[] = [
           { label: 'Examples', value: '$\\mathbb{Q}, \\mathbb{R}, \\mathbb{C}, \\mathbb{F}_{p^n}$' },
           { label: 'Role', value: 'Scalar domain underlying vector spaces and linear algebra.' },
         ],
-        relatedChapter: '03',
+        relatedChapter: '04',
       },
       {
         id: 'st-vector',
@@ -201,7 +201,7 @@ export const MATH_CATALOGS: ReferenceCatalog[] = [
           { label: 'Invariant', value: 'Dimension (cardinality of any basis).' },
           { label: 'Morphisms', value: 'Linear transformations represented as matrices relative to chosen bases.' },
         ],
-        relatedChapter: '04',
+        relatedChapter: '03',
       },
       {
         id: 'st-manifold',

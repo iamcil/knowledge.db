@@ -138,7 +138,7 @@ export const CSYS_CHAPTERS_PART_2: Chapter[] = [
     slug: 'adaptation-kolmogorov-evolution',
     part: 'Cybernetics & Control',
     domain: 'Adaptive Systems',
-    title: 'Adaptation, Evolution & Algorithmic Complexity',
+    title: 'Algorithmic Complexity, Adaptation & Evolution',
     subtitle: 'Kolmogorov complexity, Solomonoff induction, fitness landscapes, and evolutionary dynamics.',
     summary: 'Algorithmic randomness, MDL, replicator equation, NK landscapes, and explore–exploit trade-offs.',
     readTime: '8 min read',

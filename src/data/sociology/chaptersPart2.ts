@@ -2,7 +2,7 @@ import type { Chapter } from '../types';
 
 export const SOCIOLOGY_CHAPTERS_PART_2: Chapter[] = [
   {
-    id: 'soc-07', number: '07', slug: 'institutions-family-education-religion-work', part: 'Institutions, Evolution & Society', domain: 'Institutions',
+    id: 'soc-07', number: '09', slug: 'institutions-family-education-religion-work', part: 'Inequality, Institutions & Change', domain: 'Institutions',
     title: 'Institutions: Family, Education, Religion & Work',
     subtitle: 'Kinship diversity, credentialism, hidden curriculum, secularization, and precarious labor.',
     summary: 'How enduring organizational pillars coordinate care, learning, belief, and livelihoods.',
@@ -32,8 +32,8 @@ export const SOCIOLOGY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Institutions serve hidden latent roles far beyond their official mission statements.', 'Credential inflation raises entry costs without always lifting actual productivity.', 'Unpaid household and emotional labor underpin all visible market output.'],
   },
   {
-    id: 'soc-08', number: '08', slug: 'social-networks-weak-ties-collective-behavior', part: 'Institutions, Evolution & Society', domain: 'Networks',
-    title: 'Social Networks, Weak Ties & Collective Behavior',
+    id: 'soc-08', number: '10', slug: 'social-networks-weak-ties-collective-behavior', part: 'Inequality, Institutions & Change', domain: 'Networks',
+    title: 'Social Networks, Contagion & Social Capital',
     subtitle: 'Strong vs. weak ties, structural holes, homophily, complex contagion, and social capital.',
     summary: 'How graph topology governs job leads, viral behaviors, and polarized echo chambers.',
     readTime: '7 min read', relatedModel: 'weak-ties',
@@ -62,7 +62,7 @@ export const SOCIOLOGY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Close friends give comfort; casual acquaintances give fresh reach and job leads.', 'Homophily sorts networks organically into reinforcing echo chambers.', 'High-stakes behavior change spreads via multiple trusted neighbors, not viral strangers.'],
   },
   {
-    id: 'soc-09', number: '09', slug: 'biological-anthropology-human-evolution', part: 'Institutions, Evolution & Society', domain: 'Bio-Anthropology',
+    id: 'soc-09', number: '04', slug: 'biological-anthropology-human-evolution', part: 'Foundations, Origins & Culture', domain: 'Bio-Anthropology',
     title: 'Biological Anthropology & Human Evolution',
     subtitle: 'Bipedalism, encephalization, hominins, Out-of-Africa dispersal, Denisovans, and gene–culture coevolution.',
     summary: 'Fossil, primate, and genomic evidence tracing how *Homo sapiens* became a planetary species.',
@@ -92,7 +92,7 @@ export const SOCIOLOGY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Upright walking came millions of years before large human brains evolved.', 'Culture feeds back directly on biology, as lactose tolerance in dairying groups illustrates.', 'Global human genetic diversity is shallow and greatest *within* Africa.'],
   },
   {
-    id: 'soc-10', number: '10', slug: 'archaeology-material-culture-early-societies', part: 'Institutions, Evolution & Society', domain: 'Archaeology',
+    id: 'soc-10', number: '05', slug: 'archaeology-material-culture-early-societies', part: 'Foundations, Origins & Culture', domain: 'Archaeology',
     title: 'Archaeology, Material Culture & Early Societies',
     subtitle: 'Stratigraphy, excavation ethics, artifacts, radiocarbon, LiDAR, and lost-city recovery.',
     summary: 'Reading silent material remnants to reconstruct past technology, diet, trade, and belief.',
@@ -122,7 +122,7 @@ export const SOCIOLOGY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Looting destroys scientific history by erasing an artifact’s exact stratigraphic context.', 'Everyday waste pits often tell truer stories than triumphant royal monuments.', 'LiDAR and isotope chemistry reconstruct ancient cities and migrations non-invasively.'],
   },
   {
-    id: 'soc-11', number: '11', slug: 'deviance-crime-control-social-movements', part: 'Institutions, Evolution & Society', domain: 'Control & Change',
+    id: 'soc-11', number: '11', slug: 'deviance-crime-control-social-movements', part: 'Inequality, Institutions & Change', domain: 'Control & Change',
     title: 'Deviance, Crime, Social Control & Social Movements',
     subtitle: 'Labeling theory, social norms, deterrence, threshold riots, resource mobilization, and framing.',
     summary: 'How societies police rule-breaking—and how coordinated minorities rewrite rules from below.',
@@ -152,7 +152,7 @@ export const SOCIOLOGY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Deviance shifts historically—yesterday’s taboo often becomes tomorrow’s right.', 'Consistent, swift certainty outperforms harsh sporadic punishment for deterrence.', 'Social movements cascade swiftly once early risk-takers cross moderate thresholds.'],
   },
   {
-    id: 'soc-12', number: '12', slug: 'sociology-of-science-technology-media', part: 'Institutions, Evolution & Society', domain: 'STS & Media',
+    id: 'soc-12', number: '12', slug: 'sociology-of-science-technology-media', part: 'Inequality, Institutions & Change', domain: 'STS & Media',
     title: 'Sociology of Science, Technology & Media',
     subtitle: 'Paradigm shifts, STS, algorithmic curation, attention economy, and public trust.',
     summary: 'How scientific consensus, technological design, and media algorithms shape shared reality.',

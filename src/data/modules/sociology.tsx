@@ -18,8 +18,8 @@ const sociologyModule: DisciplineModuleContent = {
   parts: SOCIOLOGY_PARTS,
   models: [
     { id: 'structure-agency', label: 'Structure–Agency', chapterRef: 'Ch. 01', render: () => <StructureAgencyModel /> },
-    { id: 'social-capital', label: 'Multi-Capital Index', chapterRef: 'Ch. 06', render: () => <SocialCapitalModel /> },
-    { id: 'weak-ties', label: 'Weak Ties Bridge', chapterRef: 'Ch. 08', render: () => <WeakTiesModel /> },
+    { id: 'social-capital', label: 'Multi-Capital Index', chapterRef: 'Ch. 08', render: () => <SocialCapitalModel /> },
+    { id: 'weak-ties', label: 'Weak Ties Bridge', chapterRef: 'Ch. 10', render: () => <WeakTiesModel /> },
     { id: 'collective-threshold', label: 'Threshold Cascade', chapterRef: 'Ch. 11', render: () => <CollectiveThresholdModel /> },
   ],
   catalogs: SOCIOLOGY_CATALOGS,

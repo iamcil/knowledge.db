@@ -3,7 +3,7 @@ import type { Chapter } from '../types';
 export const CS_CHAPTERS_PART_2: Chapter[] = [
   {
     id: 'cs-07',
-    number: '07',
+    number: '06',
     slug: 'core-data-structures',
     part: 'Algorithms & Languages',
     domain: 'Data Structures',
@@ -61,7 +61,7 @@ export const CS_CHAPTERS_PART_2: Chapter[] = [
   },
   {
     id: 'cs-08',
-    number: '08',
+    number: '07',
     slug: 'sorting-searching-recursion',
     part: 'Algorithms & Languages',
     domain: 'Algorithms',
@@ -118,7 +118,7 @@ export const CS_CHAPTERS_PART_2: Chapter[] = [
   },
   {
     id: 'cs-09',
-    number: '09',
+    number: '08',
     slug: 'graph-algorithms-optimization',
     part: 'Algorithms & Languages',
     domain: 'Graphs & DP',
@@ -177,7 +177,7 @@ export const CS_CHAPTERS_PART_2: Chapter[] = [
   },
   {
     id: 'cs-10',
-    number: '10',
+    number: '09',
     slug: 'programming-paradigms',
     part: 'Algorithms & Languages',
     domain: 'Languages',
@@ -234,7 +234,7 @@ export const CS_CHAPTERS_PART_2: Chapter[] = [
   },
   {
     id: 'cs-11',
-    number: '11',
+    number: '10',
     slug: 'compilers-interpreters-runtimes',
     part: 'Algorithms & Languages',
     domain: 'Compilers',
@@ -291,7 +291,7 @@ export const CS_CHAPTERS_PART_2: Chapter[] = [
   },
   {
     id: 'cs-12',
-    number: '12',
+    number: '11',
     slug: 'software-engineering',
     part: 'Algorithms & Languages',
     domain: 'Engineering',

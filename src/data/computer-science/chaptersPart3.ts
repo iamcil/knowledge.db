@@ -3,7 +3,7 @@ import type { Chapter } from '../types';
 export const CS_CHAPTERS_PART_3: Chapter[] = [
   {
     id: 'cs-13',
-    number: '13',
+    number: '12',
     slug: 'computer-architecture',
     part: 'Systems & Networks',
     domain: 'Architecture',
@@ -65,7 +65,7 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
   },
   {
     id: 'cs-14',
-    number: '14',
+    number: '13',
     slug: 'operating-systems',
     part: 'Systems & Networks',
     domain: 'Operating Systems',
@@ -125,7 +125,7 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
   },
   {
     id: 'cs-15',
-    number: '15',
+    number: '14',
     slug: 'computer-networks',
     part: 'Systems & Networks',
     domain: 'Networking',
@@ -186,7 +186,7 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
   },
   {
     id: 'cs-16',
-    number: '16',
+    number: '15',
     slug: 'databases-storage-engines',
     part: 'Systems & Networks',
     domain: 'Databases',
@@ -245,7 +245,7 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
   },
   {
     id: 'cs-17',
-    number: '17',
+    number: '16',
     slug: 'distributed-systems-consensus',
     part: 'Systems & Networks',
     domain: 'Distributed',
@@ -306,7 +306,7 @@ export const CS_CHAPTERS_PART_3: Chapter[] = [
   },
   {
     id: 'cs-18',
-    number: '18',
+    number: '17',
     slug: 'performance-cloud-infrastructure',
     part: 'Systems & Networks',
     domain: 'Infrastructure',

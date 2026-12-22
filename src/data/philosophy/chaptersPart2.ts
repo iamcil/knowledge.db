@@ -2,7 +2,7 @@ import type { Chapter } from '../types';
 
 export const PHILOSOPHY_CHAPTERS_PART_2: Chapter[] = [
   {
-    id: 'phil-07', number: '07', slug: 'metaethics-is-ought-gap-applied-ethics', part: 'Ethics, Society, Language & Science', domain: 'Metaethics',
+    id: 'phil-07', number: '08', slug: 'metaethics-is-ought-gap-applied-ethics', part: 'Ethics, Society, Language & Science', domain: 'Metaethics',
     title: 'Metaethics, The Is–Ought Gap & Applied Ethics',
     subtitle: 'Moral realism vs. anti-realism, Hume’s guillotine, naturalistic fallacy, bioethics, AI alignment, and animal ethics.',
     summary: 'Whether moral claims state objective truths—and why pure empirical facts alone never dictate value choices.',
@@ -32,7 +32,7 @@ export const PHILOSOPHY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Science supplies causal facts; ethics supplies the value premises picking what to pursue.', 'Evolution explains why impulses arose—not whether society ought to endorse them.', 'Moral progress frequently takes the form of widening the circle of sentient concern.'],
   },
   {
-    id: 'phil-08', number: '08', slug: 'political-social-philosophy-justice-liberty', part: 'Ethics, Society, Language & Science', domain: 'Social Philosophy',
+    id: 'phil-08', number: '09', slug: 'political-social-philosophy-justice-liberty', part: 'Ethics, Society, Language & Science', domain: 'Social Philosophy',
     title: 'Political & Social Philosophy: Justice & Liberty',
     subtitle: 'Distributive justice, Rawls vs. Nozick, capabilities approach, harm principle, tolerance paradox, and republican freedom.',
     summary: 'How free equals justify property, liberty limits, fair opportunity, and shared democratic norms.',
@@ -62,7 +62,7 @@ export const PHILOSOPHY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Liberty disputes hinge on whether freedom means non-interference or real effective choice.', 'Procedural fairness (how rules form) and outcome fairness (who thrives) pull in constant tension.', 'Healthy pluralism depends on pairing broad speech tolerance with firm civic guardrails.'],
   },
   {
-    id: 'phil-09', number: '09', slug: 'philosophy-of-language-meaning-reference', part: 'Ethics, Society, Language & Science', domain: 'Philosophy of Language',
+    id: 'phil-09', number: '10', slug: 'philosophy-of-language-meaning-reference', part: 'Ethics, Society, Language & Science', domain: 'Philosophy of Language',
     title: 'Philosophy of Language, Meaning & Reference',
     subtitle: 'Sense vs. reference (Frege), ordinary-language games (Wittgenstein), speech acts, Kripke’s rigid designators, and Grice.',
     summary: 'How marks and sounds hook onto external reality, perform social actions, and mean more than literal words.',
@@ -92,7 +92,7 @@ export const PHILOSOPHY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Two expressions can point to the identical object while conveying entirely different cognitive meanings.', 'Words do not carry fixed meaning inside isolated dictionaries—they work inside social practices.', 'Most legal and diplomatic friction turns on pragmatic implicature as much as literal text.'],
   },
   {
-    id: 'phil-10', number: '10', slug: 'philosophy-of-science-induction-falsifiability', part: 'Ethics, Society, Language & Science', domain: 'Philosophy of Science',
+    id: 'phil-10', number: '11', slug: 'philosophy-of-science-induction-falsifiability', part: 'Ethics, Society, Language & Science', domain: 'Philosophy of Science',
     title: 'Philosophy of Science, Induction & Falsifiability',
     subtitle: 'Hume’s problem of induction, Popper’s demarcation, Kuhn’s paradigm shifts, Duhem–Quine underdetermination, and realism.',
     summary: 'What distinguishes science from pseudoscience—and why scientific theories remain powerful yet perpetually revisable.',
@@ -122,7 +122,7 @@ export const PHILOSOPHY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['A theory that accommodates every conceivable result actually predicts nothing at all.', 'Science advances through communities checking each other’s assumptions, instruments, and anomalies.', 'Scientific knowledge is provisionally true—reliable precisely because it stays open to correction.'],
   },
   {
-    id: 'phil-11', number: '11', slug: 'philosophy-of-mathematics-foundations', part: 'Ethics, Society, Language & Science', domain: 'Philosophy of Math',
+    id: 'phil-11', number: '12', slug: 'philosophy-of-mathematics-foundations', part: 'Ethics, Society, Language & Science', domain: 'Philosophy of Math',
     title: 'Philosophy of Mathematics & Foundations',
     subtitle: 'Platonism, formalism, intuitionism, logicism, Gödel’s incompleteness impact, and the unreasonable effectiveness.',
     summary: 'Are numbers discovered eternal entities, useful human conventions, or mental constructions—and why do they fit physics?',
@@ -152,7 +152,7 @@ export const PHILOSOPHY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['No single finite axiom set captures every arithmetic truth cleanly.', 'Platonism matches mathematicians’ lived sense of discovery; nominalism simplifies ontology.', 'The indispensability argument treats math as real because physics cannot state laws without it.'],
   },
   {
-    id: 'phil-12', number: '12', slug: 'aesthetics-existentialism-global-traditions', part: 'Ethics, Society, Language & Science', domain: 'Global & Existential',
+    id: 'phil-12', number: '13', slug: 'aesthetics-existentialism-global-traditions', part: 'Ethics, Society, Language & Science', domain: 'Global & Existential',
     title: 'Aesthetics, Existentialism & Global Traditions',
     subtitle: 'Beauty and the sublime, Kierkegaard–Sartre–Camus, Confucian virtue, Daoist harmony, Advaita, Buddhist no-self, and Ubuntu.',
     summary: 'How thinkers worldwide confront beauty, freedom, meaning, mortality, and interconnected human community.',

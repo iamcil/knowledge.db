@@ -99,12 +99,12 @@ export const RELIGION_GLOSSARY: GlossaryEntry[] = [
   { term: 'Reciprocity', domain: 'Indigenous Traditions', chapterNumber: '11', definition: 'Ongoing gratitude and restraint returning care to ecosystems.' },
   { term: 'Ancestor Veneration', domain: 'Indigenous Traditions', chapterNumber: '11', definition: 'Honoring forebears as active moral guides inside community.' },
   { term: 'Oral Archive', domain: 'Indigenous Traditions', chapterNumber: '11', definition: 'Living store of song, myth, and law preserved across voices.' },
-  { term: 'Theodicy', domain: 'Modern & Contemplative', chapterNumber: '12', definition: 'Logical or spiritual answer confronting evil and divine goodness.' },
-  { term: 'Secularization Thesis', domain: 'Modern & Contemplative', chapterNumber: '12', definition: 'Theory predicting modernity steadily displaces public religion.' },
-  { term: 'Religious Pluralism', domain: 'Modern & Contemplative', chapterNumber: '12', definition: 'Respectful civic engagement treating diverse paths as genuine.' },
-  { term: 'Contemplative Practice', domain: 'Modern & Contemplative', chapterNumber: '12', definition: 'Sustained disciplines of silence, breath, chant, and presence.' },
-  { term: 'Apophatic Theology', domain: 'Modern & Contemplative', chapterNumber: '12', definition: 'Speaking of ultimate mystery through humble negation of concepts.' },
-  { term: 'Nones', domain: 'Modern & Contemplative', chapterNumber: '12', definition: 'Modern demographic unaffiliated with formal religious institutions.' },
+  { term: 'Theodicy', domain: 'Modern & Contemplative', chapterNumber: '13', definition: 'Logical or spiritual answer confronting evil and divine goodness.' },
+  { term: 'Secularization Thesis', domain: 'Modern & Contemplative', chapterNumber: '13', definition: 'Theory predicting modernity steadily displaces public religion.' },
+  { term: 'Religious Pluralism', domain: 'Modern & Contemplative', chapterNumber: '13', definition: 'Respectful civic engagement treating diverse paths as genuine.' },
+  { term: 'Contemplative Practice', domain: 'Modern & Contemplative', chapterNumber: '13', definition: 'Sustained disciplines of silence, breath, chant, and presence.' },
+  { term: 'Apophatic Theology', domain: 'Modern & Contemplative', chapterNumber: '13', definition: 'Speaking of ultimate mystery through humble negation of concepts.' },
+  { term: 'Nones', domain: 'Modern & Contemplative', chapterNumber: '13', definition: 'Modern demographic unaffiliated with formal religious institutions.' },
 ];
 
 export const RELIGION_QUIZ: QuizQuestion[] = [
@@ -130,6 +130,6 @@ export const RELIGION_QUIZ: QuizQuestion[] = [
   { id: 'rq-20', chapterNumber: '10', domain: 'Islam', prompt: 'How does *fiqh* differ from *Sharia*?', options: ['They are unrelated', 'Fiqh is human scholarly jurisprudence interpreting divine ethical ideal', 'Fiqh is poetry only', 'Sharia is Greek'], correctIndex: 1, explanation: 'Recognizing human interpretation keeps legal schools flexible across contexts.' },
   { id: 'rq-21', chapterNumber: '11', domain: 'Indigenous Traditions', prompt: 'Relational ontology in Indigenous traditions typically treats rivers and forests as:', options: ['Inert commodities', 'Abstract math', 'Taboo walls', 'Active ethical kin deserving reciprocity'], correctIndex: 3, explanation: 'Stewardship arises from mutual kinship rather than detached extraction.' },
   { id: 'rq-22', chapterNumber: '11', domain: 'Indigenous Traditions', prompt: 'Blending Yoruba Orisha cosmology with Catholic saints in diaspora illustrates:', options: ['Orthodoxy', 'Syncretism', 'Exclusivism', 'Secularism'], correctIndex: 1, explanation: 'Syncretic creativity safeguarded ancestral memory under brutal displacement.' },
-  { id: 'rq-23', chapterNumber: '12', domain: 'Modern & Contemplative', prompt: 'Which problem asks how evil persists alongside an all-good, all-powerful God?', options: ['Theodicy (problem of evil)', 'MAUP', 'Orthopraxy', 'Redaction'], correctIndex: 0, explanation: 'Theodicy explores free-will, soul-making, and solidarity answers to suffering.' },
-  { id: 'rq-24', chapterNumber: '12', domain: 'Modern & Contemplative', prompt: 'In Charles Taylor’s *A Secular Age*, modern belief is primarily:', options: ['Outlawed', 'Identical everywhere', 'One optional stance among many plural worldviews', 'Only medieval'], correctIndex: 2, explanation: 'Modern pluralism moves faith from unquestioned backdrop to reflective choice.' },
+  { id: 'rq-23', chapterNumber: '13', domain: 'Modern & Contemplative', prompt: 'Which problem asks how evil persists alongside an all-good, all-powerful God?', options: ['Theodicy (problem of evil)', 'MAUP', 'Orthopraxy', 'Redaction'], correctIndex: 0, explanation: 'Theodicy explores free-will, soul-making, and solidarity answers to suffering.' },
+  { id: 'rq-24', chapterNumber: '13', domain: 'Modern & Contemplative', prompt: 'In Charles Taylor’s *A Secular Age*, modern belief is primarily:', options: ['Outlawed', 'Identical everywhere', 'One optional stance among many plural worldviews', 'Only medieval'], correctIndex: 2, explanation: 'Modern pluralism moves faith from unquestioned backdrop to reflective choice.' },
 ];

@@ -2,7 +2,7 @@ import type { Chapter } from '../types';
 
 export const HISTORY_CHAPTERS_PART_2: Chapter[] = [
   {
-    id: 'hist-07', number: '07', slug: 'early-modernity-exploration-columbian-exchange', part: 'Modern & Comparative History', domain: 'Early Modern',
+    id: 'hist-07', number: '09', slug: 'early-modernity-exploration-columbian-exchange', part: 'Modern & Comparative History', domain: 'Early Modern',
     title: 'Early Modernity, Exploration & The Columbian Exchange',
     subtitle: 'Oceanic navigation, Columbian Exchange, silver trade, demographic collapse, and slave trade.',
     summary: 'How transatlantic voyages joined hemispheres permanently through crops, silver, empire, and forced labor.',
@@ -32,8 +32,8 @@ export const HISTORY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['1492 stitched Earth’s hemispheres into one permanent ecological and silver-trading economy.', 'Indigenous population collapse stemmed principally from unfamiliar pathogens compounded by conquest.', 'Plantation slavery fueled early Atlantic capitalism and shaped modern global inequality.'],
   },
   {
-    id: 'hist-08', number: '08', slug: 'scientific-revolution-enlightenment-revolutions', part: 'Modern & Comparative History', domain: 'Revolutions',
-    title: 'The Scientific Revolution, Enlightenment & Revolutions',
+    id: 'hist-08', number: '10', slug: 'scientific-revolution-enlightenment-revolutions', part: 'Modern & Comparative History', domain: 'Revolutions',
+    title: 'The Scientific Revolution, Enlightenment & Atlantic Revolutions',
     subtitle: 'Print culture, empiricism, natural rights, American, French, Haitian, and Latin American revolutions.',
     summary: 'How experimental inquiry and popular sovereignty dismantled divine-right monarchy.',
     readTime: '6 min read',
@@ -62,7 +62,7 @@ export const HISTORY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Printing turned localized discoveries into cumulative continental intellectual revolutions.', 'Haiti forced the Enlightenment to confront its own glaring contradiction with chattel slavery.', 'Popular sovereignty replaced sacred dynasty with contested national citizenship.'],
   },
   {
-    id: 'hist-09', number: '09', slug: 'industrial-revolution-imperialism-global-capitalism', part: 'Modern & Comparative History', domain: 'Industrial Era',
+    id: 'hist-09', number: '11', slug: 'industrial-revolution-imperialism-global-capitalism', part: 'Modern & Comparative History', domain: 'Industrial Era',
     title: 'The Industrial Revolution, Imperialism & Global Capitalism',
     subtitle: 'Steam, fossil energy, Great Divergence, factory labor, New Imperialism, and reform movements.',
     summary: 'How coal-powered mechanization transformed human productivity, cities, and global power imbalances.',
@@ -92,7 +92,7 @@ export const HISTORY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Unlocking fossil energy broke humanity out of millennia of near-flat Malthusian living standards.', 'Industrial firepower enabled rapid formal empires across Africa and South/Southeast Asia.', 'Sanitation, unions, and suffrage gradually converted industrial wealth into broad welfare.'],
   },
   {
-    id: 'hist-10', number: '10', slug: 'world-wars-ideologies-short-twentieth-century', part: 'Modern & Comparative History', domain: '20th Century',
+    id: 'hist-10', number: '12', slug: 'world-wars-ideologies-short-twentieth-century', part: 'Modern & Comparative History', domain: '20th Century',
     title: 'World Wars, Ideologies & The Short Twentieth Century',
     subtitle: 'Total war, interwar crisis, fascism, communism, Holocaust, WWII, UN, and human rights.',
     summary: 'Industrialized total war, radical mass ideologies, genocide, and the postwar international order.',
@@ -122,8 +122,8 @@ export const HISTORY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Industrialized total war dissolved the boundary between battlefield and civilian economy.', 'Economic collapse dramatically increases susceptibility to authoritarian demagoguery.', 'Post-1945 institutions explicitly aimed to restrain nationalism through law and interdependence.'],
   },
   {
-    id: 'hist-11', number: '11', slug: 'decolonization-cold-war-contemporary', part: 'Modern & Comparative History', domain: 'Contemporary',
-    title: 'Decolonization, The Cold War & Contemporary History',
+    id: 'hist-11', number: '13', slug: 'decolonization-cold-war-contemporary', part: 'Modern & Comparative History', domain: 'Contemporary',
+    title: 'The Cold War, Decolonization & Contemporary History',
     subtitle: 'Bipolar rivalry, nuclear deterrence, non-alignment, decolonization, globalization, and digital shift.',
     summary: 'How former colonies won sovereignty inside a bipolar nuclear order before post-1991 globalization.',
     readTime: '6 min read', relatedModel: 'decolonization-wave',
@@ -152,7 +152,7 @@ export const HISTORY_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Decolonization reshaped world politics more profoundly than the Cold War standoff alone.', 'Nuclear deterrence averted direct superpower war while pushing violence into regional proxies.', 'Globalization drove historic poverty reduction alongside sharp domestic inequality tensions.'],
   },
   {
-    id: 'hist-12', number: '12', slug: 'economic-social-intellectual-comparative-history', part: 'Modern & Comparative History', domain: 'Comparative History',
+    id: 'hist-12', number: '14', slug: 'economic-social-intellectual-comparative-history', part: 'Modern & Comparative History', domain: 'Comparative History',
     title: 'Economic, Social, Intellectual & Comparative Area Histories',
     subtitle: 'Cliometrics, microhistory, gender/subaltern studies, history of ideas, and comparative methods.',
     summary: 'Broadening history beyond kings and battles to examine households, markets, ideas, and everyday life.',

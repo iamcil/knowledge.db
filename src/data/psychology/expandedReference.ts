@@ -107,7 +107,7 @@ export const EXTRA_BIASES: BiasEntry[] = [
     mechanism: 'Avoids the cognitive ambiguity of holding simultaneous good and flawed qualities in a single person.',
     example: 'Viewing a trusted mentor instantly as utterly corrupt after a single disappointing disagreement.',
     countermeasure: 'Practice integrative phrasing: "They failed me on this point, and they remain nuanced overall."',
-    relatedChapter: '17'
+    relatedChapter: '16'
   },
   {
     id: 'source-monitoring',
@@ -137,7 +137,7 @@ export const EXTRA_BIASES: BiasEntry[] = [
     mechanism: 'Depth heuristics learned inside carpentered rectangular architecture misinterpret corners as near/far.',
     example: 'Perceiving an interior corner line as farther and therefore longer—an effect far weaker in non-urban cultures.',
     countermeasure: 'Verify geometric lengths physically rather than relying on uncalibrated perspective cues.',
-    relatedChapter: '15'
+    relatedChapter: '18'
   },
   {
     id: 'change-blindness',
@@ -210,7 +210,7 @@ export const CLINICAL_CONDITIONS: ClinicalCondition[] = [
     neurobiology: 'Altered corticolimbic connectivity (subgenual ACC, prefrontal hypoactivity), HPA-axis cortisol dysregulation, and disrupted reward sensitivity.',
     maintenanceLoop: 'Exhaustion drives behavioral withdrawal → reduced rewarding contact deepens hopelessness and rumination → withdrawal escalates.',
     treatments: 'Behavioral Activation, CBT, IPT, psychodynamic therapy, SSRIs/SNRIs, and combined care for severe or recurrent episodes.',
-    relatedChapter: '17'
+    relatedChapter: '16'
   },
   {
     id: 'bipolar',
@@ -220,7 +220,7 @@ export const CLINICAL_CONDITIONS: ClinicalCondition[] = [
     neurobiology: 'Strongly heritable circadian clock gene sensitivity, dopaminergic reward instability, and sleep–wake threshold vulnerability.',
     maintenanceLoop: 'Sleep loss triggers manic escalation → reckless decisions yield fallout → crash plunges into deep depression.',
     treatments: 'Mood stabilizers (lithium, lamotrigine, valproate), Interpersonal & Social Rhythm Therapy (IPSRT), strict circadian protection.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'gad',
@@ -260,7 +260,7 @@ export const CLINICAL_CONDITIONS: ClinicalCondition[] = [
     neurobiology: 'Heightened amygdala threat tagging, impaired hippocampal contextual dating ("past vs. now"), reduced medial prefrontal extinction signaling.',
     maintenanceLoop: 'Avoidance preserves trauma memories as raw timeless sensory alarms rather than integrated autobiographical history.',
     treatments: 'Prolonged Exposure (PE), Cognitive Processing Therapy (CPT), EMDR, phase-based stabilization for complex trauma.',
-    relatedChapter: '17'
+    relatedChapter: '16'
   },
   {
     id: 'schizophrenia',
@@ -270,7 +270,7 @@ export const CLINICAL_CONDITIONS: ClinicalCondition[] = [
     neurobiology: 'Elevated striatal dopamine synthesis fueling aberrant salience, cortical glutamate/NMDA imbalance, and neurodevelopmental synaptic pruning shifts.',
     maintenanceLoop: 'Sensory noise feels profoundly meaningful → explanatory delusion organizes uncertainty → isolation reduces reality-testing feedback.',
     treatments: 'Antipsychotic medication (D2 modulation), CBT for psychosis, family psychoeducation, supported employment and sleep care.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'adhd',
@@ -280,7 +280,7 @@ export const CLINICAL_CONDITIONS: ClinicalCondition[] = [
     neurobiology: 'Delayed cortical maturation in fronto-striatal networks, altered dopaminergic/noradrenergic signal-to-noise ratio, and steeper delay discounting.',
     maintenanceLoop: 'Low-salience tasks fail to trigger initiation → mounting urgency causes avoidance/shame → crisis sprint reinforces last-minute dependence.',
     treatments: 'Externalized environmental scaffolding, CBT for adult executive skills, stimulants (methylphenidate, amphetamines) or atomoxetine.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'autism',
@@ -290,7 +290,7 @@ export const CLINICAL_CONDITIONS: ClinicalCondition[] = [
     neurobiology: 'Distinct predictive coding precision weighting (heightened fidelity to raw sensory detail), altered local-vs-long-range connectivity, high polygenic heritability.',
     maintenanceLoop: 'Unaccommodated sensory overload and continuous social camouflaging accumulate severe exhaustion and autistic burnout.',
     treatments: 'Neurodiversity-affirming sensory accommodations, predictable communication, executive coaching, treating co-occurring anxiety.',
-    relatedChapter: '17'
+    relatedChapter: '16'
   },
   {
     id: 'sud',
@@ -320,7 +320,7 @@ export const CLINICAL_CONDITIONS: ClinicalCondition[] = [
     neurobiology: 'Starvation itself alters neurochemistry, cognitive rigidity, obsession with food cues, and interoceptive satiety perception.',
     maintenanceLoop: 'Overvaluation of control → rigid restriction → biological deprivation drives binge rebound or euphoric starvation trap.',
     treatments: 'Enhanced CBT (CBT-E), Family-Based Treatment (FBT) for adolescents, medical nutritional rehabilitation.',
-    relatedChapter: '17'
+    relatedChapter: '16'
   },
   {
     id: 'social-anxiety',
@@ -380,7 +380,7 @@ export const CLINICAL_CONDITIONS: ClinicalCondition[] = [
     neurobiology: 'Altered visual detail-processing bias (BDD) and heightened emotional attachment / executive categorization deficits (hoarding) inside fronto-striatal loops.',
     maintenanceLoop: 'Checking mirrors or retaining clutter temporarily dampens dread → entrenches distorted appraisal and impairment.',
     treatments: 'Specialized CBT with exposure and response prevention, attentional retraining, SSRIs; collaborative decluttering rather than forced cleanouts.',
-    relatedChapter: '17'
+    relatedChapter: '16'
   },
   {
     id: 'fnd',
@@ -390,7 +390,7 @@ export const CLINICAL_CONDITIONS: ClinicalCondition[] = [
     neurobiology: 'Disrupted predictive motor/sensory agency and abnormal attention allocation across supplementary motor and temporoparietal networks.',
     maintenanceLoop: 'Hyper-focused symptom monitoring overrides automatic movement execution → fear confirms perceived structural injury.',
     treatments: 'Clear validating diagnosis, specialized physiotherapy retraining automatic movement, CBT addressing threat appraisal and stressors.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'delirium',
@@ -400,7 +400,7 @@ export const CLINICAL_CONDITIONS: ClinicalCondition[] = [
     neurobiology: 'Acute diffuse neurochemical imbalance (low acetylcholine, high dopamine, neuroinflammation) triggered by infection, hypoxia, toxins, or medication.',
     maintenanceLoop: 'Sleep–wake disruption, immobility, and sensory confusion prolong agitation and recovery delay.',
     treatments: 'Urgent medical identification/reversal of underlying cause, circadian lighting, early mobility, minimizing deliriogenic drugs.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'aspd',
@@ -422,7 +422,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Selectively inhibit serotonin (SERT) and/or norepinephrine (NET) reuptake transporters, triggering gradual receptor adaptation and neuroplasticity.',
     primaryUses: 'Major depression, generalized anxiety, panic disorder, OCD, PTSD, social anxiety.',
     tradeoffs: 'Delayed onset (3–6 weeks), emotional blunting or sexual side effects in a subset, discontinuation symptoms if halted abruptly.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'typical-ap',
@@ -431,7 +431,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Potent dopamine D2 receptor antagonism reducing hyperactive mesolimbic salience signaling.',
     primaryUses: 'Acute psychosis, severe mania, refractory agitation.',
     tradeoffs: 'Motor side effects (extrapyramidal symptoms, tardive dyskinesia risk) from nigrostriatal D2 blockade.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'atypical-ap',
@@ -440,7 +440,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Balanced D2 antagonism paired with 5-HT2A serotonin blockade (some act as D2 partial agonists).',
     primaryUses: 'Schizophrenia spectrum, bipolar maintenance, adjunct for severe treatment-resistant depression.',
     tradeoffs: 'Lower movement-disorder risk than first-generation, yet higher metabolic weight and lipid side-effect monitoring needs.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'lithium',
@@ -449,7 +449,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Modulates intracellular second-messenger cascades (inositol, GSK-3β), circadian timing, and neuroprotective BDNF signaling.',
     primaryUses: 'Gold-standard prevention of Bipolar I mania, depression, and suicide risk.',
     tradeoffs: 'Narrow therapeutic index requiring periodic blood-level, kidney, and thyroid monitoring.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'stimulants',
@@ -458,7 +458,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Block reuptake (and amphetamines promote release) of dopamine and norepinephrine in prefrontal executive circuits.',
     primaryUses: 'Attention-deficit/hyperactivity disorder, narcolepsy.',
     tradeoffs: 'Appetite suppression, late-day insomnia, modest cardiovascular monitoring, rebound irritability as dose wears off.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'benzo',
@@ -467,7 +467,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Positive allosteric modulators binding GABA-A receptors to boost inhibitory chloride-channel frequency.',
     primaryUses: 'Short-term acute panic rescue, alcohol withdrawal management, seizure control, procedural anxiety.',
     tradeoffs: 'Rapid physiological tolerance, dependence risk, sedation, memory consolidation impairment, and withdrawal dangers.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'ketamine',
@@ -476,7 +476,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Block NMDA glutamate receptors on inhibitory interneurons, sparking a surge of AMPA signaling and rapid synaptic growth.',
     primaryUses: 'Supervised clinical care for severe treatment-resistant depression and acute suicidal ideation.',
     tradeoffs: 'Transient dissociation during dosing, blood-pressure spikes, durability requires ongoing structured care.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'psychedelics-trial',
@@ -485,7 +485,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Agonism at cortical 5-HT2A receptors relaxing rigid high-level predictive priors and temporarily opening plasticity windows.',
     primaryUses: 'Ongoing clinical trials for depression, end-of-life distress, and substance-use disorders alongside psychotherapy.',
     tradeoffs: 'Functional unblinding complicates trial interpretation; psychological vulnerability requires rigorous screening and support.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'anticonvulsant-ms',
@@ -494,7 +494,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Modulate voltage-gated sodium/calcium channels and enhance GABAergic braking while dampening excessive glutamate release.',
     primaryUses: 'Bipolar depression prevention (lamotrigine), acute mania and mixed episodes (valproate, carbamazepine), seizure control.',
     tradeoffs: 'Lamotrigine requires slow titration due to rare severe rash risk; valproate carries metabolic, hepatic, and teratogenic risks.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'non-benzo-anx',
@@ -503,7 +503,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Diverse non-GABA-A targets: 5-HT1A partial agonism (buspirone), peripheral beta-adrenergic blockade (propranolol), or H1 antagonism (hydroxyzine).',
     primaryUses: 'Generalized anxiety (buspirone), performance anxiety physical tremor/heart rate (propranolol), short-term acute distress (hydroxyzine).',
     tradeoffs: 'Avoid benzodiazepine tolerance and withdrawal risks; buspirone has delayed onset (2–4 weeks), propranolol lowers blood pressure/heart rate.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'sud-meds',
@@ -512,7 +512,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'Mu-opioid partial agonism (buprenorphine), full agonism (methadone), or antagonism (naltrexone), plus glutamate/GABA balancing (acamprosate) to blunt craving and withdrawal.',
     primaryUses: 'Opioid use disorder maintenance (buprenorphine, methadone) and alcohol or opioid relapse prevention (naltrexone, acamprosate).',
     tradeoffs: 'Substantially lower overdose mortality; naltrexone requires full opioid abstinence beforehand to avoid precipitated withdrawal.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'tca-maoi',
@@ -521,7 +521,7 @@ export const DRUG_CLASSES: DrugClassEntry[] = [
     mechanism: 'TCAs block serotonin/norepinephrine reuptake alongside muscarinic/H1 receptors; MAOIs inhibit monoamine oxidase breakdown across serotonin, norepinephrine, and dopamine.',
     primaryUses: 'Refractory major depression, atypical depression (MAOIs), neuropathic pain and migraine prophylaxis (low-dose TCAs).',
     tradeoffs: 'Effective yet higher side-effect burden: TCA overdose cardiotoxicity/anticholinergic effects; MAOI dietary tyramine hypertensive risk and drug interactions.',
-    relatedChapter: '16'
+    relatedChapter: '15'
   },
   {
     id: 'sleep-agents',
@@ -697,36 +697,36 @@ export const EXTRA_TIMELINE: HistoricalEvent[] = [
 ];
 
 export const EXTRA_GLOSSARY: GlossaryEntry[] = [
-  { term: 'Aberrant Salience', domain: 'Psychopathology', chapterNumber: '17', definition: 'Excessive motivational or personal significance assigned to neutral or random background stimuli.' },
-  { term: 'Allosteric Modulator', domain: 'Neuropharmacology', chapterNumber: '16', definition: 'Compound binding a secondary receptor site to adjust how strongly the natural neurotransmitter acts.' },
-  { term: 'Anhedonia', domain: 'Psychopathology', chapterNumber: '17', definition: 'Diminished capacity to anticipate, pursue, or experience pleasure from previously rewarding activities.' },
+  { term: 'Aberrant Salience', domain: 'Psychopathology', chapterNumber: '16', definition: 'Excessive motivational or personal significance assigned to neutral or random background stimuli.' },
+  { term: 'Allosteric Modulator', domain: 'Neuropharmacology', chapterNumber: '15', definition: 'Compound binding a secondary receptor site to adjust how strongly the natural neurotransmitter acts.' },
+  { term: 'Anhedonia', domain: 'Psychopathology', chapterNumber: '16', definition: 'Diminished capacity to anticipate, pursue, or experience pleasure from previously rewarding activities.' },
   { term: 'Attention Restoration Theory', domain: 'Environment', chapterNumber: '23', definition: 'Model showing gentle natural patterns replenish depleted executive attention via soft fascination.' },
   { term: 'Bayesian Inference', domain: 'Psychometrics', chapterNumber: '13', definition: 'Statistical framework updating prior probability beliefs logically as new empirical evidence arrives.' },
-  { term: 'Blindsight', domain: 'Neuropsychology', chapterNumber: '16', definition: 'Subcortical tracking of visual motion or location despite conscious blindness from cortical lesion.' },
-  { term: 'Broca’s Aphasia', domain: 'Neuropsychology', chapterNumber: '16', definition: 'Non-fluent, effortful speech production with relatively spared comprehension following left frontal damage.' },
+  { term: 'Blindsight', domain: 'Neuropsychology', chapterNumber: '15', definition: 'Subcortical tracking of visual motion or location despite conscious blindness from cortical lesion.' },
+  { term: 'Broca’s Aphasia', domain: 'Neuropsychology', chapterNumber: '15', definition: 'Non-fluent, effortful speech production with relatively spared comprehension following left frontal damage.' },
   { term: 'Burnout', domain: 'Workplace', chapterNumber: '19', definition: 'Occupational syndrome of exhaustion, cynicism, and reduced efficacy driven by chronic workplace mismatch.' },
   { term: 'CBT-I', domain: 'Health', chapterNumber: '20', definition: 'First-line behavioral treatment for chronic insomnia targeting sleep efficiency and bedroom conditioning.' },
   { term: 'Cognitive Load Theory', domain: 'Education', chapterNumber: '22', definition: 'Instructional framework optimizing learning around working memory’s tight capacity constraints.' },
   { term: 'COM-B Model', domain: 'Health', chapterNumber: '20', definition: 'Behavior-change model linking Capability, Opportunity, and Motivation as necessary drivers of action.' },
   { term: 'Construct Validity', domain: 'Psychometrics', chapterNumber: '13', definition: 'Extent to which a psychological instrument genuinely measures its intended abstract construct.' },
   { term: 'Cronbach’s Alpha', domain: 'Psychometrics', chapterNumber: '13', definition: 'Classic index measuring internal consistency across items intended to tap one latent factor.' },
-  { term: 'Cultural Tightness', domain: 'Culture', chapterNumber: '15', definition: 'Strength of social norms and intolerance of deviance within a society or organization.' },
+  { term: 'Cultural Tightness', domain: 'Culture', chapterNumber: '18', definition: 'Strength of social norms and intolerance of deviance within a society or organization.' },
   { term: 'Desirable Difficulty', domain: 'Education', chapterNumber: '22', definition: 'Productive learning friction—like spacing or self-testing—that slows practice while deepening durability.' },
   { term: 'Dual Coding', domain: 'Education', chapterNumber: '22', definition: 'Combining concise verbal explanations with structured spatial diagrams to reinforce encoding.' },
-  { term: 'Emic vs. Etic', domain: 'Culture', chapterNumber: '15', definition: 'Distinction between insider culturally specific understanding (emic) and cross-cultural universal models (etic).' },
+  { term: 'Emic vs. Etic', domain: 'Culture', chapterNumber: '18', definition: 'Distinction between insider culturally specific understanding (emic) and cross-cultural universal models (etic).' },
   { term: 'Eudaimonic Well-Being', domain: 'Meaning', chapterNumber: '24', definition: 'Flourishing grounded in purpose, virtue, authentic growth, and contribution rather than mere pleasure.' },
   { term: 'Evolutionary Mismatch', domain: 'Evolution', chapterNumber: '14', definition: 'Friction arising when ancient adapted mechanisms operate inside radically altered modern environments.' },
   { term: 'Explicit Monitoring', domain: 'Performance', chapterNumber: '24', definition: 'Conscious anxiety-driven micromanagement of automated motor skills causing choking under pressure.' },
   { term: 'Factor Analysis', domain: 'Psychometrics', chapterNumber: '13', definition: 'Statistical technique reducing large clusters of correlated variables into fewer latent dimensions.' },
   { term: 'Gate-Control Theory', domain: 'Health', chapterNumber: '20', definition: 'Model showing spinal and cortical mechanisms amplify or dampen incoming pain signals.' },
   { term: 'Goal-Setting Theory', domain: 'Workplace', chapterNumber: '19', definition: 'Finding that specific, challenging goals paired with feedback raise persistence over vague targets.' },
-  { term: 'Gricean Maxims', domain: 'Language', chapterNumber: '18', definition: 'Conversational norms (quantity, quality, relation, manner) enabling listeners to infer implied intent.' },
+  { term: 'Gricean Maxims', domain: 'Language', chapterNumber: '17', definition: 'Conversational norms (quantity, quality, relation, manner) enabling listeners to infer implied intent.' },
   { term: 'Hedonic Adaptation', domain: 'Meaning', chapterNumber: '24', definition: 'Tendency for emotional reactions to new highs or lows to drift gradually back toward baseline.' },
-  { term: 'Hemispatial Neglect', domain: 'Neuropsychology', chapterNumber: '16', definition: 'Loss of conscious awareness for one half of space, typically following right parietal stroke.' },
+  { term: 'Hemispatial Neglect', domain: 'Neuropsychology', chapterNumber: '15', definition: 'Loss of conscious awareness for one half of space, typically following right parietal stroke.' },
   { term: 'Heritability (h²)', domain: 'Genetics', chapterNumber: '14', definition: 'Proportion of observed population variance in a trait statistically attributable to genetic differences.' },
-  { term: 'HiTOP', domain: 'Psychopathology', chapterNumber: '17', definition: 'Empirical hierarchical taxonomy organizing mental health into continuous dimensional spectra.' },
+  { term: 'HiTOP', domain: 'Psychopathology', chapterNumber: '16', definition: 'Empirical hierarchical taxonomy organizing mental health into continuous dimensional spectra.' },
   { term: 'HPA Axis', domain: 'Health', chapterNumber: '20', definition: 'Hypothalamic–pituitary–adrenal neuroendocrine cascade coordinating cortisol release under stress.' },
-  { term: 'Idioms of Distress', domain: 'Culture', chapterNumber: '15', definition: 'Culturally patterned ways people communicate, embody, and interpret psychological suffering.' },
+  { term: 'Idioms of Distress', domain: 'Culture', chapterNumber: '18', definition: 'Culturally patterned ways people communicate, embody, and interpret psychological suffering.' },
   { term: 'Inclusive Fitness', domain: 'Evolution', chapterNumber: '14', definition: 'Sum of an organism’s direct reproductive success plus effects on genetically related kin.' },
   { term: 'Interleaving', domain: 'Education', chapterNumber: '22', definition: 'Alternating distinct problem categories during practice to sharpen contextual discrimination.' },
   { term: 'Item Response Theory', domain: 'Psychometrics', chapterNumber: '13', definition: 'Modern psychometric modeling tying item difficulty and discrimination directly to latent ability.' },
@@ -734,18 +734,18 @@ export const EXTRA_GLOSSARY: GlossaryEntry[] = [
   { term: 'Nocebo Effect', domain: 'Health', chapterNumber: '20', definition: 'Measurable worsening of physical symptoms triggered by negative expectations.' },
   { term: 'Parasocial Relationship', domain: 'Media', chapterNumber: '23', definition: 'One-sided emotional attachment directed toward public figures, creators, or fictional characters.' },
   { term: 'PEACE Model', domain: 'Forensic', chapterNumber: '21', definition: 'Non-coercive investigative interviewing standard designed to elicit accurate accounts without false confessions.' },
-  { term: 'Perceptual Narrowing', domain: 'Language', chapterNumber: '18', definition: 'Developmental tuning between 6 and 12 months that sharpens native sound contrasts while pruning unused ones.' },
-  { term: 'Pharmacodynamics', domain: 'Neuropharmacology', chapterNumber: '16', definition: 'Study of the biochemical and physiological mechanisms by which a drug acts on target receptors.' },
+  { term: 'Perceptual Narrowing', domain: 'Language', chapterNumber: '17', definition: 'Developmental tuning between 6 and 12 months that sharpens native sound contrasts while pruning unused ones.' },
+  { term: 'Pharmacodynamics', domain: 'Neuropharmacology', chapterNumber: '15', definition: 'Study of the biochemical and physiological mechanisms by which a drug acts on target receptors.' },
   { term: 'Polygenic Score', domain: 'Genetics', chapterNumber: '14', definition: 'Aggregated probabilistic index summing small effects across thousands of genetic variants.' },
-  { term: 'Prosopagnosia', domain: 'Neuropsychology', chapterNumber: '16', definition: 'Selective impairment in consciously recognizing familiar faces despite intact visual acuity.' },
+  { term: 'Prosopagnosia', domain: 'Neuropsychology', chapterNumber: '15', definition: 'Selective impairment in consciously recognizing familiar faces despite intact visual acuity.' },
   { term: 'Proxemics', domain: 'Environment', chapterNumber: '23', definition: 'Study of culturally patterned interpersonal distance zones regulating comfort and threat.' },
   { term: 'Psychological Safety', domain: 'Workplace', chapterNumber: '19', definition: 'Shared team confidence that candor, questions, and admitted mistakes will not trigger retaliation.' },
   { term: 'Quiet Eye', domain: 'Performance', chapterNumber: '24', definition: 'Steady final visual fixation held on a target before executing a precision motor action under pressure.' },
   { term: 'Reciprocal Altruism', domain: 'Evolution', chapterNumber: '14', definition: 'Mutual cooperation sustained across repeated encounters through reputation and deferred payback.' },
   { term: 'Statistical Power', domain: 'Psychometrics', chapterNumber: '13', definition: 'Probability ($1 - \\beta$) that a study detects a genuine effect of a specified size when it exists.' },
   { term: 'Terror Management', domain: 'Meaning', chapterNumber: '24', definition: 'Theory proposing mortality reminders fortify attachment to cultural worldviews and symbolic meaning.' },
-  { term: 'WEIRD Bias', domain: 'Culture', chapterNumber: '15', definition: 'Over-reliance on Western, Educated, Industrialized, Rich, and Democratic samples treated as human defaults.' },
-  { term: 'Wernicke’s Aphasia', domain: 'Neuropsychology', chapterNumber: '16', definition: 'Fluent yet semantically impaired speech paired with poor comprehension after left temporal injury.' },
+  { term: 'WEIRD Bias', domain: 'Culture', chapterNumber: '18', definition: 'Over-reliance on Western, Educated, Industrialized, Rich, and Democratic samples treated as human defaults.' },
+  { term: 'Wernicke’s Aphasia', domain: 'Neuropsychology', chapterNumber: '15', definition: 'Fluent yet semantically impaired speech paired with poor comprehension after left temporal injury.' },
   { term: 'Belmont Report', domain: 'Foundations', chapterNumber: '01', definition: '1979 ethical framework establishing Respect for Persons, Beneficence, and Justice in human-subjects research.' },
   { term: 'Community Psychology', domain: 'Health', chapterNumber: '20', definition: 'Branch targeting structural social determinants and primary, secondary, and tertiary prevention across communities.' },
   { term: 'Dual Process Model of Bereavement', domain: 'Development', chapterNumber: '09', definition: 'Grief framework describing healthy oscillation between loss-oriented feeling and restoration-oriented adaptation.' },
@@ -760,7 +760,7 @@ export const EXTRA_GLOSSARY: GlossaryEntry[] = [
   { term: 'Theory of Mind', domain: 'Development', chapterNumber: '09', definition: 'Cognitive capacity to attribute independent beliefs, desires, and false assumptions to other minds.' },
   { term: 'Trichromatic Theory', domain: 'Perception', chapterNumber: '03', definition: 'Retinal color-vision model based on three cone receptor types tuned to short, medium, and long wavelengths.' },
   { term: 'WAIS', domain: 'Cognition', chapterNumber: '07', definition: 'Wechsler Adult Intelligence Scale—widely used standardized battery measuring verbal, visuospatial, reasoning, memory, and speed indices.' },
-  { term: 'Delirium', domain: 'Psychopathology', chapterNumber: '16', definition: 'Acute, fluctuating confusional state with impaired attention driven by reversible medical or neurochemical triggers.' },
+  { term: 'Delirium', domain: 'Psychopathology', chapterNumber: '15', definition: 'Acute, fluctuating confusional state with impaired attention driven by reversible medical or neurochemical triggers.' },
   { term: 'ECT', domain: 'Clinical', chapterNumber: '12', definition: 'Electroconvulsive therapy—high-efficacy acute neuromodulation for severe, catatonic, or refractory depression.' },
   { term: 'Encoding Specificity', domain: 'Memory', chapterNumber: '06', definition: 'Principle that memory retrieval peaks when present context or internal state mirrors original encoding cues.' },
   { term: 'Functional Fixedness', domain: 'Cognition', chapterNumber: '07', definition: 'Cognitive block preventing someone from seeing a familiar object used outside its habitual purpose.' },
@@ -821,7 +821,7 @@ export const EXTRA_QUIZ: QuizQuestion[] = [
   },
   {
     id: 'q18',
-    chapterNumber: '15',
+    chapterNumber: '18',
     domain: 'Culture',
     prompt: 'Why is the Müller-Lyer arrow illusion far weaker in several non-industrialized communities than in urban Western samples?',
     options: [
@@ -835,7 +835,7 @@ export const EXTRA_QUIZ: QuizQuestion[] = [
   },
   {
     id: 'q19',
-    chapterNumber: '16',
+    chapterNumber: '15',
     domain: 'Neuropharmacology',
     prompt: 'Why do SSRIs elevate synaptic serotonin within hours yet typically take 3–6 weeks to produce noticeable clinical mood relief?',
     options: [
@@ -849,7 +849,7 @@ export const EXTRA_QUIZ: QuizQuestion[] = [
   },
   {
     id: 'q20',
-    chapterNumber: '16',
+    chapterNumber: '15',
     domain: 'Neuropsychology',
     prompt: 'A stroke survivor produces smooth, grammatically rhythmic sentences packed with invented words while struggling sharply to understand simple questions. Which syndrome fits best?',
     options: [
@@ -863,7 +863,7 @@ export const EXTRA_QUIZ: QuizQuestion[] = [
   },
   {
     id: 'q21',
-    chapterNumber: '17',
+    chapterNumber: '16',
     domain: 'Psychopathology',
     prompt: 'What key limitation of categorical diagnostic manuals (DSM/ICD) motivated the HiTOP dimensional taxonomy?',
     options: [
@@ -877,7 +877,7 @@ export const EXTRA_QUIZ: QuizQuestion[] = [
   },
   {
     id: 'q22',
-    chapterNumber: '18',
+    chapterNumber: '17',
     domain: 'Language',
     prompt: 'Decades of experimental deception research show which cue performs best for detecting lying?',
     options: [
@@ -1073,7 +1073,7 @@ export const EXTRA_QUIZ: QuizQuestion[] = [
   },
   {
     id: 'q36',
-    chapterNumber: '16',
+    chapterNumber: '15',
     domain: 'Psychopathology',
     prompt: 'Which clinical feature most sharply distinguishes delirium from major neurocognitive disorder (such as Alzheimer’s dementia)?',
     options: [

@@ -342,7 +342,7 @@ export const PHYSICS_CHAPTERS_PART_2: Chapter[] = [
     slug: 'condensed-matter-frontiers',
     part: 'Modern Physics',
     domain: 'Condensed Matter',
-    title: 'Condensed Matter, Materials & Unsolved Frontiers',
+    title: 'Condensed Matter, Superconductivity & Open Frontiers',
     subtitle: 'Crystal lattices, band gaps, semiconductors, superconductivity, topology, and open physical puzzles.',
     summary: 'How emergent collective behavior in solids creates modern computing and tomorrow’s frontiers.',
     readTime: '7 min read',

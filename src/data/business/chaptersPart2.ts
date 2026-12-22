@@ -2,7 +2,7 @@ import type { Chapter } from '../types';
 
 export const BUSINESS_CHAPTERS_PART_2: Chapter[] = [
   {
-    id: 'bus-07', number: '07', slug: 'competitive-strategy-sustainable-advantage', part: 'Strategy, Marketing & Operations', domain: 'Strategy',
+    id: 'bus-07', number: '08', slug: 'competitive-strategy-sustainable-advantage', part: 'Strategy, Marketing & Operations', domain: 'Strategy',
     title: 'Competitive Strategy & Sustainable Advantage',
     subtitle: 'Porter’s Five Forces, cost leadership vs. differentiation, economic moats, network effects, switching costs, and trade-offs.',
     summary: 'How firms earn sustained above-average returns instead of seeing profits competed away to zero.',
@@ -32,7 +32,7 @@ export const BUSINESS_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Operational effectiveness alone is not strategy—rivals copy tools quickly.', 'Moats widen when growth reinforces unit cost advantages or user-side value.', 'Clear trade-offs prevent organizations from becoming unfocused and stuck in the middle.'],
   },
   {
-    id: 'bus-08', number: '08', slug: 'organizational-behavior-leadership-culture', part: 'Strategy, Marketing & Operations', domain: 'Organization',
+    id: 'bus-08', number: '09', slug: 'organizational-behavior-leadership-culture', part: 'Strategy, Marketing & Operations', domain: 'Organization',
     title: 'Organizational Behavior, Leadership & Culture',
     subtitle: 'Intrinsic vs. extrinsic motivation, psychological safety, decision rights, Conway’s law, spans of control, and culture.',
     summary: 'Why execution inside real teams succeeds or stalls on incentives, psychological safety, and org geometry.',
@@ -62,7 +62,7 @@ export const BUSINESS_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Hidden bad news kills complex organizations far faster than visible dissent.', 'Always pair single-metric goals with counter-metrics to prevent Goodhart gaming.', 'Culture reflects promoted and tolerated behaviors—never wall slogans.'],
   },
   {
-    id: 'bus-09', number: '09', slug: 'marketing-positioning-consumer-behavior', part: 'Strategy, Marketing & Operations', domain: 'Marketing',
+    id: 'bus-09', number: '10', slug: 'marketing-positioning-consumer-behavior', part: 'Strategy, Marketing & Operations', domain: 'Marketing',
     title: 'Marketing, Positioning & Consumer Behavior',
     subtitle: 'Segmentation–Targeting–Positioning, 4 Ps, jobs-to-be-done, brand salience, pricing elasticity, and acquisition funnels.',
     summary: 'Understanding real buyer motivations, framing value clearly, and turning attention into durable demand.',
@@ -92,7 +92,7 @@ export const BUSINESS_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['A weak product amplified by loud promotion accelerates bad word-of-mouth.', 'Pricing is often the single highest-leverage profit knob in a mature business.', 'Winning brands maximize both mental recall (memory) and physical availability (distribution).'],
   },
   {
-    id: 'bus-10', number: '10', slug: 'operations-quality-inventory-turnover', part: 'Strategy, Marketing & Operations', domain: 'Operations',
+    id: 'bus-10', number: '11', slug: 'operations-quality-inventory-turnover', part: 'Strategy, Marketing & Operations', domain: 'Operations',
     title: 'Operations, Quality & Inventory Turnover',
     subtitle: 'Little’s Law, Theory of Constraints bottlenecks, Lean/Six Sigma, inventory turns, and Economic Order Quantity (EOQ).',
     summary: 'Managing flow, bottlenecks, defects, and working-capital inventory across repeatable service and factory systems.',
@@ -122,7 +122,7 @@ export const BUSINESS_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['An hour saved at a non-bottleneck step produces zero extra finished output.', 'Inventory disguises quality flaws, setup delays, and supplier unreliability—and locks up cash.', 'Square-root EOQ scaling explains why central warehouses hold proportionally less stock than small depots.'],
   },
   {
-    id: 'bus-11', number: '11', slug: 'supply-chain-management-logistics', part: 'Strategy, Marketing & Operations', domain: 'Supply Chain',
+    id: 'bus-11', number: '12', slug: 'supply-chain-management-logistics', part: 'Strategy, Marketing & Operations', domain: 'Supply Chain',
     title: 'Supply Chain Management & Logistics',
     subtitle: 'Bullwhip effect, make-vs-buy, just-in-time vs. just-in-case resilience, dual sourcing, Incoterms, and cold-chain logistics.',
     summary: 'Coordinating global suppliers, freight modes, and information flows under real disruption and demand swings.',
@@ -152,7 +152,7 @@ export const BUSINESS_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Inventory visibility shrinks the bullwhip effect more cheaply than extra emergency warehouses.', 'Optimizing purely for normal-year lowest bid creates hidden tail-risk bankruptcy exposure.', 'Lead-time variance hurts service levels even more severely than long predictable transit.'],
   },
   {
-    id: 'bus-12', number: '12', slug: 'entrepreneurship-venture-finance-innovation', part: 'Strategy, Marketing & Operations', domain: 'Entrepreneurship',
+    id: 'bus-12', number: '13', slug: 'entrepreneurship-venture-finance-innovation', part: 'Strategy, Marketing & Operations', domain: 'Entrepreneurship',
     title: 'Entrepreneurship, Venture Finance & Innovation',
     subtitle: 'Product–market fit, lean experimentation, equity dilution, term sheets, cap tables, power-law returns, and disruption.',
     summary: 'How startups search under extreme uncertainty, raise risk capital, and survive the leap from prototype to scale.',

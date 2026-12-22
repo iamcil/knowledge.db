@@ -277,7 +277,7 @@ export const PHYSICS_CHAPTERS_PART_1: Chapter[] = [
     slug: 'electrostatics-magnetism-maxwell',
     part: 'Electromagnetism & Optics',
     domain: 'Electromagnetism',
-    title: 'Electrostatics, Magnetism & Maxwell’s Equations',
+    title: 'Electricity, Magnetism & Maxwell’s Equations',
     subtitle: 'Charge, electric and magnetic fields, Gauss’s and Faraday’s laws, and full electromagnetic unification.',
     summary: 'How local fields replace action-at-a-distance and unify electricity with magnetism.',
     readTime: '8 min read',

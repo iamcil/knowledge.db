@@ -2,7 +2,7 @@ import type { Chapter } from '../types';
 
 export const MEDICINE_CHAPTERS_PART_1: Chapter[] = [
   {
-    id: 'med-01', number: '01', slug: 'foundations-clinical-medicine-differential-diagnosis', part: 'Foundations & Pathophysiology', domain: 'Clinical Reasoning',
+    id: 'med-01', number: '06', slug: 'foundations-clinical-medicine-differential-diagnosis', part: 'Therapeutics & Clinical Practice', domain: 'Clinical Reasoning',
     title: 'Foundations of Clinical Medicine & Differential Diagnosis',
     subtitle: 'History taking, physical examination, illness scripts, Bayes’ rule, and diagnostic reasoning.',
     summary: 'How clinicians synthesize symptoms, exam signs, and base rates into safe working diagnoses.',
@@ -32,8 +32,8 @@ export const MEDICINE_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['History and vital signs drive most diagnostic accuracy before lab panels begin.', 'Likelihood ratios tell you how much a test genuinely changes your mind.', 'Explicitly hunting for red flags guards against premature closure.'],
   },
   {
-    id: 'med-02', number: '02', slug: 'general-pathology-inflammation-cellular-injury', part: 'Foundations & Pathophysiology', domain: 'Pathology',
-    title: 'General Pathology, Inflammation & Cellular Injury',
+    id: 'med-02', number: '01', slug: 'general-pathology-inflammation-cellular-injury', part: 'Foundations & Pathophysiology', domain: 'Pathology',
+    title: 'General Pathology: Cellular Injury, Inflammation & Neoplasia',
     subtitle: 'Adaptation, necrosis vs. apoptosis, acute/chronic inflammation, fibrosis, and neoplasia.',
     summary: 'How cells adapt to stress, die cleanly or destructively, inflame tissue, and transform into cancer.',
     readTime: '6 min read',
@@ -62,7 +62,7 @@ export const MEDICINE_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Apoptosis disposes of damaged cells silently; necrosis sparks tissue-damaging inflammation.', 'Chronic unresolved inflammation trades regenerative function for rigid scar fibrosis.', 'Metastatic spread distinguishes malignant cancers from benign masses.'],
   },
   {
-    id: 'med-03', number: '03', slug: 'immunology-host-defense-autoimmunity', part: 'Foundations & Pathophysiology', domain: 'Immunology',
+    id: 'med-03', number: '02', slug: 'immunology-host-defense-autoimmunity', part: 'Foundations & Pathophysiology', domain: 'Immunology',
     title: 'Immunology, Host Defense & Autoimmunity',
     subtitle: 'Innate vs. adaptive immunity, MHC presentation, antibodies, T cells, hypersensitivity, and tolerance.',
     summary: 'How immune networks discriminate self from pathogen—and what happens when tolerance breaks.',
@@ -92,7 +92,7 @@ export const MEDICINE_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Innate alarms buy critical hours while adaptive clones expand and sharpen affinity.', 'MHC diversity protects populations from single-pathogen evasion while complicating transplants.', 'Autoimmunity and allergy reflect misdirected tolerance rather than weak defense.'],
   },
   {
-    id: 'med-04', number: '04', slug: 'infectious-disease-antimicrobials-vaccines', part: 'Foundations & Pathophysiology', domain: 'Infectious Disease',
+    id: 'med-04', number: '03', slug: 'infectious-disease-antimicrobials-vaccines', part: 'Foundations & Pathophysiology', domain: 'Infectious Disease',
     title: 'Infectious Disease, Antimicrobials & Vaccines',
     subtitle: 'Bacteria, viruses, fungi, parasites, sepsis, antimicrobial resistance, and vaccine platforms.',
     summary: 'Biology of human pathogens, stewardship of antibiotics, and immunization engineering.',
@@ -122,7 +122,7 @@ export const MEDICINE_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Sepsis kills through dysregulated host inflammation and shock, not toxin alone.', 'Every unnecessary antibiotic course accelerates population-level resistance selection.', 'Vaccines mimic pathogen antigen signatures without inflicting disease mortality.'],
   },
   {
-    id: 'med-05', number: '05', slug: 'organ-systems-cardiopulmonary-renal', part: 'Foundations & Pathophysiology', domain: 'Organ Systems',
+    id: 'med-05', number: '04', slug: 'organ-systems-cardiopulmonary-renal', part: 'Foundations & Pathophysiology', domain: 'Organ Systems',
     title: 'Organ Systems Pathophysiology: Cardiopulmonary & Renal',
     subtitle: 'Hemodynamics, heart failure, ischemia, ventilation–perfusion, acid–base, and GFR.',
     summary: 'How heart, lungs, and kidneys maintain oxygen delivery, blood pressure, and fluid equilibrium.',
@@ -152,7 +152,7 @@ export const MEDICINE_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Blood pressure is governed jointly by pump flow (CO) and vascular tone (SVR).', 'Heart, lung, and kidney failure tightly couple through volume overload and pH shifts.', 'Classifying shock prevents harmful over-resuscitation in cardiogenic pump failure.'],
   },
   {
-    id: 'med-06', number: '06', slug: 'organ-systems-endocrine-gi-neurology', part: 'Foundations & Pathophysiology', domain: 'Organ Systems',
+    id: 'med-06', number: '05', slug: 'organ-systems-endocrine-gi-neurology', part: 'Foundations & Pathophysiology', domain: 'Organ Systems',
     title: 'Organ Systems Pathophysiology: Endocrine, GI & Neurology',
     subtitle: 'Hormone axes, diabetes, liver/GI motility, stroke localization, epilepsy, and neurodegeneration.',
     summary: 'Signaling loops, digestion/hepatic metabolism, and focal-to-systemic brain disorders.',

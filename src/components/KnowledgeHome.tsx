@@ -14,15 +14,11 @@ export function KnowledgeHome({
   onNavigateStack,
 }: KnowledgeHomeProps) {
   const [query, setQuery] = useState('');
-  const [statusFilter, setStatusFilter] = useState<'all' | 'complete' | 'mapped'>('all');
   const [expandedId, setExpandedId] = useState<string>('');
 
   const q = query.trim().toLowerCase();
 
   const matchesDiscipline = (d: (typeof DISCIPLINES)[number]) => {
-    const isLive = hasModule(d.id);
-    if (statusFilter === 'complete' && !isLive) return false;
-    if (statusFilter === 'mapped' && isLive) return false;
     if (!q) return true;
     return (
       d.name.toLowerCase().includes(q) ||
@@ -32,14 +28,9 @@ export function KnowledgeHome({
     );
   };
 
-  const completeCount = useMemo(
-    () => DISCIPLINES.filter((d) => hasModule(d.id)).length,
-    []
-  );
-
   const visibleCount = useMemo(
     () => DISCIPLINES.filter(matchesDiscipline).length,
-    [q, statusFilter]
+    [q]
   );
 
   return (
@@ -55,8 +46,6 @@ export function KnowledgeHome({
             <span>{PILLARS.length} Pillars</span>
             <span aria-hidden="true">·</span>
             <span>{DISCIPLINES.length} Disciplines</span>
-            <span aria-hidden="true">·</span>
-            <span className="text-[#EFEFEF]">{completeCount} Complete</span>
           </div>
         </div>
 
@@ -86,36 +75,11 @@ export function KnowledgeHome({
             )}
           </div>
 
-          <div className="flex items-center gap-4">
-            <div className="inline-flex items-center gap-1 bg-[#111111] border border-[#222222] p-1">
-              {(
-                [
-                  { id: 'all', label: `All (${DISCIPLINES.length})` },
-                  { id: 'complete', label: `Complete (${completeCount})` },
-                  { id: 'mapped', label: `Mapped (${DISCIPLINES.length - completeCount})` },
-                ] as const
-              ).map((tab) => (
-                <button
-                  key={tab.id}
-                  type="button"
-                  onClick={() => setStatusFilter(tab.id)}
-                  className={`px-3 py-1 text-xs font-medium tabular-nums transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                    statusFilter === tab.id
-                      ? 'bg-[#EFEFEF] text-[#080808]'
-                      : 'text-[#858585] hover:text-[#EFEFEF]'
-                  }`}
-                >
-                  {tab.label}
-                </button>
-              ))}
-            </div>
-
-            {q && (
-              <span className="text-xs text-[#858585] tabular-nums whitespace-nowrap">
-                {visibleCount} shown
-              </span>
-            )}
-          </div>
+          {q && (
+            <span className="text-xs text-[#858585] tabular-nums whitespace-nowrap">
+              {visibleCount} shown
+            </span>
+          )}
         </div>
       </section>
 
@@ -167,9 +131,6 @@ export function KnowledgeHome({
                             >
                               <div className="flex items-center gap-2 text-[11px] tabular-nums mb-0.5">
                                 <span className="text-[#858585]">{disc.code}</span>
-                                {isLive && (
-                                  <span className="text-[#EFEFEF] font-medium">· Complete</span>
-                                )}
                               </div>
                               <div className="text-sm font-medium text-[#EFEFEF] group-hover:text-white truncate">
                                 {disc.name}

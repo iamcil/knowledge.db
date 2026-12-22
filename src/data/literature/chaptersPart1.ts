@@ -153,7 +153,7 @@ export const LITERATURE_CHAPTERS_PART_1: Chapter[] = [
   },
   {
     id: 'lit-06', number: '06', slug: 'semiotics-rhetoric-signifier-signified', part: 'Linguistics, Signs & Meaning', domain: 'Semiotics & Rhetoric',
-    title: 'Semiotics, Rhetoric & Signifier–Signified',
+    title: 'Semiotics, Signs & Classical Rhetoric',
     subtitle: 'Saussure’s arbitrary sign, Peirce’s icon–index–symbol, Aristotle’s ethos–pathos–logos, and kairos.',
     summary: 'How words, icons, rituals, and persuasive speeches construct meaning, credibility, and emotional conviction.',
     readTime: '7 min read', relatedModel: 'saussure-sign',

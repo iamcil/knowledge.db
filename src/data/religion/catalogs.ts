@@ -24,7 +24,7 @@ export const RELIGION_CATALOGS: ReferenceCatalog[] = [
       { id: 'rc-lim', name: 'Liminality', group: 'Ritual & Text', summary: 'Threshold suspension bridging old and new social identities.', fields: [{ label: 'Scholar', value: 'Victor Turner.' }], relatedChapter: '03' },
       { id: 'rc-can', name: 'Canonization', group: 'Ritual & Text', summary: 'Historical selection defining authoritative sacred texts.', fields: [{ label: 'Tool', value: 'Philology & redaction.' }], relatedChapter: '04' },
       { id: 'rc-herm', name: 'Orthodoxy vs. Orthopraxy', group: 'Ritual & Text', summary: 'Right doctrinal belief balanced against right daily practice.', fields: [{ label: 'Lens', value: 'Comparative.' }], relatedChapter: '05' },
-      { id: 'rc-theo', name: 'Theodicy', group: 'Ethics & Thought', summary: 'Defenses addressing evil alongside divine goodness and power.', fields: [{ label: 'Example', value: 'Free-will / soul-making.' }], relatedChapter: '12' },
+      { id: 'rc-theo', name: 'Theodicy', group: 'Ethics & Thought', summary: 'Defenses addressing evil alongside divine goodness and power.', fields: [{ label: 'Example', value: 'Free-will / soul-making.' }], relatedChapter: '13' },
       { id: 'rc-wu', name: 'Wu Wei', group: 'Ethics & Thought', summary: 'Effortless natural alignment without forced friction.', fields: [{ label: 'Origin', value: 'Daoism.' }], relatedChapter: '07' },
       { id: 'rc-syn', name: 'Syncretism', group: 'Ethics & Thought', summary: 'Creative fusion of ancestral and contact-era religious forms.', fields: [{ label: 'Context', value: 'Diaspora & contact.' }], relatedChapter: '11' },
     ],

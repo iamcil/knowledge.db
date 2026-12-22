@@ -122,7 +122,7 @@ export const ARTS_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Photography liberated painting from documentation into perception, emotion, and concept.', 'Global modern art emerged from mutual cross-cultural exchange, not a single European track.', 'Conceptual art moves meaning from manual brushstroke to context, framing, and viewer thought.'],
   },
   {
-    id: 'art-05', number: '05', slug: 'music-theory-pitch-rhythm-harmony-counterpoint', part: 'Visual Arts & Music', domain: 'Music Theory',
+    id: 'art-05', number: '06', slug: 'music-theory-pitch-rhythm-harmony-counterpoint', part: 'Visual Arts & Music', domain: 'Music Theory',
     title: 'Music Theory: Pitch, Rhythm, Harmony & Counterpoint',
     subtitle: 'Overtone ratios, twelve-tone equal temperament, scales, circle of fifths, chord tension–resolution, and polyphony.',
     summary: 'The acoustic physics and formal grammar organizing time, pitch gravity, and independent singing voices.',
@@ -152,7 +152,7 @@ export const ARTS_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Musical tension arises from delaying expected resolution back toward the tonic center.', 'Equal temperament trades tiny interval impurity for unlimited modulation across all twelve keys.', 'Great counterpoint sounds satisfying both horizontally (melody) and vertically (harmony).'],
   },
   {
-    id: 'art-06', number: '06', slug: 'musical-form-orchestration-history-of-listening', part: 'Visual Arts & Music', domain: 'Musical Form',
+    id: 'art-06', number: '07', slug: 'musical-form-orchestration-history-of-listening', part: 'Visual Arts & Music', domain: 'Musical Form',
     title: 'Musical Form, Orchestration & History of Listening',
     subtitle: 'Binary/ternary/sonata form, theme and variation, timbre blending, acoustic halls, recording, and active listening.',
     summary: 'How composers scale brief motifs across whole symphonies—and how recording transformed human listening forever.',

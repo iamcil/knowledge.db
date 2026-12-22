@@ -2,7 +2,7 @@ import type { Chapter } from '../types';
 
 export const SOCIOLOGY_CHAPTERS_PART_1: Chapter[] = [
   {
-    id: 'soc-01', number: '01', slug: 'sociological-imagination-structure-agency', part: 'Theory, Culture & Inequality', domain: 'Foundations',
+    id: 'soc-01', number: '01', slug: 'sociological-imagination-structure-agency', part: 'Foundations, Origins & Culture', domain: 'Foundations',
     title: 'Sociological Imagination, Structure & Agency',
     subtitle: 'Personal troubles vs. public issues, social structure, agency, and habitus.',
     summary: 'Connecting individual biography directly to larger historical institutions and invisible norms.',
@@ -32,7 +32,7 @@ export const SOCIOLOGY_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['What feels like private failure often reflects structural patterns affecting millions.', 'Structure shapes opportunity landscapes; agency operates inside and alters those rules.', 'Habitus explains how inequality reproduces silently through taste and comfort.'],
   },
   {
-    id: 'soc-02', number: '02', slug: 'social-theory-classic-contemporary', part: 'Theory, Culture & Inequality', domain: 'Social Theory',
+    id: 'soc-02', number: '02', slug: 'social-theory-classic-contemporary', part: 'Foundations, Origins & Culture', domain: 'Social Theory',
     title: 'Social Theory: Classic & Contemporary Frameworks',
     subtitle: 'Functionalism, conflict theory, symbolic interactionism, anomie, rationalization, and intersectionality.',
     summary: 'Three classic lenses—order, power, and meaning—plus contemporary structural critiques.',
@@ -62,7 +62,7 @@ export const SOCIOLOGY_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Functionalism reads stability; conflict theory reads power; interactionism reads everyday meaning.', 'Rapid economic disruption strips normative anchors, fueling anomie.', 'Overlapping statuses interact nonlinearly rather than simply stacking.'],
   },
   {
-    id: 'soc-03', number: '03', slug: 'research-methods-ethnography-thick-description', part: 'Theory, Culture & Inequality', domain: 'Methods',
+    id: 'soc-03', number: '03', slug: 'research-methods-ethnography-thick-description', part: 'Foundations, Origins & Culture', domain: 'Methods',
     title: 'Research Methods, Ethnography & Thick Description',
     subtitle: 'Participant observation, thick description, surveys, sampling, reflexivity, and field ethics.',
     summary: 'How sociologists and anthropologists capture lived meaning rigorously inside real communities.',
@@ -92,7 +92,7 @@ export const SOCIOLOGY_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Thick description decodes what actions *mean* to insiders, not just what moves physically.', 'Representative surveys deliver breadth; immersion uncovers unspoken social rules.', 'Researcher identity and power actively shape what participants reveal.'],
   },
   {
-    id: 'soc-04', number: '04', slug: 'culture-symbols-ritual-indigenous-knowledge', part: 'Theory, Culture & Inequality', domain: 'Culture & Anthro',
+    id: 'soc-04', number: '06', slug: 'culture-symbols-ritual-indigenous-knowledge', part: 'Foundations, Origins & Culture', domain: 'Culture & Anthro',
     title: 'Culture, Symbols, Ritual & Indigenous Knowledge',
     subtitle: 'Norms, cultural relativism, ritual, gift economies, kinship, and traditional ecological knowledge.',
     summary: 'How shared meanings, reciprocity, and ancestral knowledge organize remarkably diverse human worlds.',
@@ -122,7 +122,7 @@ export const SOCIOLOGY_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Human cultures solve survival and cooperation through remarkably varied institutional logics.', 'Gift exchanges build durable social obligation where cash transactions end cleanly.', 'Indigenous knowledge preserves empirical ecological insights accumulated across centuries.'],
   },
   {
-    id: 'soc-05', number: '05', slug: 'socialization-identity-everyday-interaction', part: 'Theory, Culture & Inequality', domain: 'Micro-Sociology',
+    id: 'soc-05', number: '07', slug: 'socialization-identity-everyday-interaction', part: 'Inequality, Institutions & Change', domain: 'Micro-Sociology',
     title: 'Socialization, Identity & Everyday Interaction',
     subtitle: 'Looking-glass self, dramaturgy, front/back stage, roles, stigma, and impression management.',
     summary: 'How everyday conversation, performance, and mirrors of others actively sculpt human identity.',
@@ -152,7 +152,7 @@ export const SOCIOLOGY_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Identity emerges continuously through interaction rather than growing in isolation.', 'Everyday civility relies on subtle tacit teamwork saving one another’s face.', 'Persistent online records dissolve historic boundaries between back and front stages.'],
   },
   {
-    id: 'soc-06', number: '06', slug: 'social-stratification-class-race-gender', part: 'Theory, Culture & Inequality', domain: 'Inequality',
+    id: 'soc-06', number: '08', slug: 'social-stratification-class-race-gender', part: 'Inequality, Institutions & Change', domain: 'Inequality',
     title: 'Social Stratification, Class, Race & Gender Inequality',
     subtitle: 'Mobility, cultural/social capital, social construction, segregation, and gender norms.',
     summary: 'How societies rank resources, prestige, and power—and how inequality reproduces across generations.',

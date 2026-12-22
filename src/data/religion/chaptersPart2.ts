@@ -152,7 +152,7 @@ export const RELIGION_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Indigenous traditions preserve irreplaceable ecological stewardship beside spiritual depth.', 'Oral performance ties sacred truth directly to seasonal landscape rather than static archives.', 'Syncretic diaspora faiths demonstrate immense cultural resilience under severe oppression.'],
   },
   {
-    id: 'rel-12', number: '12', slug: 'theodicy-contemplative-secularism-modern-spirituality', part: 'World Traditions & Modernity', domain: 'Modern & Contemplative',
+    id: 'rel-12', number: '13', slug: 'theodicy-contemplative-secularism-modern-spirituality', part: 'World Traditions & Modernity', domain: 'Modern & Contemplative',
     title: 'Theodicy, Contemplative Practice, Secularism & Modern Spirituality',
     subtitle: 'Problem of evil, free-will & soul-making defenses, meditation, Charles Taylor’s secular age, and pluralism.',
     summary: 'How ancient contemplation, unanswered suffering, and plural secular democracies reshape belief in the modern world.',

@@ -93,7 +93,7 @@ export const CHEMISTRY_CHAPTERS_PART_2: Chapter[] = [
   },
   {
     id: 'chem-10', number: '10', slug: 'organic-synthesis-aromaticity', part: 'Organic & Analytical', domain: 'Organic Chemistry',
-    title: 'Organic Synthesis, Aromaticity & Functional Groups',
+    title: 'Organic Chemistry: Aromaticity, Synthesis & Catalysis',
     subtitle: 'Hückel aromaticity, carbonyl reactivity, retrosynthesis, protecting groups, and cross-coupling.',
     summary: 'Designing multi-step synthetic routes to medicines, dyes, and natural products.',
     readTime: '7 min read',

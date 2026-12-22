@@ -1,6 +1,8 @@
 import type { Chapter } from '../types';
+import { applyChapterDepth } from '../depthHelper';
 import { ENVIRONMENT_CHAPTERS_PART_1 } from './chaptersPart1';
 import { ENVIRONMENT_CHAPTERS_PART_2 } from './chaptersPart2';
+import { ENVIRONMENT_DEPTH } from './depth';
 
 export const ENVIRONMENT_PARTS: string[] = [
   'Systems, Soil & Water',
@@ -8,7 +10,7 @@ export const ENVIRONMENT_PARTS: string[] = [
   'Ecosystems & Sustainability',
 ];
 
-export const ENVIRONMENT_CHAPTERS: Chapter[] = [
-  ...ENVIRONMENT_CHAPTERS_PART_1,
-  ...ENVIRONMENT_CHAPTERS_PART_2,
-];
+export const ENVIRONMENT_CHAPTERS: Chapter[] = applyChapterDepth(
+  [...ENVIRONMENT_CHAPTERS_PART_1, ...ENVIRONMENT_CHAPTERS_PART_2],
+  ENVIRONMENT_DEPTH,
+);

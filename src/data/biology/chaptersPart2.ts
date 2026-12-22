@@ -93,7 +93,7 @@ export const BIOLOGY_CHAPTERS_PART_2: Chapter[] = [
   },
   {
     id: 'bio-10', number: '10', slug: 'animal-anatomy-physiology-homeostasis', part: 'Organisms & Systems', domain: 'Physiology',
-    title: 'Animal Anatomy, Physiology & Homeostasis',
+    title: 'Animal Physiology, Homeostasis & Immunity',
     subtitle: 'Organ systems, negative feedback, gas exchange, circulation, renal filtration, and immunity.',
     summary: 'How multicellular animals maintain narrow internal stability across fluctuating environments.',
     readTime: '6 min read',

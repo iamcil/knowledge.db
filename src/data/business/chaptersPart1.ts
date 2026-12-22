@@ -92,7 +92,7 @@ export const BUSINESS_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Never price below variable cost in normal operations—and never ignore gross margin inside LTV.', 'High fixed-cost firms boom rapidly on the upside and bleed violently in downturns.', 'Ignore sunk costs; evaluate every project strictly on incremental future cash flows.'],
   },
   {
-    id: 'bus-04', number: '04', slug: 'corporate-finance-time-value-of-money', part: 'Accounting & Finance', domain: 'Corporate Finance',
+    id: 'bus-04', number: '05', slug: 'corporate-finance-time-value-of-money', part: 'Accounting & Finance', domain: 'Corporate Finance',
     title: 'Corporate Finance & The Time Value of Money',
     subtitle: 'Compounding, discounting, Net Present Value (NPV), Internal Rate of Return (IRR), annuities, and capital budgeting.',
     summary: 'Why a dollar today beats a dollar next year—and how discounting guides every investment decision.',
@@ -122,7 +122,7 @@ export const BUSINESS_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Small shifts in discount rate $r$ dramatically alter the present value of distant cash flows.', 'Prefer NPV over IRR whenever projects differ sharply in scale or reinvestment horizons.', 'Compounding rewards both early start dates and uninterrupted positive returns.'],
   },
   {
-    id: 'bus-05', number: '05', slug: 'valuation-capital-structure-cost-of-capital', part: 'Accounting & Finance', domain: 'Valuation',
+    id: 'bus-05', number: '06', slug: 'valuation-capital-structure-cost-of-capital', part: 'Accounting & Finance', domain: 'Valuation',
     title: 'Valuation, Capital Structure & Cost of Capital',
     subtitle: 'DCF modeling, WACC, CAPM cost of equity, Modigliani–Miller theorem, debt tax shields, and EV/EBITDA multiples.',
     summary: 'How firms blend debt and equity financing—and how markets translate future cash expectations into price.',
@@ -152,7 +152,7 @@ export const BUSINESS_CHAPTERS_PART_1: Chapter[] = [
     takeaways: ['Debt looks cheaper than equity only until leverage raises bankruptcy and equity-beta risk.', 'Always inspect DCF sensitivity tables across WACC and terminal growth—never trust one point estimate.', 'Enterprise Value strips out capital-structure differences for clean apples-to-apples comparisons.'],
   },
   {
-    id: 'bus-06', number: '06', slug: 'investments-portfolio-theory-risk-return', part: 'Accounting & Finance', domain: 'Investments',
+    id: 'bus-06', number: '07', slug: 'investments-portfolio-theory-risk-return', part: 'Accounting & Finance', domain: 'Investments',
     title: 'Investments, Portfolio Theory & Risk-Adjusted Return',
     subtitle: 'Diversification, Markowitz efficient frontier, systematic vs. unsystematic risk, Sharpe ratio, EMH, and passive indexing.',
     summary: 'How combining imperfectly correlated assets cuts volatility without sacrificing expected long-term return.',

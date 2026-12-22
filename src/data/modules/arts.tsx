@@ -4,6 +4,7 @@ import { PerspectiveVanishingModel } from '../../components/models/arts/Perspect
 import { RuleOfThirdsModel } from '../../components/models/arts/RuleOfThirdsModel';
 import { ARTS_CATALOGS } from '../arts/catalogs';
 import { ARTS_CHAPTERS, ARTS_PARTS } from '../arts/chapters';
+import { ARTS_EXTRA_GLOSSARY, ARTS_EXTRA_QUIZ } from '../arts/extraChapters';
 import {
   ARTS_GLOSSARY,
   ARTS_QUIZ,
@@ -19,14 +20,14 @@ const artsModule: DisciplineModuleContent = {
   models: [
     { id: 'rule-of-thirds', label: 'Focal Composition', chapterRef: 'Ch. 01', render: () => <RuleOfThirdsModel /> },
     { id: 'perspective-vanishing', label: 'Linear Perspective', chapterRef: 'Ch. 02', render: () => <PerspectiveVanishingModel /> },
-    { id: 'circle-fifths', label: 'Circle of Fifths', chapterRef: 'Ch. 05', render: () => <CircleFifthsModel /> },
-    { id: 'golden-grid', label: 'Modular Grid', chapterRef: 'Ch. 12', render: () => <GoldenGridModel /> },
+    { id: 'circle-fifths', label: 'Circle of Fifths', chapterRef: 'Ch. 06', render: () => <CircleFifthsModel /> },
+    { id: 'golden-grid', label: 'Modular Grid', chapterRef: 'Ch. 13', render: () => <GoldenGridModel /> },
   ],
   catalogs: ARTS_CATALOGS,
   timeline: ARTS_TIMELINE,
   schools: ARTS_SCHOOLS,
-  glossary: ARTS_GLOSSARY,
-  quiz: ARTS_QUIZ,
+  glossary: [...ARTS_GLOSSARY, ...ARTS_EXTRA_GLOSSARY],
+  quiz: [...ARTS_QUIZ, ...ARTS_EXTRA_QUIZ],
 };
 
 export default artsModule;

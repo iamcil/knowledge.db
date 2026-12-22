@@ -3,7 +3,7 @@ import type { Chapter } from '../types';
 export const CS_CHAPTERS_PART_4: Chapter[] = [
   {
     id: 'cs-19',
-    number: '19',
+    number: '18',
     slug: 'cryptography-security',
     part: 'Intelligence, Security & Interaction',
     domain: 'Security',
@@ -66,7 +66,7 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
   },
   {
     id: 'cs-20',
-    number: '20',
+    number: '19',
     slug: 'classical-ai-search',
     part: 'Intelligence, Security & Interaction',
     domain: 'Classical AI',
@@ -115,7 +115,7 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
   },
   {
     id: 'cs-21',
-    number: '21',
+    number: '20',
     slug: 'machine-learning-foundations',
     part: 'Intelligence, Security & Interaction',
     domain: 'Machine Learning',
@@ -173,7 +173,7 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
   },
   {
     id: 'cs-22',
-    number: '22',
+    number: '21',
     slug: 'deep-learning-generative',
     part: 'Intelligence, Security & Interaction',
     domain: 'Deep Learning',
@@ -232,7 +232,7 @@ export const CS_CHAPTERS_PART_4: Chapter[] = [
   },
   {
     id: 'cs-23',
-    number: '23',
+    number: '22',
     slug: 'graphics-vision-geometry',
     part: 'Intelligence, Security & Interaction',
     domain: 'Graphics & Vision',

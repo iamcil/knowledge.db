@@ -34,12 +34,12 @@ export const LITERATURE_CATALOGS: ReferenceCatalog[] = [
     layout: 'grid',
     groups: ['Text-Centered', 'Context-Centered'],
     entries: [
-      { id: 'lt-new', name: 'New Criticism', group: 'Text-Centered', summary: 'Close reading of internal ambiguity and form.', fields: [{ label: 'Bracket', value: 'Author intent.' }], relatedChapter: '09' },
+      { id: 'lt-new', name: 'New Criticism', group: 'Text-Centered', summary: 'Close reading of internal ambiguity and form.', fields: [{ label: 'Bracket', value: 'Author intent.' }], relatedChapter: '10' },
       { id: 'lt-struct', name: 'Structuralism', group: 'Text-Centered', summary: 'Maps deep binary codes and narrative grammar.', fields: [{ label: 'Origin', value: 'Saussure.' }], relatedChapter: '06' },
-      { id: 'lt-decon', name: 'Deconstruction', group: 'Text-Centered', summary: 'Surfaces internal tensions undermining fixed binaries.', fields: [{ label: 'Thinker', value: 'Jacques Derrida.' }], relatedChapter: '09' },
-      { id: 'lt-herm', name: 'Hermeneutics', group: 'Context-Centered', summary: 'Part–whole circle uniting text and historical horizon.', fields: [{ label: 'Thinker', value: 'Gadamer.' }], relatedChapter: '09' },
-      { id: 'lt-post', name: 'Postcolonialism', group: 'Context-Centered', summary: 'Audits imperial representation, silence, and hybridity.', fields: [{ label: 'Thinker', value: 'Edward Said.' }], relatedChapter: '09' },
-      { id: 'lt-med', name: 'Agenda-Setting', group: 'Context-Centered', summary: 'Tracks how news salience steers public priorities.', fields: [{ label: 'Thinkers', value: 'McCombs & Shaw.' }], relatedChapter: '12' },
+      { id: 'lt-decon', name: 'Deconstruction', group: 'Text-Centered', summary: 'Surfaces internal tensions undermining fixed binaries.', fields: [{ label: 'Thinker', value: 'Jacques Derrida.' }], relatedChapter: '10' },
+      { id: 'lt-herm', name: 'Hermeneutics', group: 'Context-Centered', summary: 'Part–whole circle uniting text and historical horizon.', fields: [{ label: 'Thinker', value: 'Gadamer.' }], relatedChapter: '10' },
+      { id: 'lt-post', name: 'Postcolonialism', group: 'Context-Centered', summary: 'Audits imperial representation, silence, and hybridity.', fields: [{ label: 'Thinker', value: 'Edward Said.' }], relatedChapter: '10' },
+      { id: 'lt-med', name: 'Agenda-Setting', group: 'Context-Centered', summary: 'Tracks how news salience steers public priorities.', fields: [{ label: 'Thinkers', value: 'McCombs & Shaw.' }], relatedChapter: '13' },
     ],
   },
 ];

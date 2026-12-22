@@ -133,7 +133,7 @@ export const CHAPTERS_PART_3: Chapter[] = [
   },
   {
     id: 'ch-15',
-    number: '15',
+    number: '18',
     slug: 'cross-cultural-psychology',
     part: 'Self & Society',
     domain: 'Culture',
@@ -190,7 +190,7 @@ export const CHAPTERS_PART_3: Chapter[] = [
   },
   {
     id: 'ch-16',
-    number: '16',
+    number: '15',
     slug: 'psychopharmacology-neuropsychology',
     part: 'Foundations & Biology',
     domain: 'Neuropharmacology',
@@ -254,7 +254,7 @@ export const CHAPTERS_PART_3: Chapter[] = [
   },
   {
     id: 'ch-17',
-    number: '17',
+    number: '16',
     slug: 'psychopathology-taxonomy',
     part: 'Applied & Specialized',
     domain: 'Psychopathology',
@@ -313,7 +313,7 @@ export const CHAPTERS_PART_3: Chapter[] = [
   },
   {
     id: 'ch-18',
-    number: '18',
+    number: '17',
     slug: 'psycholinguistics-communication',
     part: 'Mind & Cognition',
     domain: 'Language',

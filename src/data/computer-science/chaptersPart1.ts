@@ -309,9 +309,9 @@ export const CS_CHAPTERS_PART_1: Chapter[] = [
   },
   {
     id: 'cs-06',
-    number: '06',
+    number: '23',
     slug: 'quantum-computing',
-    part: 'Theory & Computation',
+    part: 'Intelligence, Security & Interaction',
     domain: 'Quantum',
     title: 'Quantum Computing Foundations',
     subtitle: 'Exploiting superposition, interference, and entanglement—and separating proven speedups from hype.',

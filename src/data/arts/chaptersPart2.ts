@@ -2,7 +2,7 @@ import type { Chapter } from '../types';
 
 export const ARTS_CHAPTERS_PART_2: Chapter[] = [
   {
-    id: 'art-07', number: '07', slug: 'architecture-tectonic-honesty-structure-space', part: 'Architecture, Stage, Screen & Design', domain: 'Architecture',
+    id: 'art-07', number: '08', slug: 'architecture-tectonic-honesty-structure-space', part: 'Architecture, Stage, Screen & Design', domain: 'Architecture',
     title: 'Architecture: Tectonic Honesty, Structure & Space',
     subtitle: 'Vitruvian triad, compression vs. tension spans, arches/vaults/steel frames, tectonic honesty, and spatial sequence.',
     summary: 'How gravity, material craft, daylight, and structural clarity carve habitable civic volume.',
@@ -32,7 +32,7 @@ export const ARTS_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Good buildings let you intuitively read how weight reaches the ground.', 'Sequence—compression then release—makes small volumes feel awe-inspiring.', 'Daylight and acoustics define comfort as powerfully as exterior silhouette.'],
   },
   {
-    id: 'art-08', number: '08', slug: 'urban-form-interior-environmental-design', part: 'Architecture, Stage, Screen & Design', domain: 'Environmental Design',
+    id: 'art-08', number: '09', slug: 'urban-form-interior-environmental-design', part: 'Architecture, Stage, Screen & Design', domain: 'Environmental Design',
     title: 'Urban Form, Interior & Environmental Design',
     subtitle: 'Human scale, enclosure ratios, biophilic daylight, acoustic zoning, universal accessibility, and wayfinding.',
     summary: 'Designing coherent interiors, rooms, plazas, and civic spaces around body proportion, comfort, and ease.',
@@ -62,7 +62,7 @@ export const ARTS_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['People gravitate instinctively toward edges overlooking active sunlit space.', 'Clear sightlines outperform dense clusters of directional wall signs.', 'Universal accessibility consistently makes spaces simpler and kinder for everyone.'],
   },
   {
-    id: 'art-09', number: '09', slug: 'cinema-mise-en-scene-cinematography-montage', part: 'Architecture, Stage, Screen & Design', domain: 'Cinema',
+    id: 'art-09', number: '10', slug: 'cinema-mise-en-scene-cinematography-montage', part: 'Architecture, Stage, Screen & Design', domain: 'Cinema',
     title: 'Cinema: Mise-en-Scène, Cinematography & Montage Editing',
     subtitle: 'Blocking and set design, focal length and lighting, continuity editing, 180-degree rule, and Kuleshov montage.',
     summary: 'How framing, lens perspective, camera motion, and juxtaposed cuts invent emotional time out of still frames.',
@@ -92,7 +92,7 @@ export const ARTS_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Cinema writes emotion in the invisible cut between two adjacent images.', 'Wide lenses exaggerate movement and space; telephoto lenses compress crowds and anxiety.', 'Sound design carries half the spatial illusion of every moving image.'],
   },
   {
-    id: 'art-10', number: '10', slug: 'theater-dramaturgy-live-performance', part: 'Architecture, Stage, Screen & Design', domain: 'Theater',
+    id: 'art-10', number: '11', slug: 'theater-dramaturgy-live-performance', part: 'Architecture, Stage, Screen & Design', domain: 'Theater',
     title: 'Theater, Dramaturgy & Live Performance',
     subtitle: 'Dramatic action, objective and obstacle, stage geography, Brechtian alienation, and shared live presence.',
     summary: 'The fleeting unrepeatable art uniting script, physical actor, spatial staging, and breathing audience.',
@@ -122,7 +122,7 @@ export const ARTS_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Theater’s irreplaceable magic is live risk—no two performances ever share identical air.', 'Characters reveal themselves far more truthfully under conflicting wants than monologues.', 'Subtext gives actors freedom to play the opposite of literal spoken words.'],
   },
   {
-    id: 'art-11', number: '11', slug: 'dance-choreography-embodied-form', part: 'Architecture, Stage, Screen & Design', domain: 'Dance',
+    id: 'art-11', number: '12', slug: 'dance-choreography-embodied-form', part: 'Architecture, Stage, Screen & Design', domain: 'Dance',
     title: 'Dance, Choreography & Embodied Form',
     subtitle: 'Effort–weight–time–space (Laban), kinetic phrasing, motif variation, ensemble unison, and embodied cognition.',
     summary: 'Composing sculpted motion, gravity, breath, and social sync directly through living human bodies in space.',
@@ -152,7 +152,7 @@ export const ARTS_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Great choreography sculpts momentum and silence—not merely tricky acrobatic tricks.', 'Stillness inside fast motion instantly commands visual focus.', 'Global dance lineages encode rhythm, community memory, and bodily physics together.'],
   },
   {
-    id: 'art-12', number: '12', slug: 'typography-graphic-industrial-design', part: 'Architecture, Stage, Screen & Design', domain: 'Design Systems',
+    id: 'art-12', number: '13', slug: 'typography-graphic-industrial-design', part: 'Architecture, Stage, Screen & Design', domain: 'Design Systems',
     title: 'Typography, Graphic Design & Industrial Design',
     subtitle: 'Modular Swiss grids, typographic hierarchy, kerning/leading/measure, golden ratio, affordances, and Dieter Rams.',
     summary: 'How disciplined letterforms, modular grids, and intuitive physical forms remove friction across daily life.',

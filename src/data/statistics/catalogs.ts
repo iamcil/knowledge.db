@@ -14,7 +14,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'Mean / Var', value: '$p$ / $p(1-p)$' },
           { label: 'Support', value: '$\\{0, 1\\}$' },
         ],
-        relatedChapter: '02',
+        relatedChapter: '03',
       },
       {
         id: 'd-binomial', name: 'Binomial($n, p$)', group: 'Discrete',
@@ -23,7 +23,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'PMF', value: '$\\binom{n}{k} p^k (1-p)^{n-k}$' },
           { label: 'Mean / Var', value: '$np$ / $np(1-p)$' },
         ],
-        relatedChapter: '02',
+        relatedChapter: '03',
       },
       {
         id: 'd-poisson', name: 'Poisson($\\lambda$)', group: 'Discrete',
@@ -32,7 +32,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'PMF', value: '$\\frac{\\lambda^k e^{-\\lambda}}{k!}$' },
           { label: 'Mean / Var', value: '$\\lambda$ / $\\lambda$ (equidispersion)' },
         ],
-        relatedChapter: '02',
+        relatedChapter: '03',
       },
       {
         id: 'd-geometric', name: 'Geometric($p$)', group: 'Discrete',
@@ -41,7 +41,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'Mean / Var', value: '$1/p$ / $(1-p)/p^2$' },
           { label: 'Support', value: '$\\{1, 2, 3, \\dots\\}$' },
         ],
-        relatedChapter: '02',
+        relatedChapter: '03',
       },
       {
         id: 'd-normal', name: 'Normal $\\mathcal{N}(\\mu, \\sigma^2)$', group: 'Continuous',
@@ -50,7 +50,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'PDF', value: '$\\frac{1}{\\sigma\\sqrt{2\\pi}} e^{-(x-\\mu)^2/(2\\sigma^2)}$' },
           { label: 'Property', value: '68–95–99.7% inside $\\pm 1, 2, 3\\sigma$' },
         ],
-        relatedChapter: '02',
+        relatedChapter: '03',
       },
       {
         id: 'd-exp', name: 'Exponential($\\lambda$)', group: 'Continuous',
@@ -59,7 +59,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'PDF', value: '$\\lambda e^{-\\lambda x}$ ($x \\ge 0$)' },
           { label: 'Mean / Var', value: '$1/\\lambda$ / $1/\\lambda^2$' },
         ],
-        relatedChapter: '02',
+        relatedChapter: '03',
       },
       {
         id: 'd-beta', name: 'Beta($\\alpha, \\beta$)', group: 'Continuous',
@@ -77,7 +77,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'Tail', value: 'Power-law decay; $\\nu = 1$ is Cauchy (undefined mean)' },
           { label: 'Limit', value: 'Approaches $\\mathcal{N}(0,1)$ as degrees of freedom $\\nu \\to \\infty$' },
         ],
-        relatedChapter: '02',
+        relatedChapter: '03',
       },
       {
         id: 'd-pareto', name: 'Pareto($x_m, \\alpha$)', group: 'Continuous',
@@ -86,7 +86,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'Tail', value: '$P(X > x) = (x_m / x)^\\alpha$ ($x \\ge x_m$)' },
           { label: 'Moments', value: 'Finite mean iff $\\alpha > 1$; finite variance iff $\\alpha > 2$' },
         ],
-        relatedChapter: '02',
+        relatedChapter: '03',
       },
       {
         id: 'd-lognormal', name: 'Log-Normal($\\mu, \\sigma^2$)', group: 'Continuous',
@@ -95,7 +95,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'Median / Mean', value: '$e^\\mu$ / $e^{\\mu + \\sigma^2/2}$' },
           { label: 'Examples', value: 'Particle sizes, income bulk, multiplicative stock returns' },
         ],
-        relatedChapter: '02',
+        relatedChapter: '03',
       },
     ],
   },
@@ -220,7 +220,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'Fix', value: 'Convert test rates into natural frequencies (out of 1,000 cases).' },
           { label: 'Example', value: '99% accurate screen on a 0.1% condition yields ~9% true positives.' },
         ],
-        relatedChapter: '01',
+        relatedChapter: '02',
       },
       {
         id: 'b-simpson', name: 'Simpson’s Paradox', group: 'Causal',
@@ -229,7 +229,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'Fix', value: 'Draw the causal DAG before choosing whether to pool or stratify.' },
           { label: 'Classic Case', value: 'UC Berkeley graduate admissions; kidney stone treatments.' },
         ],
-        relatedChapter: '01',
+        relatedChapter: '02',
       },
       {
         id: 'b-collider', name: 'Collider Bias', group: 'Causal',
@@ -247,7 +247,7 @@ export const STATS_CATALOGS: ReferenceCatalog[] = [
           { label: 'Fix', value: 'Track full initial cohort denominators before estimating rates.' },
           { label: 'Classic Case', value: 'Abraham Wald’s armor placement analysis on returning aircraft.' },
         ],
-        relatedChapter: '04',
+        relatedChapter: '01',
       },
       {
         id: 'b-peeking', name: 'Optional Stopping (Peeking)', group: 'Inference',

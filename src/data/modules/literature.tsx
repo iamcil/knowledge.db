@@ -4,6 +4,7 @@ import { NarrativeArcModel } from '../../components/models/literature/NarrativeA
 import { SaussureSignModel } from '../../components/models/literature/SaussureSignModel';
 import { LITERATURE_CATALOGS } from '../literature/catalogs';
 import { LITERATURE_CHAPTERS, LITERATURE_PARTS } from '../literature/chapters';
+import { LITERATURE_EXTRA_GLOSSARY, LITERATURE_EXTRA_QUIZ } from '../literature/extraChapters';
 import {
   LITERATURE_GLOSSARY,
   LITERATURE_QUIZ,
@@ -25,8 +26,8 @@ const literatureModule: DisciplineModuleContent = {
   catalogs: LITERATURE_CATALOGS,
   timeline: LITERATURE_TIMELINE,
   schools: LITERATURE_SCHOOLS,
-  glossary: LITERATURE_GLOSSARY,
-  quiz: LITERATURE_QUIZ,
+  glossary: [...LITERATURE_GLOSSARY, ...LITERATURE_EXTRA_GLOSSARY],
+  quiz: [...LITERATURE_QUIZ, ...LITERATURE_EXTRA_QUIZ],
 };
 
 export default literatureModule;

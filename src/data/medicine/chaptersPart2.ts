@@ -2,7 +2,7 @@ import type { Chapter } from '../types';
 
 export const MEDICINE_CHAPTERS_PART_2: Chapter[] = [
   {
-    id: 'med-07', number: '07', slug: 'pharmacology-pharmacokinetics-adme-therapeutics', part: 'Therapeutics & Clinical Practice', domain: 'Pharmacology',
+    id: 'med-07', number: '08', slug: 'pharmacology-pharmacokinetics-adme-therapeutics', part: 'Therapeutics & Clinical Practice', domain: 'Pharmacology',
     title: 'Pharmacology, Pharmacokinetics (ADME) & Therapeutics',
     subtitle: 'Absorption, distribution, metabolism, excretion, half-life, potency, efficacy, and drug safety.',
     summary: 'How drugs enter, act on receptors, clear through liver/kidney pathways, and reach steady state.',
@@ -32,7 +32,7 @@ export const MEDICINE_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Reaching steady state takes ~4–5 half-lives regardless of dose magnitude.', 'Potency controls dose size; efficacy controls maximum achievable therapeutic relief.', 'Renal impairment or CYP450 interactions silently double levels of narrow-index drugs.'],
   },
   {
-    id: 'med-08', number: '08', slug: 'surgery-anesthesia-trauma-emergency', part: 'Therapeutics & Clinical Practice', domain: 'Acute Care',
+    id: 'med-08', number: '09', slug: 'surgery-anesthesia-trauma-emergency', part: 'Therapeutics & Clinical Practice', domain: 'Acute Care',
     title: 'Surgery, Anesthesia, Trauma & Emergency Medicine',
     subtitle: 'ABCDE trauma survey, asepsis, perioperative risk, analgesia, and damage-control surgery.',
     summary: 'Stabilizing acute life threats rapidly and performing safe operative intervention.',
@@ -62,7 +62,7 @@ export const MEDICINE_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Fix lethal threats (airway, breathing, bleeding) before chasing definitive diagnosis.', 'Sterile technique and team checklists produce enormous operative survival gains.', 'Balanced multimodal analgesia speeds mobilization and cuts opioid complications.'],
   },
   {
-    id: 'med-09', number: '09', slug: 'diagnostics-radiology-labs-evidence-based-screening', part: 'Therapeutics & Clinical Practice', domain: 'Diagnostics',
+    id: 'med-09', number: '07', slug: 'diagnostics-radiology-labs-evidence-based-screening', part: 'Therapeutics & Clinical Practice', domain: 'Diagnostics',
     title: 'Diagnostics, Radiology, Labs & Evidence-Based Screening',
     subtitle: 'Sensitivity, specificity, PPV/NPV, ROC curves, lab error, imaging trade-offs, and screening bias.',
     summary: 'Interpreting tests mathematically so false positives and overdiagnosis do not cause harm.',

@@ -299,9 +299,7 @@ export function StackDiagram({ onOpenDiscipline, showFullPageHeader = false }: S
           <div className="pb-4 border-b border-[#1E1E1E] space-y-1.5">
             <div className="flex items-center justify-between text-xs text-[#858585] tabular-nums">
               <span>{active.code} · {activePillar?.title}</span>
-              <span className={isComplete ? 'text-[#EFEFEF]' : 'text-[#858585]'}>
-                {isComplete ? 'Complete' : 'Mapped'}
-              </span>
+              {!isComplete && <span>Mapped</span>}
             </div>
             <h2 className="text-xl font-semibold text-[#EFEFEF] tracking-tight">{active.name}</h2>
           </div>

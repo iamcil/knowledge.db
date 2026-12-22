@@ -62,7 +62,7 @@ export const LITERATURE_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Plot is largely the engineering of curiosity—deciding what stays hidden until when.', 'Free indirect discourse achieves intimacy without sacrificing third-person ironic range.', 'Unreliable narration transforms passive readers into active forensic interpreters.'],
   },
   {
-    id: 'lit-09', number: '09', slug: 'literary-theory-criticism-hermeneutics', part: 'Poetics, Narrative & World Literature', domain: 'Literary Theory',
+    id: 'lit-09', number: '10', slug: 'literary-theory-criticism-hermeneutics', part: 'Poetics, Narrative & World Literature', domain: 'Literary Theory',
     title: 'Literary Theory, Criticism & Hermeneutics',
     subtitle: 'Hermeneutic circle, New Criticism close reading, structuralism, deconstruction, reader-response, and postcolonial lens.',
     summary: 'Competing interpretive frameworks shaping how readers extract meaning from texts, authors, and historical contexts.',
@@ -92,7 +92,7 @@ export const LITERATURE_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Close reading builds textual evidence before any grand ideological claim can hold.', 'Texts always outlive their makers’ intentions across shifting historical readerships.', 'Strong criticism compares multiple lenses rather than flattening a masterpiece into one slogan.'],
   },
   {
-    id: 'lit-10', number: '10', slug: 'classical-medieval-world-literature', part: 'Poetics, Narrative & World Literature', domain: 'World Classics',
+    id: 'lit-10', number: '11', slug: 'classical-medieval-world-literature', part: 'Poetics, Narrative & World Literature', domain: 'World Classics',
     title: 'Classical & Medieval World Literature',
     subtitle: 'Gilgamesh, Homeric epics, Mahabharata & Ramayana, Greek tragedy, Tang poetry, Tale of Genji, and Dante.',
     summary: 'Enduring foundational epics, dramas, and lyrics forged across Mesopotamia, Greece, India, China, Japan, and Europe.',
@@ -122,7 +122,7 @@ export const LITERATURE_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Oral performance techniques shaped epic repetition long before silent printed reading.', 'Early Asian and Middle Eastern frame tales (*1001 Nights*, *Genji*) shaped global fiction.', 'Vernacular shifts democratized literature, turning spoken dialects into high art.'],
   },
   {
-    id: 'lit-11', number: '11', slug: 'modern-postcolonial-comparative-literature', part: 'Poetics, Narrative & World Literature', domain: 'Modern Literature',
+    id: 'lit-11', number: '12', slug: 'modern-postcolonial-comparative-literature', part: 'Poetics, Narrative & World Literature', domain: 'Modern Literature',
     title: 'Modern, Postcolonial & Comparative Literature',
     subtitle: 'Realism, modernist stream-of-consciousness, magical realism, postcolonial counter-narratives, and translation.',
     summary: 'How industrial speed, fractured memory, and empire’s unraveling remade global prose across the last two centuries.',
@@ -152,8 +152,8 @@ export const LITERATURE_CHAPTERS_PART_2: Chapter[] = [
     takeaways: ['Form reacts to history: fragmented war trauma broke orderly Victorian linearity.', 'Magical realism treats colonial and political extremity as ordinary lived texture.', 'No translation is neutral—every rendering remakes tone, music, and cultural echo.'],
   },
   {
-    id: 'lit-12', number: '12', slug: 'journalism-mass-communication-digital-media', part: 'Poetics, Narrative & World Literature', domain: 'Media & Journalism',
-    title: 'Journalism, Mass Communication, Agenda-Setting & Digital Media',
+    id: 'lit-12', number: '13', slug: 'journalism-mass-communication-digital-media', part: 'Poetics, Narrative & World Literature', domain: 'Media & Journalism',
+    title: 'Mass Communication, Journalism & Digital Media',
     subtitle: 'Inverted pyramid, verification discipline, gatekeeping, agenda-setting, framing, and algorithmic attention loops.',
     summary: 'How newsrooms verify public facts—and how broadcast and social platforms reshape what millions notice and believe.',
     readTime: '7 min read',

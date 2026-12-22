@@ -153,7 +153,7 @@ export const LAW_CHAPTERS_PART_1: Chapter[] = [
   },
   {
     id: 'law-06', number: '06', slug: 'international-relations-realism-balance', part: 'Politics & Global Order', domain: 'International Relations',
-    title: 'International Relations, Realism & Balance of Power',
+    title: 'International Relations: Theories & Balance of Power',
     subtitle: 'Anarchy, security dilemma, realism, liberalism, constructivism, and deterrence.',
     summary: 'How sovereign states navigate war, alliances, trade interdependence, and norms with no world police.',
     readTime: '7 min read', relatedModel: 'ir-theories',

@@ -18,7 +18,7 @@ const mathematicsModule: DisciplineModuleContent = {
   parts: MATH_PARTS,
   models: [
     { id: 'prime-sieve', label: 'Prime Sieve (1–120)', chapterRef: 'Ch. 02', render: () => <PrimeSieveModel /> },
-    { id: 'matrix-transform', label: 'Matrix Transformation', chapterRef: 'Ch. 04', render: () => <MatrixTransformModel /> },
+    { id: 'matrix-transform', label: 'Matrix Transformation', chapterRef: 'Ch. 03', render: () => <MatrixTransformModel /> },
     { id: 'derivative-integral', label: 'Derivative & Integral', chapterRef: 'Ch. 07', render: () => <DerivativeIntegralModel /> },
     { id: 'complex-plane', label: 'Complex Exponentiation', chapterRef: 'Ch. 09', render: () => <ComplexPlaneModel /> },
   ],

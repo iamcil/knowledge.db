@@ -17,9 +17,9 @@ const statisticsModule: DisciplineModuleContent = {
   chapters: STATS_CHAPTERS,
   parts: STATS_PARTS,
   models: [
-    { id: 'bayes-update', label: 'Bayesian Posterior', chapterRef: 'Ch. 01', render: () => <BayesUpdateModel /> },
-    { id: 'distributions', label: 'PDF / PMF Explorer', chapterRef: 'Ch. 02', render: () => <DistributionsModel /> },
-    { id: 'clt-sampling', label: 'Central Limit Theorem', chapterRef: 'Ch. 03', render: () => <CltSamplingModel /> },
+    { id: 'bayes-update', label: 'Bayesian Posterior', chapterRef: 'Ch. 02', render: () => <BayesUpdateModel /> },
+    { id: 'distributions', label: 'PDF / PMF Explorer', chapterRef: 'Ch. 03', render: () => <DistributionsModel /> },
+    { id: 'clt-sampling', label: 'Central Limit Theorem', chapterRef: 'Ch. 04', render: () => <CltSamplingModel /> },
     { id: 'regression-ols', label: 'OLS Leverage & Fit', chapterRef: 'Ch. 08', render: () => <RegressionOlsModel /> },
   ],
   catalogs: STATS_CATALOGS,
